@@ -1,0 +1,12 @@
+import json,subprocess,sys
+S=sys.argv[1]
+V={"narrator":"cgSgspJ2msm6clMCkdW9","croco":"FGY2WhTYpPnrIDTdsKH5","pebble":"EXAVITQu4vr4xnSDxMaL"}
+L=json.load(open(S+"/tools/lines.json")); tot=0
+for ep,ls in L.items():
+  for i,(t,sp,tx) in enumerate(ls):
+    body={"text":tx,"model_id":"eleven_multilingual_v2","voice_settings":{"stability":0.35,"similarity_boost":0.8,"style":0.5,"use_speaker_boost":True}}
+    out=f"{S}/tts/{ep}-{i}.mp3"; open(S+"/tts/b.json","w").write(json.dumps(body))
+    r=subprocess.run(["curl","-sS","-m","60","-X","POST",f"https://api.elevenlabs.io/v1/text-to-speech/{V[sp]}?output_format=mp3_44100_128","-H","Content-Type: application/json","--data","@"+S+"/tts/b.json","-o",out,"-w","%{http_code}"],capture_output=True,text=True)
+    d=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",out],capture_output=True,text=True).stdout.strip()
+    tot+=len(tx); print(ep,i,sp,r.stdout,d,tx)
+print("chars",tot)
