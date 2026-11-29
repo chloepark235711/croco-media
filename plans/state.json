@@ -312,6 +312,26 @@
    "metricool_id": 441199204,
    "uuid": "-5375225256935797799",
    "status": "NOT PUBLISHED — Morning Review post 441880039 (11-25 12:00) ERROR 'You have reached your Metricool account limit.' (5th in a row). Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261129-01",
+   "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "pretend move: flap like a bird (Move with Croco 6)",
+   "slot": "2026-11-29T12:00 America/Denver",
+   "buffer_post_id": "6b0b8bba5e276ead9ff1402f",
+   "status": "draft",
+   "final": "clips/2026-11-29/20261129-01/final-20261129-01.mp4",
+   "sha256": "935e8969d11847c6447f4989922f7104fd49404d02b8c342b0b44f5e2a9b8319"
+  },
+  {
+   "id": "20261129-02",
+   "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "bedtime routine: good night (Croco & Pebble 8)",
+   "slot": "2026-11-29T17:00 America/Denver",
+   "buffer_post_id": "6b0b8bbd1a50ad4050877009",
+   "status": "draft",
+   "final": "clips/2026-11-29/20261129-02/final-20261129-02.mp4",
+   "sha256": "1086157bcc71bf279c5586cdd3d052ca609c11f7ed25e408066a3ed035f06089"
   }
  ],
  "hold": [
@@ -349,12 +369,6 @@
    "goal": "quiet/loud: soft tiptoe steps in place vs gentle stomps (no jumping)"
   },
   {
-   "id": "N22",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Good Night, Pebble",
-   "goal": "bedtime routine: yawn-free, closed-mouth; tuck a soft blanket, 'good night'"
-  },
-  {
    "id": "N23",
    "series": "Guess with Croco",
    "title": "Guess with Croco: What Color Is the Sky? (blue)",
@@ -371,13 +385,6 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Waiting Nicely",
    "goal": "patience: wait for the swing/slide turn, count 1-2-3 calmly"
-  },
-  {
-   "id": "N26",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Flap Like a Bird",
-   "goal": "pretend move: flap arms slowly like a little bird, in place, no jumping",
-   "note": " 2026-11-26 20:04 run: 20261127-01 S2 01a21af6-47b5-7468-99ac-251ec4af0e44 failed 'credit balance too low'."
   },
   {
    "id": "N28",
@@ -432,12 +439,30 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Peekaboo!",
    "goal": "playful social game: hide hands over eyes, 'peekaboo!', closed-mouth smiles"
+  },
+  {
+   "id": "N40",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Whose Feet? (duckling vs bunny)",
+   "goal": "look-and-guess: big round paw prints vs small feet, one animal at a time"
+  },
+  {
+   "id": "N41",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Sway Like the Wind",
+   "goal": "slow side-to-side sway in place with a soft breeze, gentle leaves (no flashing)"
+  },
+  {
+   "id": "N42",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Are You Okay?",
+   "goal": "empathy: Pebble drops a block (no falling), Croco asks 'Are you okay?', helps pick it up"
   }
  ],
  "series": {
   "Guess with Croco": 10,
-  "Move with Croco": 5,
-  "Croco & Pebble": 7
+  "Move with Croco": 6,
+  "Croco & Pebble": 8
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -457,21 +482,10 @@
   "2026-11-24 20:00 run: N32 Tweet (Guess 10) PASS -> draft 11-25 12:00 (441199204). N22 Good Night Pebble (C&P 8) BLOCKED: Higgsfield API 'credit balance too low' after 4 paid scenes ($2.0112). 11-25 17:00 empty. 11-24 12:00 Neigh also ERROR 'Metricool account limit' (4th in a row). Note: MCP Higgsfield balance (Plus web workspace, 969.5 credits) is NOT the API balance.",
   "2026-11-25 20:00 run: Higgsfield API still 'credit balance too low' (1 failed request, $0). No generation, no Metricool drafts for 11-26 (both slots empty). 11-25 12:00 Tweet ERROR 'Metricool account limit' (5th in a row). Plans for 11-26 (Move 6 Rock Teddy + Good Night retry) ready in plans/2026-11-26.md. Series counters unchanged.",
   "2026-11-26 01:44 run (PROMPT v4): Buffer replaces Metricool (GraphQL https://api.buffer.com, proxy auth). Buffer lists 20 sent posts, all in published. No posts in 11-26/11-27 slots. Higgsfield API credit too low (3rd day). Plan plans/2026-11-27.md.",
-  "2026-11-27 20:04 run: BLOCKED (Higgsfield API credit too low, 5th day). D=11-28 not drafted. Plan plans/2026-11-28.md carried over."
+  "2026-11-27 20:04 run: BLOCKED (Higgsfield API credit too low, 5th day). D=11-28 not drafted. Plan plans/2026-11-28.md carried over.",
+  "2026-11-28 20:00 run: Higgsfield API credits restored (first success since 11-24). Flap (Move 6) + Good Night (C&P 8) generated, 5 requests (1 retry), $2.514. Drafted Buffer 11-29 12:00/17:00. New voices: croco=Laura, pebble=Sarah. Rock Teddy (20261126-01) still blocked/unnumbered; when made it becomes the next Move number."
  ],
  "blocked": [
-  {
-   "id": "20261124-02",
-   "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
-   "reason": "S2 v1 red clown nose, S2 retry pointed fang-like teeth; S3 v1 ~3 teeth incl. lower, S3 retry pocket star missing; budget left < 1 scene. scene-01 PASS kept in clips/2026-11-24/20261124-02/. Retry next run (counter not advanced). Re-planned as Move with Croco 7 for D=2026-11-27 12:00 (S3 wave removed); not generated (credit). 2026-11-27 20:04 run: re-planned as 20261128-01 (D=11-28 12:00); S2 01a2201c-c14f-79ef-9e37-434aee5d671a failed 'credit balance too low'.",
-   "date": "2026-11-23"
-  },
-  {
-   "id": "20261125-02",
-   "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
-   "reason": "Higgsfield API: 'Your credit balance is too low' on S2/S3. scene-01 PASS kept in clips/2026-11-25/20261125-02/. Retry after owner restores API credits (counter not advanced). 2026-11-25 20:05 run: retry of S2 (01a215d0-ae90-71e0-9fbf-b15692ad3b38) failed again 'credit balance too low'. Planned for D=2026-11-26 17:00, not drafted. 2026-11-26 01:47 run: not attempted (credit low on first request).",
-   "date": "2026-11-24"
-  },
   {
    "id": "20261126-01",
    "title": "Move with Croco 6: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
@@ -485,6 +499,14 @@
   "narrator": {
    "id": "cgSgspJ2msm6clMCkdW9",
    "name": "Jessica - Playful, Bright, Warm (premade)"
+  },
+  "croco": {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura - Enthusiast, Quirky Attitude (premade)"
+  },
+  "pebble": {
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah - Mature, Reassuring, Confident (premade)"
   }
  }
 }
