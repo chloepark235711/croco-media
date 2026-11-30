@@ -8,3 +8,11 @@
 | **pebble (새)** | pebble_cute.mp3 | Sarah | +7 반음, 조금 느리고 부드럽게 | ~340 Hz |
 
 다음 V2 실행부터 plans/state.json `voices.<role>.post_fx` 적용 (tools: reports/tools-2026-11-30/tts.py).
+
+## v2 (오너 2차 지시: 크로코 더 남자아이, 페블 기계음 제거) — 현재 적용
+| 역할 | 파일 | 기본 목소리 | 처리 | 음높이 |
+|---|---|---|---|---|
+| **croco (적용)** | v2/croco_will.mp3 | Will (남성 기본) | 음색+음높이 올림 → 어린 남자아이 | ~271 Hz |
+| croco 대안 | v2/croco_liam.mp3 | Liam | 같은 방식, 더 높고 활발 | ~308 Hz |
+| **pebble (적용)** | v2/pebble_sarah.mp3 | Sarah | +5반음만, 포먼트 유지, 고품질 (기계음 원인이던 포먼트 이동·로우패스 제거) | ~302 Hz |
+| pebble 대안 | v2/pebble_laura.mp3 | Laura | +3반음, 고품질 | ~258 Hz |
