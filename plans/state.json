@@ -139,6 +139,20 @@
    "topic": "animal sounds: sheep says baa (Guess with Croco 7)",
    "date": "2026-11-22",
    "video_id": "y-EZ-9A0ShE"
+  },
+  {
+   "id": "20261129-01",
+   "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "pretend move: flap like a bird (Move with Croco 6)",
+   "date": "2026-11-29",
+   "video_id": "jO_bwor4Nwo"
+  },
+  {
+   "id": "20261129-02",
+   "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "bedtime routine: good night (Croco & Pebble 8)",
+   "date": "2026-11-29",
+   "video_id": "Pi-1XJuX3Rs"
   }
  ],
  "drafted": [
@@ -319,7 +333,7 @@
    "topic": "pretend move: flap like a bird (Move with Croco 6)",
    "slot": "2026-11-29T12:00 America/Denver",
    "buffer_post_id": "6b0b8bba5e276ead9ff1402f",
-   "status": "draft",
+   "status": "PUBLISHED 2026-11-29 (Buffer sent, jO_bwor4Nwo)",
    "final": "clips/2026-11-29/20261129-01/final-20261129-01.mp4",
    "sha256": "935e8969d11847c6447f4989922f7104fd49404d02b8c342b0b44f5e2a9b8319"
   },
@@ -329,9 +343,29 @@
    "topic": "bedtime routine: good night (Croco & Pebble 8)",
    "slot": "2026-11-29T17:00 America/Denver",
    "buffer_post_id": "6b0b8bbd1a50ad4050877009",
-   "status": "draft",
+   "status": "PUBLISHED 2026-11-29 17:00 (Buffer sent, Pi-1XJuX3Rs)",
    "final": "clips/2026-11-29/20261129-02/final-20261129-02.mp4",
    "sha256": "1086157bcc71bf279c5586cdd3d052ca609c11f7ed25e408066a3ed035f06089"
+  },
+  {
+   "id": "20261130-01",
+   "title": "Move with Croco 7: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
+   "slot": "2026-11-30T12:00 America/Denver",
+   "buffer_post_id": "6b0ce9f2ccd886702855c19d",
+   "status": "draft",
+   "final": "clips/2026-11-30/20261130-01/final-20261130-01.mp4",
+   "sha256": "bf8580fc70b81048c4a11c20b62cb388a561a7b58f740ae3665416ec185edc22"
+  },
+  {
+   "id": "20261130-02",
+   "title": "Guess with Croco 11: Who Says Meow? 🐱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: kitten says meow (Guess with Croco 11)",
+   "slot": "2026-11-30T17:00 America/Denver",
+   "buffer_post_id": "6b0ce9f3ccd886702855c1d8",
+   "status": "draft",
+   "final": "clips/2026-11-30/20261130-02/final-20261130-02.mp4",
+   "sha256": "3b66689b387952402d479bbd353a260a37ec15b447b18be0b76b0563a8756df3"
   }
  ],
  "hold": [
@@ -417,12 +451,6 @@
    "goal": "one color in nature: orange pumpkin, orange leaf"
   },
   {
-   "id": "N35",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Meow? (kitten)",
-   "goal": "animal sounds: small round cream kitten says meow; same format as Tweet"
-  },
-  {
    "id": "N36",
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Share the Crayons",
@@ -457,11 +485,29 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Are You Okay?",
    "goal": "empathy: Pebble drops a block (no falling), Croco asks 'Are you okay?', helps pick it up"
+  },
+  {
+   "id": "N43",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Woof? (puppy)",
+   "goal": "animal sounds: small round puppy says woof; same format as Meow (basket peek)"
+  },
+  {
+   "id": "N44",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Hold Hands",
+   "goal": "safety/kindness: hold hands to walk together slowly in the garden path"
+  },
+  {
+   "id": "N45",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Nod Yes, Shake No",
+   "goal": "copy-the-move: slow head nod yes and slow head shake no"
   }
  ],
  "series": {
-  "Guess with Croco": 10,
-  "Move with Croco": 6,
+  "Guess with Croco": 11,
+  "Move with Croco": 7,
   "Croco & Pebble": 8
  },
  "notes": [
@@ -485,16 +531,10 @@
   "2026-11-27 20:04 run: BLOCKED (Higgsfield API credit too low, 5th day). D=11-28 not drafted. Plan plans/2026-11-28.md carried over.",
   "2026-11-28 20:00 run: Higgsfield API credits restored (first success since 11-24). Flap (Move 6) + Good Night (C&P 8) generated, 5 requests (1 retry), $2.514. Drafted Buffer 11-29 12:00/17:00. New voices: croco=Laura, pebble=Sarah. Rock Teddy (20261126-01) still blocked/unnumbered; when made it becomes the next Move number.",
   "2026-11-30 OWNER: 악어·거북이 목소리 귀엽게 + 서로 겹치지 않게, 나레이션 유지 → voices.post_fx 피치 규칙 추가 (croco +3st, pebble +7st). 샘플 reports/voice-samples-2026-11-30/.",
-  "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/."
+  "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
+  "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published."
  ],
- "blocked": [
-  {
-   "id": "20261126-01",
-   "title": "Move with Croco 6: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
-   "reason": "Not generated: Higgsfield API credit balance too low. Plan in plans/2026-11-26.md, prompts in reports/tools-2026-11-26/ep.py. Counter not advanced. 2026-11-26 01:47 run (same-day recovery): S1 01a21709-50e9-7526-8be8-a048cbfd5cc3 failed again 'credit balance too low'.",
-   "date": "2026-11-25"
-  }
- ],
+ "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
  "tts_voice_name": "Jessica - Playful, Bright, Warm (premade)",
  "voices": {
@@ -514,6 +554,13 @@
    "name": "Sarah - Mature, Reassuring, Confident (premade) + soft post_fx",
    "post_fx": "rubberband=pitch=1.33:formant=preserved:pitchq=quality:window=long:transients=smooth,atempo=0.95  (soft, natural, not robotic; median F0 ~300 Hz; owner 2026-11-30: 기계음 제거 — formant shift/lowpass 금지)"
   },
-  "rule_2026-11-30": "OWNER ORDER 2026-11-30 (updated): Croco = cute little BOY voice (Will premade + boy post_fx); Pebble = soft, natural, NOT robotic (Sarah + gentle +5 st, formant preserved, high-quality rubberband). Narrator Jessica unchanged. Apply post_fx (ffmpeg -af) to every croco/pebble TTS clip before mixing. Roles must not overlap: croco = male-based boy timbre ~270 Hz, pebble = female-based soft ~300 Hz, narrator ~225 Hz. Never use formant=shifted or pitch > 1.6 on Pebble (robotic). Samples: reports/voice-samples-2026-11-30/v2/. Library voices imitating known characters are forbidden; ElevenLabs voice design is not permitted for this API key."
+  "rule_2026-11-30": "OWNER ORDER 2026-11-30 (updated): Croco = cute little BOY voice (Will premade + boy post_fx); Pebble = soft, natural, NOT robotic (Sarah + gentle +5 st, formant preserved, high-quality rubberband). Narrator Jessica unchanged. Apply post_fx (ffmpeg -af) to every croco/pebble TTS clip before mixing. Roles must not overlap: croco = male-based boy timbre ~270 Hz, pebble = female-based soft ~300 Hz, narrator ~225 Hz. Never use formant=shifted or pitch > 1.6 on Pebble (robotic). Samples: reports/voice-samples-2026-11-30/v2/. Library voices imitating known characters are forbidden; ElevenLabs voice design is not permitted for this API key.",
+  "animal:cat": {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura - Enthusiast, Quirky Attitude (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-11-29 V2 run (young, playful, high-energy; not used by narrator/croco/pebble — former croco voice before 11-30 owner change)",
+   "post_fx": "none"
+  }
  }
 }
