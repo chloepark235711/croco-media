@@ -1,0 +1,15 @@
+import json,subprocess,sys
+S=sys.argv[1]
+V={"narrator":"cgSgspJ2msm6clMCkdW9","croco":"bIHbv24MWmeRgasZH58o","pebble":"EXAVITQu4vr4xnSDxMaL","animal:cat":"FGY2WhTYpPnrIDTdsKH5"}
+L=json.load(open(S+"/tools/lines.json")); tot=0
+for ep,ls in L.items():
+  for i,(t,sp,tx) in enumerate(ls):
+    body={"text":tx,"model_id":"eleven_multilingual_v2","voice_settings":({"stability":0.2,"similarity_boost":0.75,"style":0.8,"use_speaker_boost":True} if sp.startswith("animal:") else {"stability":0.35,"similarity_boost":0.8,"style":0.5,"use_speaker_boost":True})}
+    out=f"{S}/tts/{ep}-{i}.mp3"; open(S+"/tts/b.json","w").write(json.dumps(body))
+    r=subprocess.run(["curl","-sS","-m","60","-X","POST",f"https://api.elevenlabs.io/v1/text-to-speech/{V[sp]}?output_format=mp3_44100_128","-H","Content-Type: application/json","--data","@"+S+"/tts/b.json","-o",out,"-w","%{http_code}"],capture_output=True,text=True)
+    FX={"croco":"asetrate=44100*1.20,aresample=44100,atempo=1/1.20,rubberband=pitch=1.55:formant=preserved:pitchq=quality:window=long:transients=smooth,highpass=f=120","pebble":"rubberband=pitch=1.33:formant=preserved:pitchq=quality:window=long:transients=smooth,atempo=0.95"}  # owner 2026-11-30: cute, non-overlapping
+    if sp in FX:
+      subprocess.run(["ffmpeg","-v","error","-y","-i",out,"-af",FX[sp],"-b:a","128k",out+".fx.mp3"],check=True); subprocess.run(["mv",out+".fx.mp3",out],check=True)
+    d=subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",out],capture_output=True,text=True).stdout.strip()
+    tot+=len(tx); print(ep,i,sp,r.stdout,d,tx)
+print("chars",tot)

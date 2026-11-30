@@ -1,0 +1,71 @@
+{
+ "episode": "20261130-02",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "4569bdf32dd5c01e786ae72703c50aa69db6523d5809ad88af41db31042b7be7",
+   "request_id": "01a22a6d-daef-7392-af62-b10660ebaf51",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "reference": "reference/croco-face.png (fc7d5246\u2026)",
+   "qa": "PASS"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "1eb083761510d9662d00749521949067b70487122bcef68f0a2b4029ab7bf5ba",
+   "request_id": "01a22a6b-bf29-74b4-adda-fd376edd1e11",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "reference": "reference/croco-face.png (fc7d5246\u2026)",
+   "qa": "PASS"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "a072254dbb088b6bc01d61b8a3caafc0f5c5f8ada060ee33e458a4a5feac8503",
+   "request_id": "01a22a6e-2156-7f8d-9cd0-eb88d05d9868",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "reference": "reference/croco-face.png (fc7d5246\u2026)",
+   "qa": "PASS"
+  },
+  {
+   "file": "rejected/scene-01-v1.mp4",
+   "sha256": "1c64807b8283db2bcd96b40bdb0f03c1150a5d75dc15f9b447dea09937cecdf1",
+   "request_id": "01a22a6b-bdfe-72fe-a583-816aa1801703",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "reference": "reference/croco-face.png (fc7d5246\u2026)",
+   "qa": "REJECTED"
+  },
+  {
+   "file": "rejected/scene-03-v1.mp4",
+   "sha256": "e6e1510e26f6e74ffcf1908c5b359d308fa2c892536a027bc79043d9e6a9daaf",
+   "request_id": "01a22a6b-c04a-7997-b130-67e8b85a1eb8",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "reference": "reference/croco-face.png (fc7d5246\u2026)",
+   "qa": "REJECTED"
+  }
+ ],
+ "final": {
+  "file": "final-20261130-02.mp4",
+  "sha256": "3b66689b387952402d479bbd353a260a37ec15b447b18be0b76b0563a8756df3",
+  "duration": 12.0,
+  "size": "1080x1920"
+ }
+}
