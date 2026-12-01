@@ -1,0 +1,39 @@
+{
+ "episode": "20261201-02",
+ "date": "2026-12-01",
+ "model": "kling-video/v4.0/reference-to-video",
+ "reference": "reference/croco-face.png (sha256 fc7d5246…, image_urls 1)",
+ "resolution": "720p",
+ "aspect_ratio": "9:16",
+ "test": false,
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "8b4aefdac03e3b942831d13e5094af0fe4f81944436363c07d5bc303b3689edc",
+   "request_id": "01a22f91-ad9f-7d8d-8e8d-3064773ba037",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": "used 0-2.75s (profile/open mouth after 2.9s trimmed)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "430fc4777b667e9a9b9ab988a1052c827b34937a0212b30f10d0d58fcdb48057",
+   "request_id": "01a22f91-aee7-7016-b25b-f80f8bf72008",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": "used 0-3.35s (Pebble open mouth after 3.4s trimmed)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "1b5f5198da01e41d7e51efb022d08ea8671971a793d9439e3c087ebec86d1e8a",
+   "request_id": "01a22f91-b00f-7e4c-b0f8-06b8107f4fa4",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": ""
+  }
+ ],
+ "final": {
+  "file": "final-20261201-02.mp4",
+  "sha256": "3350bdd7560c429ac8e09ba08b3e3d373da7671d36dc8e4eb1ca253dc750911f"
+ }
+}

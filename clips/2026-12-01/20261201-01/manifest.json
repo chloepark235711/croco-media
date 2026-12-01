@@ -1,0 +1,51 @@
+{
+ "episode": "20261201-01",
+ "date": "2026-12-01",
+ "model": "kling-video/v4.0/reference-to-video",
+ "reference": "reference/croco-face.png (sha256 fc7d5246…, image_urls 1)",
+ "resolution": "720p",
+ "aspect_ratio": "9:16",
+ "test": false,
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "c02d2889a460cb2ec7d14c50fab32a0cb05459dd9a054dea1595986eff121582",
+   "request_id": "01a22f91-aa2f-7d1e-a0c1-de41606e44db",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": "retry (closed-mouth EXTRA_NEG); original 01a22f8f… rejected: lower teeth ~3.0s"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "c7a0a1a5e4f2c9157dd505751ddce9e92eebc943576b45ee3e4f805b2a80ef0d",
+   "request_id": "01a22f94-3d63-7e2e-86ae-f0929eae4985",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": "retry; original 01a22f91-ab57… rejected: lower teeth"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "c2b0cc081a14d4eb0d9d9f8ce840163b06f80cb079604311f78e79be4f0d0fb0",
+   "request_id": "01a22f91-ac6e-70c4-ab5b-b273e8210238",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": ""
+  }
+ ],
+ "final": {
+  "file": "final-20261201-01.mp4",
+  "sha256": "0d2303837c53c9bc06e6e12ceb3f9db2bc188da6122541eb069e1c36246122d1"
+ },
+ "rejected": [
+  {
+   "file": "rejected/scene-01-lowerteeth.mp4",
+   "request_id": "01a22f8f-d844-7596-a5e3-a8a24bf3f93f",
+   "price": 0.5028
+  },
+  {
+   "file": "rejected/scene-02-lowerteeth.mp4",
+   "request_id": "01a22f91-ab57-782a-bbb6-4290f17d4044",
+   "price": 0.5028
+  }
+ ]
+}
