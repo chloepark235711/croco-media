@@ -366,6 +366,22 @@
    "status": "draft",
    "final": "clips/2026-11-30/20261130-02/final-20261130-02.mp4",
    "sha256": "3b66689b387952402d479bbd353a260a37ec15b447b18be0b76b0563a8756df3"
+  },
+  {
+   "id": "20261201-01",
+   "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
+   "slot": "2026-12-01T12:00 America/Denver",
+   "buffer_id": "6b0e3b5548bc0a8b6ed588f1",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
+  },
+  {
+   "id": "20261201-02",
+   "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
+   "slot": "2026-12-01T17:00 America/Denver",
+   "buffer_id": "6b0e3b56ea667602cb80d90b",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
   }
  ],
  "hold": [
@@ -481,18 +497,6 @@
    "goal": "slow side-to-side sway in place with a soft breeze, gentle leaves (no flashing)"
   },
   {
-   "id": "N42",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Are You Okay?",
-   "goal": "empathy: Pebble drops a block (no falling), Croco asks 'Are you okay?', helps pick it up"
-  },
-  {
-   "id": "N43",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Woof? (puppy)",
-   "goal": "animal sounds: small round puppy says woof; same format as Meow (basket peek)"
-  },
-  {
    "id": "N44",
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Hold Hands",
@@ -503,12 +507,30 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Nod Yes, Shake No",
    "goal": "copy-the-move: slow head nod yes and slow head shake no"
+  },
+  {
+   "id": "N46",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Quack? (duckling)",
+   "goal": "animal sounds: small round yellow duckling on the grass (no pond/water) says quack; bush-peek format"
+  },
+  {
+   "id": "N47",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Pat Your Tummy",
+   "goal": "copy-the-move: slow tummy pats and gentle tummy circles in place"
+  },
+  {
+   "id": "N48",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Take a Breath",
+   "goal": "calming down: slow breath in, slow breath out together (closed mouths, no crying)"
   }
  ],
  "series": {
-  "Guess with Croco": 11,
+  "Guess with Croco": 12,
   "Move with Croco": 7,
-  "Croco & Pebble": 8
+  "Croco & Pebble": 9
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -532,7 +554,8 @@
   "2026-11-28 20:00 run: Higgsfield API credits restored (first success since 11-24). Flap (Move 6) + Good Night (C&P 8) generated, 5 requests (1 retry), $2.514. Drafted Buffer 11-29 12:00/17:00. New voices: croco=Laura, pebble=Sarah. Rock Teddy (20261126-01) still blocked/unnumbered; when made it becomes the next Move number.",
   "2026-11-30 OWNER: 악어·거북이 목소리 귀엽게 + 서로 겹치지 않게, 나레이션 유지 → voices.post_fx 피치 규칙 추가 (croco +3st, pebble +7st). 샘플 reports/voice-samples-2026-11-30/.",
   "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
-  "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published."
+  "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published.",
+  "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
@@ -560,6 +583,13 @@
    "name": "Laura - Enthusiast, Quirky Attitude (premade)",
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-11-29 V2 run (young, playful, high-energy; not used by narrator/croco/pebble — former croco voice before 11-30 owner change)",
+   "post_fx": "none"
+  },
+  "animal:dog": {
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam - Energetic, Social Media Creator (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-11-30 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat)",
    "post_fx": "none"
   }
  }
