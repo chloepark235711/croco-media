@@ -382,6 +382,22 @@
    "slot": "2026-12-01T17:00 America/Denver",
    "buffer_id": "6b0e3b56ea667602cb80d90b",
    "status": "Buffer draft — awaiting 08:00 Morning Review"
+  },
+  {
+   "id": "20261202-01",
+   "title": "Move with Croco 8: Nod Yes, Shake No! 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
+   "slot": "2026-12-02T12:00 America/Denver",
+   "buffer_id": "6b0f8cc84d8d8b8a735b8c27",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
+  },
+  {
+   "id": "20261202-02",
+   "title": "Croco & Pebble 10: Gentle, Gentle! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
+   "slot": "2026-12-02T17:00 America/Denver",
+   "buffer_id": "6b0f8cc8a547c92df8380430",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
   }
  ],
  "hold": [
@@ -437,12 +453,6 @@
    "goal": "patience: wait for the swing/slide turn, count 1-2-3 calmly"
   },
   {
-   "id": "N28",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Gentle Hands",
-   "goal": "being gentle: pat a small flower softly, 'gentle, gentle'"
-  },
-  {
    "id": "N30",
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Say Hello!",
@@ -453,12 +463,6 @@
    "series": "Guess with Croco",
    "title": "Guess with Croco: One, Two, Three Leaves",
    "goal": "counting 1-3 with big autumn leaves (no flashing)"
-  },
-  {
-   "id": "N33",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Gentle Hands with a Little Bird",
-   "goal": "being gentle: wave softly at a bird, no touching, 'gentle, gentle'"
   },
   {
    "id": "N34",
@@ -503,12 +507,6 @@
    "goal": "safety/kindness: hold hands to walk together slowly in the garden path"
   },
   {
-   "id": "N45",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Nod Yes, Shake No",
-   "goal": "copy-the-move: slow head nod yes and slow head shake no"
-  },
-  {
    "id": "N46",
    "series": "Guess with Croco",
    "title": "Guess with Croco: Who Says Quack? (duckling)",
@@ -525,12 +523,30 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Take a Breath",
    "goal": "calming down: slow breath in, slow breath out together (closed mouths, no crying)"
+  },
+  {
+   "id": "N49",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Where Is the Ball? (in / out of the box)",
+   "goal": "position words in/out: round red ball goes in a box and comes out, slow motion"
+  },
+  {
+   "id": "N50",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Wiggle Your Fingers",
+   "goal": "copy-the-move: slow finger wiggles up high and down low (no waving)"
+  },
+  {
+   "id": "N51",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Play Together",
+   "goal": "inviting a friend to play: roll a soft ball back and forth slowly"
   }
  ],
  "series": {
   "Guess with Croco": 12,
-  "Move with Croco": 7,
-  "Croco & Pebble": 9
+  "Move with Croco": 8,
+  "Croco & Pebble": 10
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
