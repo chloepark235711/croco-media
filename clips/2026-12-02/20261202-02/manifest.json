@@ -1,0 +1,47 @@
+{
+ "episode": "20261202-02",
+ "date": "2026-12-02",
+ "model": "kling-video/v4.0/reference-to-video",
+ "reference": "reference/croco-face.png (sha256 fc7d5246\u2026, image_urls 1)",
+ "resolution": "720p",
+ "aspect_ratio": "9:16",
+ "test": false,
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "ada2dd8e6adf2f30eaaa25f3659eefb81f5bfc05540c0c4902349954629d6b49",
+   "request_id": "01a234b7-f168-74eb-aaaa-426da2294fc8",
+   "seconds": 4,
+   "price": 0.5028
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "673ad8b6d8249885b9832739e03373199c569efffd2d481ca1a14f7c38bb7b75",
+   "request_id": "01a234b9-f5fb-7575-9927-e86c6661f327",
+   "seconds": 4,
+   "price": 0.5028,
+   "note": "retry (closed-mouth, four-legs EXTRA_NEG); original 01a234b7-f26b\u2026 rejected: Croco open mouth + tongue ~1.5s (rejected/scene-02-fail.mp4)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "b8607305be1bc97084cf0b49096783f5a245ebf61145ded3bebdcfd2b1705530",
+   "request_id": "01a234b7-f379-7c48-8b03-065b7e7fda59",
+   "seconds": 4,
+   "price": 0.5028
+  }
+ ],
+ "final": {
+  "file": "final-20261202-02.mp4",
+  "sha256": "8b355d3b3336a41c72ab0a0a442da4fad226d22d234b07b8bfc1169f0d0fdcbc",
+  "duration": 12.0,
+  "size": "1080x1920"
+ },
+ "rejected": [
+  {
+   "file": "rejected/scene-02-fail.mp4",
+   "sha256": "f56bac112db4b6a83d39b8f2dfe0b06188085ea5b099c5db52a173a583789bcf",
+   "request_id": "01a234b7-f26b-710c-818e-0452dfb4e9a0",
+   "price": 0.5028
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "episode": "20261202-01",
+ "date": "2026-12-02",
+ "model": "kling-video/v4.0/reference-to-video",
+ "reference": "reference/croco-face.png (sha256 fc7d5246\u2026, image_urls 1)",
+ "resolution": "720p",
+ "aspect_ratio": "9:16",
+ "test": false,
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "07b8c7055c4d9b22bea02c5cbc784ec17fdc93794751fcda3cb7b42807d59b95",
+   "request_id": "01a234b6-6e97-7148-ad2f-1b6b6550dbf8",
+   "seconds": 4,
+   "price": 0.5028
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "3904a58f190d44a93f0f2602148fa1a8980987e16bbd7dcae44da8ac1533ae3f",
+   "request_id": "01a234b7-ef18-748c-a099-6bcca7097668",
+   "seconds": 4,
+   "price": 0.5028
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "6e9b67902c49d7f049551166ede83ce9cf10adfab89046e3bdc71c4dc69a49ea",
+   "request_id": "01a234b7-f048-7949-88b9-b0529ef3bbbd",
+   "seconds": 4,
+   "price": 0.5028
+  }
+ ],
+ "final": {
+  "file": "final-20261202-01.mp4",
+  "sha256": "f4314395c59accffe426a2be4d8f032d123ccc1b62a3e1523df8d8678bbff2e3",
+  "duration": 12.0,
+  "size": "1080x1920"
+ }
+}
