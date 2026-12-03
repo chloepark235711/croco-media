@@ -389,7 +389,7 @@
    "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
    "slot": "2026-12-02T12:00 America/Denver",
    "buffer_id": "6b0f8cc84d8d8b8a735b8c27",
-   "status": "Buffer draft — awaiting 08:00 Morning Review"
+   "status": "Buffer draft — NOT released (slot passed, still draft at 2026-12-02 20:03 MST)"
   },
   {
    "id": "20261202-02",
@@ -397,7 +397,27 @@
    "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
    "slot": "2026-12-02T17:00 America/Denver",
    "buffer_id": "6b0f8cc8a547c92df8380430",
-   "status": "Buffer draft — awaiting 08:00 Morning Review"
+   "status": "Buffer draft — NOT released (slot passed, still draft at 2026-12-02 20:03 MST)"
+  },
+  {
+   "id": "20261203-01",
+   "title": "Guess with Croco 13: Where Is the Ball? 📦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "position words in/out: red ball in a box (Guess with Croco 13)",
+   "slot": "2026-12-03T12:00 America/Denver",
+   "buffer_id": "6b10def56393f7b525d594e4",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-03/20261203-01/final-20261203-01.mp4",
+   "sha256": "7f18969d885bce8bcbfe92e89efb1326d0d79afc623cb63d2cc8f8d5d5c89607"
+  },
+  {
+   "id": "20261203-02",
+   "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
+   "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
+   "slot": "2026-12-03T17:00 America/Denver",
+   "buffer_id": "6b10def66393f7b525d59518",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-03/20261203-02/final-20261203-02.mp4",
+   "sha256": "c27f460eca71fedd2a6432aeb8b74eaaf2eecd57197ca5007e600a07451a1aa9"
   }
  ],
  "hold": [
@@ -519,34 +539,34 @@
    "goal": "copy-the-move: slow tummy pats and gentle tummy circles in place"
   },
   {
-   "id": "N48",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Let's Take a Breath",
-   "goal": "calming down: slow breath in, slow breath out together (closed mouths, no crying)"
-  },
-  {
-   "id": "N49",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Where Is the Ball? (in / out of the box)",
-   "goal": "position words in/out: round red ball goes in a box and comes out, slow motion"
-  },
-  {
    "id": "N50",
    "series": "Move with Croco",
    "title": "Move with Croco: Wiggle Your Fingers",
    "goal": "copy-the-move: slow finger wiggles up high and down low (no waving)"
   },
   {
-   "id": "N51",
+   "id": "N52",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Big Ball, Little Ball",
+   "goal": "size words big/little with two plain balls (avoid overlap with Move 'Big and Small' moves)"
+  },
+  {
+   "id": "N53",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Roll Your Arms",
+   "goal": "copy-the-move: slow arm rolls forward in place, sitting (no jumping)"
+  },
+  {
+   "id": "N54",
    "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Let's Play Together",
-   "goal": "inviting a friend to play: roll a soft ball back and forth slowly"
+   "title": "Croco & Pebble: Can I Play Too?",
+   "goal": "joining play politely: ask 'Can I play too?' and roll a soft ball together (replaces N51)"
   }
  ],
  "series": {
-  "Guess with Croco": 12,
+  "Guess with Croco": 13,
   "Move with Croco": 8,
-  "Croco & Pebble": 10
+  "Croco & Pebble": 11
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -571,7 +591,8 @@
   "2026-11-30 OWNER: 악어·거북이 목소리 귀엽게 + 서로 겹치지 않게, 나레이션 유지 → voices.post_fx 피치 규칙 추가 (croco +3st, pebble +7st). 샘플 reports/voice-samples-2026-11-30/.",
   "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
   "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published.",
-  "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published."
+  "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published.",
+  "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
