@@ -1,0 +1,69 @@
+{
+ "episode": "20261203-02",
+ "publish_date": "2026-12-03",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141 (image_urls x1)",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "tag": "1",
+   "request_id": "01a239de-fd26-7277-89a1-b5f4628d1437",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "c71a8b6a9367ae2f1bd67f8c36f560809e8c1ed56da9fa35f41858b5d04d4358"
+  },
+  {
+   "file": "rejected/scene-02-fail.mp4",
+   "tag": "2-rejected",
+   "request_id": "01a239de-fe39-79d1-8c01-abc86ac23f58",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "ae5fbf4b557e664bafdc3c60e9f0c99b08000cb083702843e35efcff558ec2ae"
+  },
+  {
+   "file": "rejected/scene-03-fail.mp4",
+   "tag": "3-rejected",
+   "request_id": "01a239de-ff5f-7621-b99c-c7e038531039",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "d03a3d985a6cbd92c28cc039109042a8b3426356118fa37cf8ea0b5511c9097f"
+  },
+  {
+   "file": "scene-02.mp4",
+   "tag": "2-retry",
+   "request_id": "01a239e2-fac5-7b26-b5fe-3673e3ba8577",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "913b7d6f6e9f03400d00427e7b52cfff83789c67fe5a41a7f120beada4f87c5f"
+  },
+  {
+   "file": "scene-03.mp4",
+   "tag": "3-retry",
+   "request_id": "01a239e2-fc1e-7f7b-a7f1-e77c1d616a52",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "5e3c24fd6e103d87372493e4f967c66ff9d3877842c8e4e4a57460dc062e9dce"
+  }
+ ],
+ "edit_note": "scene-03 trimmed to 0.4-3.2s (later frames wider grin); last frame held 1.2s",
+ "final": {
+  "file": "final-20261203-02.mp4",
+  "sha256": "c27f460eca71fedd2a6432aeb8b74eaaf2eecd57197ca5007e600a07451a1aa9",
+  "seconds": 12,
+  "size": "1080x1920"
+ }
+}

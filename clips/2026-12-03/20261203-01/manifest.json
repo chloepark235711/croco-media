@@ -1,0 +1,57 @@
+{
+ "episode": "20261203-01",
+ "publish_date": "2026-12-03",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141 (image_urls x1)",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "tag": "1",
+   "request_id": "01a239dd-00d1-799c-89da-b2b63847402b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "803fb3f141edada2cf234df74dad57c895d5a732ef77b263175122b0d9145bb6"
+  },
+  {
+   "file": "scene-02.mp4",
+   "tag": "2",
+   "request_id": "01a239de-faaf-786c-b4c6-b16cb26f7813",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "382ba5cfa16adcd9db8dea69c211a838aec26b0e2dae407eb79e93d6c25745c7"
+  },
+  {
+   "file": "rejected/scene-03-fail.mp4",
+   "tag": "3-rejected",
+   "request_id": "01a239de-fbd1-70de-8bb3-9f7bd8c3b666",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "378d8c7f4e4a72e2bf7f71473eb6cea430b06bb12d9d7006cac6461fe1c7237d"
+  },
+  {
+   "file": "scene-03.mp4",
+   "tag": "3-retry",
+   "request_id": "01a239e2-f96c-764f-8ec4-5f86134b3815",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "sha256": "38caabff3f5addcae80a7f9fcb7036a04a057c513e7a2f5a965b20608df74378"
+  }
+ ],
+ "final": {
+  "file": "final-20261203-01.mp4",
+  "sha256": "7f18969d885bce8bcbfe92e89efb1326d0d79afc623cb63d2cc8f8d5d5c89607",
+  "seconds": 12,
+  "size": "1080x1920"
+ }
+}
