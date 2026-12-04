@@ -1,0 +1,54 @@
+{
+ "episode": "20261204-01",
+ "date_publish": "2026-12-04",
+ "scenes": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-04/20261204-01/scene-01.mp4",
+   "sha256": "e1c35c4ba621df67ae66b461845d92b2282cf2b85dfac2e7f4af5d7eca2ecb2f",
+   "request_id": "01a23f02-f30e-7afc-92ac-520af7c50810",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false
+  },
+  {
+   "scene": 2,
+   "file": "clips/2026-12-04/20261204-01/scene-02.mp4",
+   "sha256": "e394d68ab129374b8f161f420961892a8d7c4245a84b0b6ccfceaee3a7c0cf92",
+   "request_id": "01a23f03-ff62-70be-813f-f13e1819fe75",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false
+  },
+  {
+   "scene": 3,
+   "file": "clips/2026-12-04/20261204-01/scene-03.mp4",
+   "sha256": "e3cac584fc8f6ee63b0288fa50a0b8f576e97879aeab7bb7203544f748513182",
+   "request_id": "01a23f06-9bd2-7567-8ab9-9dd89a992ab8",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": true
+  }
+ ],
+ "test": false,
+ "rejected": [
+  {
+   "scene": 3,
+   "file": "clips/2026-12-04/20261204-01/rejected/scene-03.mp4",
+   "sha256": "589f8b9ec0e06ac7c186cb11cdbef2e9b8c0f1b6e6cd58c05440204bbfb36e7f",
+   "request_id": "01a23f04-00bc-7675-8bf7-81646f713a91",
+   "price": 0.5028,
+   "reason": "입 벌림(끝 1.5초) + 무표정"
+  }
+ ],
+ "final": {
+  "file": "clips/2026-12-04/20261204-01/final-20261204-01.mp4",
+  "sha256": "9caa0f969c1b3525608f9cd1f7e6364deecf19d48004ca33b3d6eb4ef44375b3"
+ }
+}

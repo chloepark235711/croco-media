@@ -1,0 +1,45 @@
+{
+ "episode": "20261204-02",
+ "date_publish": "2026-12-04",
+ "scenes": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-04/20261204-02/scene-01.mp4",
+   "sha256": "eea7590c1a575ff4402225f564180533eeebb284371900af5b791ee3c6799825",
+   "request_id": "01a23f04-0246-7504-beb1-b92efcff7e94",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false
+  },
+  {
+   "scene": 2,
+   "file": "clips/2026-12-04/20261204-02/scene-02.mp4",
+   "sha256": "ffbde8acff1f86721171ab58d13e4110eb676e96c991e382ee2609864ea7f246",
+   "request_id": "01a23f04-038e-7fa7-bcc8-e78b9e2db13a",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false
+  },
+  {
+   "scene": 3,
+   "file": "clips/2026-12-04/20261204-02/scene-03.mp4",
+   "sha256": "bbb97169803f3711cdec16fa66fb35c9ba07dbe4fbd1d5e4ca583c23aea6c7df",
+   "request_id": "01a23f04-04b7-7771-94f3-6b7bbaac8a6d",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false
+  }
+ ],
+ "test": false,
+ "edit_note": "scene-01 0-2.75s only (2.9s부터 입 벌림 구간 제외), last frame held 1.25s",
+ "final": {
+  "file": "clips/2026-12-04/20261204-02/final-20261204-02.mp4",
+  "sha256": "c02f6ef176f703789d5e745b3133b5ebfa80b7a2bad70a68612fb9243f541cfa"
+ }
+}
