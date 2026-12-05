@@ -459,6 +459,22 @@
    "status": "Buffer draft — awaiting Morning Review",
    "final": "clips/2026-12-04/20261204-02/final-20261204-02.mp4",
    "sha256": "c02f6ef176f703789d5e745b3133b5ebfa80b7a2bad70a68612fb9243f541cfa"
+  },
+  {
+   "id": "20261205-01",
+   "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "one color in nature: blue sky + blue flower (Guess with Croco 15)",
+   "slot": "2026-12-05T12:00 America/Denver",
+   "buffer_id": "6b1382cf7dfe7571aa241602",
+   "status": "Buffer draft — awaiting Morning Review"
+  },
+  {
+   "id": "20261205-02",
+   "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
+   "topic": "joining play politely: 'Can I play too?' (Croco & Pebble 12)",
+   "slot": "2026-12-05T17:00 America/Denver",
+   "buffer_id": "6b1382cf440ea3142957e4c5",
+   "status": "Buffer draft — awaiting Morning Review"
   }
  ],
  "hold": [
@@ -488,12 +504,6 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Tiptoe and Stomp",
    "goal": "quiet/loud: soft tiptoe steps in place vs gentle stomps (no jumping)"
-  },
-  {
-   "id": "N23",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: What Color Is the Sky? (blue)",
-   "goal": "one color in nature: blue sky, blue flower; same format as green"
   },
   {
    "id": "N24",
@@ -586,12 +596,6 @@
    "goal": "size words big/little with two plain balls (avoid overlap with Move 'Big and Small' moves)"
   },
   {
-   "id": "N54",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Can I Play Too?",
-   "goal": "joining play politely: ask 'Can I play too?' and roll a soft ball together (replaces N51)"
-  },
-  {
    "id": "N55",
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Wash the Apples",
@@ -608,12 +612,30 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Shake Your Hands",
    "goal": "copy-the-move: slow gentle hand shakes up high then down low, then stop (no waving, no jumping)"
+  },
+  {
+   "id": "N58",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Nod Like a Sleepy Owl",
+   "goal": "copy-the-move: slow head tilts left and right, then a still pause (no flapping, no jumping)"
+  },
+  {
+   "id": "N59",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Is Bigger? (elephant toy vs mouse toy)",
+   "goal": "size compare with two plain soft toys, one at a time; no real animals"
+  },
+  {
+   "id": "N60",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Build Together",
+   "goal": "cooperation: stack three soft plain blocks together, say 'Your turn, my turn' (Croco-solo close-ups to limit Pebble scenes)"
   }
  ],
  "series": {
-  "Guess with Croco": 14,
+  "Guess with Croco": 15,
   "Move with Croco": 9,
-  "Croco & Pebble": 11
+  "Croco & Pebble": 12
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -639,7 +661,8 @@
   "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
   "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published.",
   "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published.",
-  "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29."
+  "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29.",
+  "2026-12-04 V2: Pebble 장면 재현성 낮음 (등껍질 진보라·마디 무늬·점 과다 반복). Pebble 씬은 에피소드당 1개로 제한, 예산 여유 확보 권장."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
