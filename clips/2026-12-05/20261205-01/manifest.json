@@ -1,0 +1,59 @@
+{
+ "episode": "20261205-01",
+ "date_publish": "2026-12-05",
+ "scenes": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-05/20261205-01/scene-01.mp4",
+   "sha256": "ca4c5aa40365ed83c40b931db597163eea339f3b65f974a4f998e113c684d8e5",
+   "request_id": "01a2442e-e7e3-76b6-954c-3cf6c5124eb0",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": true,
+   "used_range": "0-4.0"
+  },
+  {
+   "scene": 2,
+   "file": "clips/2026-12-05/20261205-01/scene-02.mp4",
+   "sha256": "05695b728af243d9d1d747a80fe25e1907ffa0639b03c476dbc9bf64b36fa7aa",
+   "request_id": "01a2442a-5aa7-76a7-a452-a62478ba2e3d",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false,
+   "used_range": "0-4.0"
+  },
+  {
+   "scene": 3,
+   "file": "clips/2026-12-05/20261205-01/scene-03.mp4",
+   "sha256": "9b801c85e88bc57b6d59311ecde8a075c1bfff82ad13be1c7ff990cc3ee71770",
+   "request_id": "01a2442a-5bb3-74f3-a9d0-5a0bbec20df1",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": false,
+   "used_range": "0-4.0"
+  }
+ ],
+ "test": false,
+ "rejected": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-05/20261205-01/rejected/scene-01.mp4",
+   "sha256": "fb39bb606abfae933928d503186df5425102f9abe3b845668bc2f60396d17716",
+   "request_id": "01a24428-d841-7c57-a6c6-a8ad7b18b3c3",
+   "price": 0.5028,
+   "reason": "2.5초부터 위 이빨 3개 보임 (>2) + 1.5초 한쪽 눈 감은 표정"
+  }
+ ],
+ "final": {
+  "file": "clips/2026-12-05/20261205-01/final-20261205-01.mp4",
+  "sha256": "d868f25d3fa7c2eaa4a571842402418cd073d2a16ec7b40400e8b371fce0351d",
+  "resolution": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices, -14.5 LUFS"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "episode": "20261205-02",
+ "date_publish": "2026-12-05",
+ "scenes": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-05/20261205-02/scene-01.mp4",
+   "sha256": "50cec08cbb733128c9dc6fc14539a0d70d0c3d782019e585361faa50a557d5e0",
+   "request_id": "01a2442e-e918-7fe6-bb13-172079fa7518",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": true,
+   "used_range": "0-1.9 (1.0초 반쯤 감은 눈 0.25초 포함; 2.0초 이후 공 떨어짐·옆모습 제외)"
+  },
+  {
+   "scene": 2,
+   "file": "clips/2026-12-05/20261205-02/scene-02.mp4",
+   "sha256": "c5af56713ac73ca7de429d08c5ab9400360dbdeba2fd9cec3ee92eb6e8b01140",
+   "request_id": "01a2442e-ea86-7854-ba0c-7f6604e739da",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "price": 0.5028,
+   "test": false,
+   "retry": true,
+   "used_range": "0-4.0 at 1.25x slow + last frame hold 2.3s"
+  }
+ ],
+ "test": false,
+ "rejected": [
+  {
+   "scene": 1,
+   "file": "clips/2026-12-05/20261205-02/rejected/scene-01.mp4",
+   "sha256": "57d2fc516166227b711c211d15f2aa622e0e68c3cf405bd04f045f69c3d2cc11",
+   "request_id": "01a2442a-5cd1-76ac-8329-173ac18a69d0",
+   "price": 0.5028,
+   "reason": "구석에 작은 보라 거북 장난감(Pebble 닮음) + 이빨 4개 의심 + 반쯤 감은 눈"
+  },
+  {
+   "scene": 2,
+   "file": "clips/2026-12-05/20261205-02/rejected/scene-02.mp4",
+   "sha256": "b2d86a2422209bf7232a4ff414e3f90eecd2aa0982df63c420341267101d678d",
+   "request_id": "01a2442a-5de7-7035-858e-48361cfde7a1",
+   "price": 0.5028,
+   "reason": "Pebble 등껍질 진보라·마디 무늬·점 과다(3개 초과)"
+  },
+  {
+   "scene": 3,
+   "file": "clips/2026-12-05/20261205-02/rejected/scene-03.mp4",
+   "sha256": "20d7b937f45934139061901a14d750ea3d1541b24882ef212a2afd1ffcbfa5e1",
+   "request_id": "01a2442a-5f00-7799-a98b-e1f59140bb47",
+   "price": 0.5028,
+   "reason": "Pebble 등껍질 점 과다 + 공이 Pebble에게 굴러가지 않음; 예산상 재시도 불가 → 2씬 구성"
+  }
+ ],
+ "final": {
+  "file": "clips/2026-12-05/20261205-02/final-20261205-02.mp4",
+  "sha256": "915d8b0faa455fcabd5dc27edbdcd00cb993000e2d516c7993804b79f2239c19",
+  "resolution": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices, -14.5 LUFS"
+ }
+}
