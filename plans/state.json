@@ -174,6 +174,20 @@
    "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
    "date": "2026-12-03",
    "video_id": "La9rr1rA1gk"
+  },
+  {
+   "id": "20261201-01",
+   "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
+   "date": "2026-12-06",
+   "video_id": "ZbtZ52ysEhw"
+  },
+  {
+   "id": "20261201-02",
+   "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
+   "date": "2026-12-06",
+   "video_id": "YZq6zXuHIHE"
   }
  ],
  "drafted": [
@@ -394,7 +408,7 @@
    "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
    "slot": "2026-12-01T12:00 America/Denver",
    "buffer_id": "6b0e3b5548bc0a8b6ed588f1",
-   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-06 12:00 MST (6b0e3b5548bc0a8b6ed588f1)"
+   "status": "PUBLISHED 2026-12-06 via Buffer (ZbtZ52ysEhw)"
   },
   {
    "id": "20261201-02",
@@ -402,7 +416,7 @@
    "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
    "slot": "2026-12-01T17:00 America/Denver",
    "buffer_id": "6b0e3b56ea667602cb80d90b",
-   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-06 17:00 MST (6b0e3b56ea667602cb80d90b)"
+   "status": "PUBLISHED 2026-12-06 via Buffer (YZq6zXuHIHE)"
   },
   {
    "id": "20261202-01",
@@ -663,7 +677,8 @@
   "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published.",
   "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29.",
   "2026-12-04 V2: Pebble 장면 재현성 낮음 (등껍질 진보라·마디 무늬·점 과다 반복). Pebble 씬은 에피소드당 1개로 제한, 예산 여유 확보 권장.",
-  "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00."
+  "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00.",
+  "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
