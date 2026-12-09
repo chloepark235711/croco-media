@@ -202,6 +202,20 @@
    "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
    "date": "2026-12-07",
    "video_id": "50ZjiHKu5DU"
+  },
+  {
+   "id": "20261203-02",
+   "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
+   "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
+   "date": "2026-12-08",
+   "video_id": "40-IBCyDyRM"
+  },
+  {
+   "id": "20261204-01",
+   "title": "Move with Croco 9: Roll, Roll, Roll! 🔄 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
+   "date": "2026-12-08",
+   "video_id": "L0K5BDVjMto"
   }
  ],
  "drafted": [
@@ -464,7 +478,7 @@
    "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
    "slot": "2026-12-03T17:00 America/Denver",
    "buffer_id": "6b10def66393f7b525d59518",
-   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-08 12:00 MST (6b10def66393f7b525d59518)",
+   "status": "PUBLISHED 2026-12-08 (40-IBCyDyRM)",
    "final": "clips/2026-12-03/20261203-02/final-20261203-02.mp4",
    "sha256": "c27f460eca71fedd2a6432aeb8b74eaaf2eecd57197ca5007e600a07451a1aa9"
   },
@@ -474,7 +488,7 @@
    "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
    "slot": "2026-12-04T12:00 America/Denver",
    "buffer_id": "6b122fa087adb08dd0bc6108",
-   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-08 17:00 MST (6b122fa087adb08dd0bc6108)",
+   "status": "PUBLISHED 2026-12-08 (L0K5BDVjMto)",
    "final": "clips/2026-12-04/20261204-01/final-20261204-01.mp4",
    "sha256": "9caa0f969c1b3525608f9cd1f7e6364deecf19d48004ca33b3d6eb4ef44375b3"
   },
