@@ -1,0 +1,53 @@
+{
+ "episode": "20261210-02",
+ "model": "kling-video/v4.0/reference-to-video",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "40a950030f714f4b9a9487a0f9e01c3c70a4d4d7b11f122c90a90d62e0c0b3e4",
+   "request_id": "01a25de8-ebb2-778b-a820-a01dd04cfe62",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "14e9f13ffc3ea47ab1c63fe6d1bbea2a26c12f8df27e09ec8d3a7fda22bb0d0a",
+   "request_id": "01a25dec-1d7f-7618-b45d-d1e7902fccbe",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "b80d8df69663e74d8c9b8b4f8475354e76d8fb0e80a82ca76c37dbac1761d1a1",
+   "request_id": "01a25dea-2bdb-7649-8ab5-bfaa76a30e81",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false
+  }
+ ],
+ "rejected": [
+  {
+   "scene": 2,
+   "request_id": "01a25dea-2aa8-747e-a665-af223fededfa",
+   "reason": "red ball / clown-nose object on Croco's snout",
+   "price": 0.5028
+  }
+ ],
+ "final": {
+  "file": "final-20261210-02.mp4",
+  "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec",
+  "seconds": 14.2,
+  "size": "1080x1920",
+  "lufs": -14.6,
+  "peak_dbfs": -4.0
+ }
+}
