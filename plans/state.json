@@ -216,6 +216,20 @@
    "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
    "date": "2026-12-08",
    "video_id": "L0K5BDVjMto"
+  },
+  {
+   "id": "20261204-02",
+   "title": "Guess with Croco 14: How Many Apples? 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "counting apples 1-3",
+   "date": "2026-12-09",
+   "video_id": "rnY0kzitTnE"
+  },
+  {
+   "id": "20261205-01",
+   "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "color blue (sky, flower)",
+   "date": "2026-12-09",
+   "video_id": "-ClrYQXs6AY"
   }
  ],
  "drafted": [
@@ -517,6 +531,16 @@
    "slot": "2026-12-05T17:00 America/Denver",
    "buffer_id": "6b1382cf440ea3142957e4c5",
    "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-10 12:00 MST (6b1382cf440ea3142957e4c5)"
+  },
+  {
+   "id": "20261210-02",
+   "title": "Move with Croco 10: Tiptoe and Stomp! 🤫 for Toddlers | Croco's Little World #Shorts",
+   "topic": "quiet tiptoe vs loud stomp (opposites quiet/loud)",
+   "slot": "2026-12-10T17:00 America/Denver",
+   "buffer_id": "6b1a184440c646cba9897f0c",
+   "status": "Buffer draft, awaiting Morning Review",
+   "final": "clips/2026-12-10/20261210-02/final-20261210-02.mp4",
+   "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec"
   }
  ],
  "hold": [
@@ -540,12 +564,6 @@
    "series": "Guess with Croco",
    "title": "Guess with Croco: Round or Pointy? (moon & star)",
    "goal": "shapes in the sky: round moon vs star, one at a time, soft night garden, no twinkling flashes"
-  },
-  {
-   "id": "N20",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Tiptoe and Stomp",
-   "goal": "quiet/loud: soft tiptoe steps in place vs gentle stomps (no jumping)"
   },
   {
    "id": "N24",
@@ -672,11 +690,29 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Build Together",
    "goal": "cooperation: stack three soft plain blocks together, say 'Your turn, my turn' (Croco-solo close-ups to limit Pebble scenes)"
+  },
+  {
+   "id": "N61",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Hoo? (owl)",
+   "goal": "animal sounds: small round owl toy-like bird on a low branch says hoo-hoo; calm evening garden, no flashing"
+  },
+  {
+   "id": "N62",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Whisper",
+   "goal": "inside voice: whisper softly next to a sleeping teddy (Croco-solo close-ups, one Pebble scene max)"
+  },
+  {
+   "id": "N63",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Freeze Like a Statue",
+   "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
   }
  ],
  "series": {
   "Guess with Croco": 15,
-  "Move with Croco": 9,
+  "Move with Croco": 10,
   "Croco & Pebble": 12
  },
  "notes": [
