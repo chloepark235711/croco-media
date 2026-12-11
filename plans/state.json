@@ -230,6 +230,13 @@
    "topic": "color blue (sky, flower)",
    "date": "2026-12-09",
    "video_id": "-ClrYQXs6AY"
+  },
+  {
+   "id": "20261205-02",
+   "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
+   "topic": "joining play: 'Can I play too?' (Croco & Pebble 12)",
+   "date": "2026-12-10",
+   "video_id": "bsd4cQzSawE"
   }
  ],
  "drafted": [
@@ -538,9 +545,25 @@
    "topic": "quiet tiptoe vs loud stomp (opposites quiet/loud)",
    "slot": "2026-12-10T17:00 America/Denver",
    "buffer_id": "6b1a184440c646cba9897f0c",
-   "status": "Buffer draft, awaiting Morning Review",
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-10 17:00 passed, still draft in Buffer as of 2026-12-10 20:05 MST. Topic held.",
    "final": "clips/2026-12-10/20261210-02/final-20261210-02.mp4",
    "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec"
+  },
+  {
+   "id": "20261211-01",
+   "title": "Guess with Croco 16: Who Says Hoo? 🦉 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
+   "slot": "2026-12-11T12:00 America/Denver",
+   "buffer_id": "6b1b6a7b9b8eb9c2dd0f283a",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
+  },
+  {
+   "id": "20261211-02",
+   "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
+   "topic": "playing together: peekaboo (Croco & Pebble 13)",
+   "slot": "2026-12-11T17:00 America/Denver",
+   "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
+   "status": "Buffer draft — awaiting 08:00 Morning Review"
   }
  ],
  "hold": [
@@ -606,12 +629,6 @@
    "series": "Guess with Croco",
    "title": "Guess with Croco: What Shape Is the Cookie? (round)",
    "goal": "one shape in food: round cookie, round orange; no eating mess"
-  },
-  {
-   "id": "N39",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Peekaboo!",
-   "goal": "playful social game: hide hands over eyes, 'peekaboo!', closed-mouth smiles"
   },
   {
    "id": "N40",
@@ -692,12 +709,6 @@
    "goal": "cooperation: stack three soft plain blocks together, say 'Your turn, my turn' (Croco-solo close-ups to limit Pebble scenes)"
   },
   {
-   "id": "N61",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Hoo? (owl)",
-   "goal": "animal sounds: small round owl toy-like bird on a low branch says hoo-hoo; calm evening garden, no flashing"
-  },
-  {
    "id": "N62",
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Whisper",
@@ -708,12 +719,30 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Freeze Like a Statue",
    "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
+  },
+  {
+   "id": "N64",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Ribbit? (frog)",
+   "goal": "animal sounds: small round green toy-like frog on a lily-free garden stone (no pond/water) says ribbit"
+  },
+  {
+   "id": "N65",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Spin Your Hands",
+   "goal": "copy-the-move: slow hand rolls in front of the tummy, then stop (sitting, no spinning body)"
+  },
+  {
+   "id": "N66",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Hug Goodbye",
+   "goal": "saying goodbye kindly: gentle hug and 'See you tomorrow!' at the garden gate"
   }
  ],
  "series": {
-  "Guess with Croco": 15,
+  "Guess with Croco": 16,
   "Move with Croco": 10,
-  "Croco & Pebble": 12
+  "Croco & Pebble": 13
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -743,7 +772,8 @@
   "2026-12-04 V2: Pebble 장면 재현성 낮음 (등껍질 진보라·마디 무늬·점 과다 반복). Pebble 씬은 에피소드당 1개로 제한, 예산 여유 확보 권장.",
   "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00.",
   "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00.",
-  "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST."
+  "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST.",
+  "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
@@ -778,6 +808,13 @@
    "name": "Liam - Energetic, Social Media Creator (premade)",
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-11-30 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat)",
+   "post_fx": "none"
+  },
+  "animal:owl": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "name": "Matilda - Knowledgable, Professional (premade, 'upbeat')",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-10 V2 run (upbeat, bright; not used by narrator/croco/pebble/cat/dog)",
    "post_fx": "none"
   }
  }
