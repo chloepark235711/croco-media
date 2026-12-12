@@ -555,7 +555,7 @@
    "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
    "slot": "2026-12-11T12:00 America/Denver",
    "buffer_id": "6b1b6a7b9b8eb9c2dd0f283a",
-   "status": "Buffer draft — awaiting 08:00 Morning Review"
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched)."
   },
   {
    "id": "20261211-02",
@@ -563,7 +563,27 @@
    "topic": "playing together: peekaboo (Croco & Pebble 13)",
    "slot": "2026-12-11T17:00 America/Denver",
    "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
-   "status": "Buffer draft — awaiting 08:00 Morning Review"
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched)."
+  },
+  {
+   "id": "20261212-01",
+   "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
+   "slot": "2026-12-12T12:00 America/Denver",
+   "buffer_id": "6b1cbbc0eb81417f37e84db7",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-12/20261212-01/final-20261212-01.mp4",
+   "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
+  },
+  {
+   "id": "20261212-02",
+   "title": "Move with Croco 11: Sway Like the Wind! 🍃 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
+   "slot": "2026-12-12T17:00 America/Denver",
+   "buffer_id": "6b1cbbc1bc9ba00e32437a11",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-12/20261212-02/final-20261212-02.mp4",
+   "sha256": "541e24a7e545a573b27fff5fe695474563431e4192d65d0029c64c53e0153114"
   }
  ],
  "hold": [
@@ -635,12 +655,6 @@
    "series": "Guess with Croco",
    "title": "Guess with Croco: Whose Feet? (duckling vs bunny)",
    "goal": "look-and-guess: big round paw prints vs small feet, one animal at a time"
-  },
-  {
-   "id": "N41",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Sway Like the Wind",
-   "goal": "slow side-to-side sway in place with a soft breeze, gentle leaves (no flashing)"
   },
   {
    "id": "N44",
@@ -721,12 +735,6 @@
    "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
   },
   {
-   "id": "N64",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Ribbit? (frog)",
-   "goal": "animal sounds: small round green toy-like frog on a lily-free garden stone (no pond/water) says ribbit"
-  },
-  {
    "id": "N65",
    "series": "Move with Croco",
    "title": "Move with Croco: Spin Your Hands",
@@ -737,11 +745,29 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Hug Goodbye",
    "goal": "saying goodbye kindly: gentle hug and 'See you tomorrow!' at the garden gate"
+  },
+  {
+   "id": "N67",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Moo? (cow)",
+   "goal": "animal sounds: small round toy-like calf on a sunny farm meadow says moo; one animal only"
+  },
+  {
+   "id": "N68",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Wiggle Your Toes",
+   "goal": "copy-the-move: sitting on the rug, slow toe wiggles and gentle foot taps (body parts: toes/feet)"
+  },
+  {
+   "id": "N69",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Wait for the Bubble",
+   "goal": "patience/kindness: Croco lets Pebble go first at the garden bench, 'You first!' (one Pebble scene max)"
   }
  ],
  "series": {
-  "Guess with Croco": 16,
-  "Move with Croco": 10,
+  "Guess with Croco": 17,
+  "Move with Croco": 11,
   "Croco & Pebble": 13
  },
  "notes": [
@@ -773,7 +799,8 @@
   "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00.",
   "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00.",
   "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST.",
-  "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released."
+  "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released.",
+  "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
@@ -815,6 +842,13 @@
    "name": "Matilda - Knowledgable, Professional (premade, 'upbeat')",
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-12-10 V2 run (upbeat, bright; not used by narrator/croco/pebble/cat/dog)",
+   "post_fx": "none"
+  },
+  "animal:frog": {
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie - Deep, Confident, Energetic (premade, 'hyped', young)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-11 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat/dog/owl)",
    "post_fx": "none"
   }
  }
