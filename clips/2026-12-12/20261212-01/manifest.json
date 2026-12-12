@@ -1,0 +1,55 @@
+{
+ "episode": "20261212-01",
+ "publish_date": "2026-12-12",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "710a7781f7e4d459c353a59592468d3ed55313122b540957036fe49c1cf47add",
+   "request_id": "01a26835-bf60-7a85-b82d-52604152f18c",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s x1.0 PASS"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "ae835038d568748e94daed8a402ed24ed37c1a638d926dc8b9b29dfe4440f19a",
+   "request_id": "01a26836-cbdc-74e2-a866-6d5eb5c03d0e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-1.6s x1.5 PASS (turns to profile after 1.8s, trimmed)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "60e779646972372c3e59c07eae856dcd39887c48ab0cfcc32ddbaa853e525843",
+   "request_id": "01a26836-cd18-71d1-8a72-c748f7ce9b64",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL: frog morphs into a second crocodile-like character"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "daab4ff2064fab2bf1533e912708b83b61448547983bf14ad9cd728a360eb1a7",
+   "request_id": "01a26838-8070-7ac4-bd2b-896c58f5120e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-3.0s x1.3 PASS retry (frog red throat after 3.3s, trimmed)"
+  }
+ ],
+ "final": {
+  "file": "final-20261212-01.mp4",
+  "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
+ }
+}
