@@ -1,0 +1,59 @@
+{
+ "episode": "20261213-02",
+ "publish_date": "2026-12-13",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "bb7b56a2957f68d16925f02be7930f835c1cdc0a75affcf2cb37575550c9f0c1",
+   "request_id": "01a26d5d-414d-738d-bfb3-72db5278c01c",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-1.3s x1.3 PASS (frontal; head turns to profile after 1.4s, trimmed)"
+  },
+  {
+   "file": "scene-02-fail.mp4",
+   "sha256": "3af08e0c2739c70e84a04cdd6e946d6e2767baef6ed4316a4454160f418f1831",
+   "request_id": "01a26d5d-42ac-7ead-95f4-5ea8dfbf4e2d",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL: Croco side profile (long-looking snout) + open mouth with tongue at 0.5s"
+  },
+  {
+   "file": "scene-02-retry.mp4",
+   "sha256": "553ba9ac998ca29a3ea7e72a0675a0ccafc6261e65cb7588b4959b011b518434",
+   "request_id": "01a26d60-6077-7363-890d-2fd7111ed27f",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s x1.3 PASS (frontal, 2 rounded teeth, Pebble lavender 3 blue spots, no teeth); bottom cropped (crop=646:1148:0:0) to hide two stray small stars on overalls hem"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "8ab217f6de2f88125ccf0498a9f4f28ecb9f0746d159aab4c0d4f01bcea196ea",
+   "request_id": "01a26d5d-4401-70d5-ad19-f4c4d76ae52c",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s x1.25 PASS (frontal walk through arch, 2 rounded teeth)"
+  }
+ ],
+ "final": {
+  "file": "final-20261213-02.mp4",
+  "sha256": "3c3ae473ea33946fb807a062b7aab04ca31b226bd26a24095166f2b9e2caed50"
+ }
+}

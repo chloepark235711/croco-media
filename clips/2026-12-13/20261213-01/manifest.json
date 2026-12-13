@@ -1,0 +1,59 @@
+{
+ "episode": "20261213-01",
+ "publish_date": "2026-12-13",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "915c1b12408f6f33fc041d3c57c7ae30901d4b94241010ebcdfb86c16b34d0c7",
+   "request_id": "01a26d5c-398c-7f17-872e-886943b2c705",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.9-4.0s x1.3 PASS (2 rounded upper teeth; 0.5s half-wink trimmed)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "9824d859769a453fe372219d8c76dfe68f48fd32e99fdee7b85b1abc540a5965",
+   "request_id": "01a26d5d-3e61-7a7e-935d-b5520fa617b3",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s x1.5 PASS (2 rounded upper teeth, gentle tummy pats)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "9d8817cec8146ef2d6488e029789e6275ddad52606c858442c1efd55e3baaeb6",
+   "request_id": "01a26d5d-3feb-7f5b-8e33-791a86298da9",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL: 2 teeth look tapered/pointed in close view"
+  },
+  {
+   "file": "scene-03-retry-fail.mp4",
+   "sha256": "5c25bc1ade563e4fb7fdd73420ca40886b591e943c0781b04f00a9dd5ded499b",
+   "request_id": "01a26d60-9eee-78fe-a32e-0d60a9c65f58",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL (retry): teeth still tapered/pointed; 2.5s squint -> scene 3 dropped, episode re-cut from S1+S2 (round-and-round line removed)"
+  }
+ ],
+ "final": {
+  "file": "final-20261213-01.mp4",
+  "sha256": "1928d296d62f9d0a2cdcb207d774649d0626f9100f92fc00553af06425dfa46d"
+ }
+}
