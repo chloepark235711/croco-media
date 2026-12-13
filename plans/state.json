@@ -545,7 +545,7 @@
    "topic": "quiet tiptoe vs loud stomp (opposites quiet/loud)",
    "slot": "2026-12-10T17:00 America/Denver",
    "buffer_id": "6b1a184440c646cba9897f0c",
-   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-10 17:00 passed, still draft in Buffer as of 2026-12-10 20:05 MST. Topic held.",
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-10 17:00 passed, still draft in Buffer as of 2026-12-10 20:05 MST. Topic held. Still draft as of 2026-12-12 20:05 MST.",
    "final": "clips/2026-12-10/20261210-02/final-20261210-02.mp4",
    "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec"
   },
@@ -555,7 +555,7 @@
    "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
    "slot": "2026-12-11T12:00 America/Denver",
    "buffer_id": "6b1b6a7b9b8eb9c2dd0f283a",
-   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched)."
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched). Still draft as of 2026-12-12 20:05 MST."
   },
   {
    "id": "20261211-02",
@@ -563,7 +563,7 @@
    "topic": "playing together: peekaboo (Croco & Pebble 13)",
    "slot": "2026-12-11T17:00 America/Denver",
    "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
-   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched)."
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-12-11 passed/pending, still draft in Buffer as of 2026-12-11 20:05 MST (not touched). Still draft as of 2026-12-12 20:05 MST."
   },
   {
    "id": "20261212-01",
@@ -571,7 +571,7 @@
    "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
    "slot": "2026-12-12T12:00 America/Denver",
    "buffer_id": "6b1cbbc0eb81417f37e84db7",
-   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "status": "DRAFT NOT RELEASED by Morning Review — still draft in Buffer as of 2026-12-12 20:05 MST (not touched). Topic held.",
    "final": "clips/2026-12-12/20261212-01/final-20261212-01.mp4",
    "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
   },
@@ -581,9 +581,29 @@
    "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
    "slot": "2026-12-12T17:00 America/Denver",
    "buffer_id": "6b1cbbc1bc9ba00e32437a11",
-   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "status": "DRAFT NOT RELEASED by Morning Review — still draft in Buffer as of 2026-12-12 20:05 MST (not touched). Topic held.",
    "final": "clips/2026-12-12/20261212-02/final-20261212-02.mp4",
    "sha256": "541e24a7e545a573b27fff5fe695474563431e4192d65d0029c64c53e0153114"
+  },
+  {
+   "id": "20261213-01",
+   "title": "Move with Croco 12: Pat, Pat, Tummy! 🥁 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part tummy: gentle tummy pats (Move with Croco 12)",
+   "slot": "2026-12-13T12:00 America/Denver",
+   "buffer_id": "6b1e0d83bee0e9daaeb7f03c",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-13/20261213-01/final-20261213-01.mp4",
+   "sha256": "1928d296d62f9d0a2cdcb207d774649d0626f9100f92fc00553af06425dfa46d"
+  },
+  {
+   "id": "20261213-02",
+   "title": "Croco & Pebble 14: You First! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "kindness: letting a friend go first, 'You first!' (Croco & Pebble 14)",
+   "slot": "2026-12-13T17:00 America/Denver",
+   "buffer_id": "6b1e0d84bee0e9daaeb7f03d",
+   "status": "Buffer draft — awaiting 08:00 Morning Review",
+   "final": "clips/2026-12-13/20261213-02/final-20261213-02.mp4",
+   "sha256": "3c3ae473ea33946fb807a062b7aab04ca31b226bd26a24095166f2b9e2caed50"
   }
  ],
  "hold": [
@@ -669,12 +689,6 @@
    "goal": "animal sounds: small round yellow duckling on the grass (no pond/water) says quack; bush-peek format"
   },
   {
-   "id": "N47",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Pat Your Tummy",
-   "goal": "copy-the-move: slow tummy pats and gentle tummy circles in place"
-  },
-  {
    "id": "N50",
    "series": "Move with Croco",
    "title": "Move with Croco: Wiggle Your Fingers",
@@ -753,22 +767,28 @@
    "goal": "animal sounds: small round toy-like calf on a sunny farm meadow says moo; one animal only"
   },
   {
-   "id": "N68",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Wiggle Your Toes",
-   "goal": "copy-the-move: sitting on the rug, slow toe wiggles and gentle foot taps (body parts: toes/feet)"
+   "id": "N70",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Squeak? (mouse)",
+   "goal": "animal sounds: tiny round gray toy-like mouse beside a cheese-shaped block says squeak; one animal only"
   },
   {
-   "id": "N69",
+   "id": "N71",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Touch Your Ears",
+   "goal": "body part ears: hands softly on ears, then a gentle head tilt (new body part, no pulling)"
+  },
+  {
+   "id": "N72",
    "series": "Croco & Pebble",
-   "title": "Croco & Pebble: You First!",
-   "goal": "patience/kindness: Croco lets Pebble go first at the garden bench, 'You first!' (one Pebble scene max)"
+   "title": "Croco & Pebble: Let's Tidy the Shoes",
+   "goal": "routine: put two pairs of small shoes side by side at the door together (avoid overlap with Clean Up toys)"
   }
  ],
  "series": {
   "Guess with Croco": 17,
-  "Move with Croco": 11,
-  "Croco & Pebble": 13
+  "Move with Croco": 12,
+  "Croco & Pebble": 14
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -800,7 +820,8 @@
   "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00.",
   "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST.",
   "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released.",
-  "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review."
+  "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review.",
+  "2026-12-12 20:03 run: D=12-13 N47 Pat, Pat, Tummy (Move 12) + N69 You First (C&P 14), 8 Kling requests (01/S3 FAIL+retry FAIL: tapered/pointed teeth -> S3 dropped, ep re-cut from S1+S2, 'Round and round' line removed; 02/S2 retry: side profile + open mouth), $4.0224, QA PASS, Buffer drafts 6b1e0d83bee0e9daaeb7f03c (12:00) / 6b1e0d84bee0e9daaeb7f03d (17:00). No new voices. N68 removed (overlaps published Pat-Touch-Wiggle toes). Morning Review has not released 5 drafts (12-10 17:00 .. 12-12 17:00)."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
