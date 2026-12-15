@@ -244,6 +244,20 @@
    "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
    "date": "2026-12-13",
    "video_id": "btT6JLQVuNk"
+  },
+  {
+   "id": "20261211-02",
+   "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
+   "topic": "playing together: peekaboo (Croco & Pebble 13)",
+   "date": "2026-12-14",
+   "video_id": "RvfJc2pSROI"
+  },
+  {
+   "id": "20261212-01",
+   "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
+   "date": "2026-12-14",
+   "video_id": "GeafjmmbkIc"
   }
  ],
  "drafted": [
@@ -570,7 +584,7 @@
    "topic": "playing together: peekaboo (Croco & Pebble 13)",
    "slot": "2026-12-11T17:00 America/Denver",
    "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
-   "status": "Buffer SCHEDULED by Morning Review for 2026-12-14 12:00 MST (dueAt 2026-12-14T19:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)"
+   "status": "PUBLISHED 2026-12-14 12:00 MST (Buffer sent, https://www.youtube.com/shorts/RvfJc2pSROI)"
   },
   {
    "id": "20261212-01",
@@ -578,7 +592,7 @@
    "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
    "slot": "2026-12-12T12:00 America/Denver",
    "buffer_id": "6b1cbbc0eb81417f37e84db7",
-   "status": "Buffer SCHEDULED by Morning Review for 2026-12-14 17:00 MST (dueAt 2026-12-15T00:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)",
+   "status": "PUBLISHED 2026-12-14 17:00 MST (Buffer sent, https://www.youtube.com/shorts/GeafjmmbkIc)",
    "final": "clips/2026-12-12/20261212-01/final-20261212-01.mp4",
    "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
   },
@@ -829,7 +843,8 @@
   "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released.",
   "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review.",
   "2026-12-12 20:03 run: D=12-13 N47 Pat, Pat, Tummy (Move 12) + N69 You First (C&P 14), 8 Kling requests (01/S3 FAIL+retry FAIL: tapered/pointed teeth -> S3 dropped, ep re-cut from S1+S2, 'Round and round' line removed; 02/S2 retry: side profile + open mouth), $4.0224, QA PASS, Buffer drafts 6b1e0d83bee0e9daaeb7f03c (12:00) / 6b1e0d84bee0e9daaeb7f03d (17:00). No new voices. N68 removed (overlaps published Pat-Touch-Wiggle toes). Morning Review has not released 5 drafts (12-10 17:00 .. 12-12 17:00).",
-  "2026-12-13 V2 run: D=12-14 12:00/17:00 both held by Buffer scheduled posts (Peekaboo, Ribbit) → no generation, $0. Morning Review rescheduled backlog: 12-15 Sway/Tummy, 12-16 You First/Tiptoe. Next free D slot = 2026-12-17."
+  "2026-12-13 V2 run: D=12-14 12:00/17:00 both held by Buffer scheduled posts (Peekaboo, Ribbit) → no generation, $0. Morning Review rescheduled backlog: 12-15 Sway/Tummy, 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
+  "2026-12-14 V2 run: D=12-15 12:00/17:00 both held by Buffer scheduled posts (Sway, Tummy) → no generation, $0. New sent: Peekaboo (RvfJc2pSROI), Ribbit (GeafjmmbkIc). Remaining scheduled: 12-16 You First/Tiptoe. Next free D slot = 2026-12-17."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
