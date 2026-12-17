@@ -1,913 +1,957 @@
 {
-  "published": [
-    {
-      "id": "strawberry",
-      "title": "Momo Found a Strawberry! 🍓🐊 | Cute Crocodile #Shorts",
-      "topic": "strawberry",
-      "date": "2026-11-01",
-      "video_id": "MBRfb_IOYPI"
-    },
-    {
-      "id": "little-fish",
-      "title": "A Little Fish Surprise! 🐟🐊 | Croco the Crocodile #Shorts",
-      "topic": "little fish",
-      "date": "2026-11-02",
-      "video_id": "iHrXcWzRGwg"
-    },
-    {
-      "id": "colors-ryb",
-      "title": "Red, Yellow, Blue! 🔴🟡🔵 Croco Learns Colors | Croco's Little World #Shorts",
-      "topic": "colors red-yellow-blue",
-      "date": "2026-11-02",
-      "video_id": "SdUpYv24wkA"
-    },
-    {
-      "id": "good-morning",
-      "title": "Good Morning, Croco! ☀️🐊 | Croco's Little World #Shorts",
-      "topic": "good morning",
-      "date": "2026-11-09",
-      "video_id": "IHE8WAenMGU"
-    },
-    {
-      "id": "washes-hands",
-      "title": "Croco Washes Hands! 🧼🐊 | Croco's Little World #Shorts",
-      "topic": "washes hands",
-      "date": "2026-11-09",
-      "video_id": "UwrjIfYrZ7Q"
-    },
-    {
-      "id": "20261110-01",
-      "title": "Hop, Waddle, Stomp! 🐊 | Croco's Little World #Shorts",
-      "topic": "Hop-Waddle-Stomp (Move with Croco 1)",
-      "date": "2026-11-11",
-      "video_id": "NdSdat-3g2M"
-    },
-    {
-      "id": "20261110-02",
-      "title": "Up and Down! ⭐🐊 | Croco's Little World #Shorts",
-      "topic": "Up and Down",
-      "date": "2026-11-11",
-      "video_id": "swXGNiRv610"
-    },
-    {
-      "id": "20261108-01",
-      "title": "Oops! Saying Sorry for Toddlers 🐢 Croco & Pebble 1 | Croco's Little World #Shorts",
-      "topic": "Oops! Saying Sorry (Croco & Pebble 1)",
-      "date": "2026-11-12",
-      "video_id": "NqI9TWs25NY"
-    },
-    {
-      "id": "20261114-02",
-      "title": "Guess with Croco 3: How Many Stars? ⭐ for Toddlers | Croco's Little World #Shorts",
-      "topic": "counting 1-5 stars (P4)",
-      "date": "2026-11-14",
-      "video_id": "3Z5DxY8J00A"
-    },
-    {
-      "id": "20261115-01",
-      "title": "Guess with Croco 2: What's in the Box? 🔺 for Toddlers | Croco's Little World #Shorts",
-      "topic": "shapes circle-square-triangle (Guess with Croco 2)",
-      "date": "2026-11-15",
-      "video_id": "rv-oZwjrpus"
-    },
-    {
-      "id": "20261115-02",
-      "title": "Move with Croco 2: Big and Small! 🙌 for Toddlers | Croco's Little World #Shorts",
-      "topic": "Big and Small (Move with Croco 2)",
-      "date": "2026-11-15",
-      "video_id": "DD7ZjEwjeHs"
-    },
-    {
-      "id": "20261116-01",
-      "title": "Taking Turns for Toddlers 🐢 Croco & Pebble 2 | Croco's Little World #Shorts",
-      "topic": "taking turns (Croco & Pebble 2)",
-      "date": "2026-11-16",
-      "video_id": "4174uCAeqeo"
-    },
-    {
-      "id": "20261118-01",
-      "title": "Move with Croco 3: Pat, Touch, Wiggle! 🙌 for Toddlers | Croco's Little World #Shorts",
-      "topic": "body parts head/nose/toes (Move with Croco 3)",
-      "date": "2026-11-18",
-      "video_id": "h5vX-8EXkjc"
-    },
-    {
-      "id": "20261118-02",
-      "title": "Croco & Pebble 3: Sharing Apples 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "sharing apples (Croco & Pebble 3)",
-      "date": "2026-11-18",
-      "video_id": "a6LQn7XhqNg"
-    },
-    {
-      "id": "20261119-02",
-      "title": "Croco & Pebble 4: Saying Thank You 🌼 for Toddlers | Croco's Little World #Shorts",
-      "topic": "saying thank you (Croco & Pebble 4)",
-      "date": "2026-11-19",
-      "video_id": "Jw1XthhWJ5Y"
-    },
-    {
-      "id": "20261120-01",
-      "title": "Move with Croco 4: Fast and Slow! 👏 for Toddlers | Croco's Little World #Shorts",
-      "topic": "opposites fast/slow clapping (Move with Croco 4)",
-      "date": "2026-11-20",
-      "video_id": "PaPjsqveDh0"
-    },
-    {
-      "id": "20261120-02",
-      "title": "Croco & Pebble 5: Help Me, Please! 💛 for Toddlers | Croco's Little World #Shorts",
-      "topic": "asking for help with please (Croco & Pebble 5)",
-      "date": "2026-11-20",
-      "video_id": "4Wbsu1AB2G4"
-    },
-    {
-      "id": "20261121-01",
-      "title": "Guess with Croco 6: What Color Is It? 🍃 for Toddlers | Croco's Little World #Shorts",
-      "topic": "color green in nature (Guess with Croco 6)",
-      "date": "2026-11-21",
-      "video_id": "fR9QOGF6lmA"
-    },
-    {
-      "id": "20261121-02",
-      "title": "Croco & Pebble 6: Let's Clean Up! 🧸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "cleaning up toys (Croco & Pebble 6)",
-      "date": "2026-11-21",
-      "video_id": "s20cb81DQqo"
-    },
-    {
-      "id": "20261122-01",
-      "title": "Guess with Croco 7: Who Says Baa? 🐑 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: sheep says baa (Guess with Croco 7)",
-      "date": "2026-11-22",
-      "video_id": "y-EZ-9A0ShE"
-    },
-    {
-      "id": "20261129-01",
-      "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
-      "topic": "pretend move: flap like a bird (Move with Croco 6)",
-      "date": "2026-11-29",
-      "video_id": "jO_bwor4Nwo"
-    },
-    {
-      "id": "20261129-02",
-      "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
-      "topic": "bedtime routine: good night (Croco & Pebble 8)",
-      "date": "2026-11-29",
-      "video_id": "Pi-1XJuX3Rs"
-    },
-    {
-      "id": "20261203-01",
-      "title": "Guess with Croco 13: Where Is the Ball? 📦 for Toddlers | Croco's Little World #Shorts",
-      "topic": "position words in/out: red ball in a box (Guess with Croco 13)",
-      "date": "2026-12-03",
-      "video_id": "moXzOo6XNyc"
-    },
-    {
-      "id": "20261130-02",
-      "title": "Guess with Croco 11: Who Says Meow? 🐱 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: kitten says meow (Guess with Croco 11)",
-      "date": "2026-12-03",
-      "video_id": "jV9OMOjFlTY"
-    },
-    {
-      "id": "20261130-01",
-      "title": "Move with Croco 7: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
-      "date": "2026-12-03",
-      "video_id": "La9rr1rA1gk"
-    },
-    {
-      "id": "20261201-01",
-      "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
-      "date": "2026-12-06",
-      "video_id": "ZbtZ52ysEhw"
-    },
-    {
-      "id": "20261201-02",
-      "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
-      "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
-      "date": "2026-12-06",
-      "video_id": "YZq6zXuHIHE"
-    },
-    {
-      "id": "20261202-01",
-      "title": "Move with Croco 8: Nod Yes, Shake No! 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
-      "date": "2026-12-07",
-      "video_id": "EsA9bUutyjI"
-    },
-    {
-      "id": "20261202-02",
-      "title": "Croco & Pebble 10: Gentle, Gentle! 🌸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
-      "date": "2026-12-07",
-      "video_id": "50ZjiHKu5DU"
-    },
-    {
-      "id": "20261203-02",
-      "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
-      "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
-      "date": "2026-12-08",
-      "video_id": "40-IBCyDyRM"
-    },
-    {
-      "id": "20261204-01",
-      "title": "Move with Croco 9: Roll, Roll, Roll! 🔄 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
-      "date": "2026-12-08",
-      "video_id": "L0K5BDVjMto"
-    },
-    {
-      "id": "20261204-02",
-      "title": "Guess with Croco 14: How Many Apples? 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "counting apples 1-3",
-      "date": "2026-12-09",
-      "video_id": "rnY0kzitTnE"
-    },
-    {
-      "id": "20261205-01",
-      "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
-      "topic": "color blue (sky, flower)",
-      "date": "2026-12-09",
-      "video_id": "-ClrYQXs6AY"
-    },
-    {
-      "id": "20261205-02",
-      "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
-      "topic": "joining play: 'Can I play too?' (Croco & Pebble 12)",
-      "date": "2026-12-10",
-      "video_id": "bsd4cQzSawE"
-    },
-    {
-      "id": "20261211-01",
-      "title": "Guess with Croco 16: Who Says Hoo? 🦉 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
-      "date": "2026-12-13",
-      "video_id": "btT6JLQVuNk"
-    },
-    {
-      "id": "20261211-02",
-      "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
-      "topic": "playing together: peekaboo (Croco & Pebble 13)",
-      "date": "2026-12-14",
-      "video_id": "RvfJc2pSROI"
-    },
-    {
-      "id": "20261212-01",
-      "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
-      "date": "2026-12-14",
-      "video_id": "GeafjmmbkIc"
-    },
-    {
-      "id": "20261212-02",
-      "title": "Move with Croco 11: Sway Like the Wind! 🍃 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
-      "date": "2026-12-15",
-      "video_id": "XygmTRuaGV0"
-    },
-    {
-      "id": "20261213-01",
-      "title": "Move with Croco 12: Pat, Pat, Tummy! 🥁 for Toddlers | Croco's Little World #Shorts",
-      "topic": "body part tummy: gentle tummy pats (Move with Croco 12)",
-      "date": "2026-12-15",
-      "video_id": "4nMBFXelxQM"
-    }
-  ],
-  "drafted": [
-    {
-      "id": "20261113-01",
-      "title": "Guess with Croco 1: A Duck! 🦆 Animals for Toddlers | Croco's Little World #Shorts",
-      "topic": "duck (animals)",
-      "slot": "2026-11-13T12:00 America/Denver",
-      "metricool_id": 426497419,
-      "uuid": "-3370566682135804642",
-      "status": "draft not released by Morning Review; slot 2026-11-13 12:00 passed (still draft true in Metricool as of 2026-11-13 20:05 MST)"
-    },
-    {
-      "id": "20261115-01",
-      "title": "Guess with Croco 2: What's in the Box? 🔺 for Toddlers | Croco's Little World #Shorts",
-      "topic": "shapes circle/square/triangle (P3)",
-      "slot": "2026-11-15T12:00 America/Denver",
-      "metricool_id": 428551982,
-      "uuid": "6518696249356273698",
-      "status": "PUBLISHED (released by Morning Review)"
-    },
-    {
-      "id": "20261115-02",
-      "title": "Move with Croco 2: Big and Small! 🙌 for Toddlers | Croco's Little World #Shorts",
-      "topic": "opposites big/small (N2)",
-      "slot": "2026-11-15T17:00 America/Denver",
-      "metricool_id": 428552016,
-      "uuid": "-5518373086590120749",
-      "status": "PUBLISHED (released by Morning Review)"
-    },
-    {
-      "id": "20261116-01",
-      "title": "Taking Turns for Toddlers 🐢 Croco & Pebble 2 | Croco's Little World #Shorts",
-      "topic": "taking turns (Croco & Pebble 2)",
-      "slot": "2026-11-16T17:00 America/Denver",
-      "metricool_id": 430496444,
-      "uuid": "-8237430608087987912",
-      "status": "PUBLISHED 2026-11-16 17:00 (4174uCAeqeo)"
-    },
-    {
-      "id": "20261117-01",
-      "title": "Guess with Croco 4: Who Says Moo? 🐄 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: cow says moo (Guess with Croco 4)",
-      "slot": "2026-11-17T12:00 America/Denver",
-      "metricool_id": 430948903,
-      "uuid": "6456728099864465223",
-      "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-11-17 12:00 passed, still draft true/PENDING in Metricool as of 2026-11-17 20:05 MST. Not published; topic held (do not re-draft same title within 30 days) until owner decides. Still draft/PENDING as of 2026-11-18 20:05 MST."
-    },
-    {
-      "id": "20261118-01",
-      "title": "Move with Croco 3: Pat, Touch, Wiggle! 🙌 for Toddlers | Croco's Little World #Shorts",
-      "topic": "body parts head/nose/toes (Move with Croco 3)",
-      "slot": "2026-11-18T12:00 America/Denver",
-      "metricool_id": 432322419,
-      "uuid": "7212221560647730449",
-      "status": "PUBLISHED 2026-11-18 12:00 (h5vX-8EXkjc)"
-    },
-    {
-      "id": "20261118-02",
-      "title": "Croco & Pebble 3: Sharing Apples 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "sharing apples (Croco & Pebble 3)",
-      "slot": "2026-11-18T17:00 America/Denver",
-      "metricool_id": 432322448,
-      "uuid": "9018854597823581324",
-      "status": "PUBLISHED 2026-11-18 17:00 (a6LQn7XhqNg)"
-    },
-    {
-      "id": "20261119-01",
-      "title": "Guess with Croco 5: Who Is Hiding? 🐰 for Toddlers | Croco's Little World #Shorts",
-      "topic": "bunny (animal names, Guess with Croco 5)",
-      "slot": "2026-11-19T12:00 America/Denver",
-      "metricool_id": 433712994,
-      "uuid": "332803236429253872",
-      "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-11-19 12:00 passed, still draft true/PENDING as of 2026-11-19 20:05 MST. Not published; topic held until owner decides."
-    },
-    {
-      "id": "20261119-02",
-      "title": "Croco & Pebble 4: Saying Thank You 🌼 for Toddlers | Croco's Little World #Shorts",
-      "topic": "saying thank you (Croco & Pebble 4)",
-      "slot": "2026-11-19T17:00 America/Denver",
-      "metricool_id": 434359646,
-      "uuid": "-1997714024537896288",
-      "status": "PUBLISHED 2026-11-19 17:00 (Jw1XthhWJ5Y) via new Metricool post id 434359646 (uuid -1997714024537896288) created by Morning Review"
-    },
-    {
-      "id": "20261120-01",
-      "title": "Move with Croco 4: Fast and Slow! 👏 for Toddlers | Croco's Little World #Shorts",
-      "topic": "opposites fast/slow clapping (Move with Croco 4)",
-      "slot": "2026-11-20T12:00 America/Denver",
-      "metricool_id": 435075525,
-      "uuid": "-2158796150400725494",
-      "status": "PUBLISHED 2026-11-20 12:00 (PaPjsqveDh0) via Morning Review post 435702334"
-    },
-    {
-      "id": "20261120-02",
-      "title": "Croco & Pebble 5: Help Me, Please! 💛 for Toddlers | Croco's Little World #Shorts",
-      "topic": "asking for help with please (Croco & Pebble 5)",
-      "slot": "2026-11-20T17:00 America/Denver",
-      "metricool_id": 435075570,
-      "uuid": "-7863772641711929705",
-      "status": "PUBLISHED 2026-11-20 17:00 (4Wbsu1AB2G4) via Morning Review post 435713302"
-    },
-    {
-      "id": "20261121-01",
-      "title": "Guess with Croco 6: What Color Is It? 🍃 for Toddlers | Croco's Little World #Shorts",
-      "topic": "color green in nature: leaf, apple (Guess with Croco 6)",
-      "slot": "2026-11-21T12:00 America/Denver",
-      "metricool_id": 436338168,
-      "uuid": "-4632079394229368861",
-      "status": "PUBLISHED 2026-11-21 12:00 (fR9QOGF6lmA) via Morning Review post 436757305"
-    },
-    {
-      "id": "20261121-02",
-      "title": "Croco & Pebble 6: Let's Clean Up! 🧸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "cleaning up toys routine (Croco & Pebble 6)",
-      "slot": "2026-11-21T17:00 America/Denver",
-      "metricool_id": 436338189,
-      "uuid": "2478464146178196630",
-      "status": "PUBLISHED 2026-11-21 17:00 (s20cb81DQqo) via Morning Review post 436757313"
-    },
-    {
-      "id": "20261122-01",
-      "title": "Guess with Croco 7: Who Says Baa? 🐑 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: sheep says baa (Guess with Croco 7)",
-      "slot": "2026-11-22T12:00 America/Denver",
-      "metricool_id": 437227618,
-      "uuid": "-6295897726213996269",
-      "status": "PUBLISHED 2026-11-22 12:00 (y-EZ-9A0ShE) via Morning Review post 437648981"
-    },
-    {
-      "id": "20261122-02",
-      "title": "Move with Croco 5: Be a Tree! 🌳 for Toddlers | Croco's Little World #Shorts",
-      "topic": "pretend move: arms up like a tree, sway, stop (Move with Croco 5)",
-      "slot": "2026-11-22T17:00 America/Denver",
-      "metricool_id": 437227637,
-      "uuid": "4017386237373727023",
-      "status": "NOT PUBLISHED — Morning Review post 437648989 (11-22 17:00) ERROR 'You have reached your Metricool account limit.' Clips/final MP4 unpublished; topic reusable after owner fixes Metricool limit."
-    },
-    {
-      "id": "20261123-01",
-      "title": "Guess with Croco 8: Who Says Oink? 🐷 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: pig says oink (Guess with Croco 8)",
-      "slot": "2026-11-23T12:00 America/Denver",
-      "metricool_id": 438233356,
-      "uuid": "3708823190038203216",
-      "status": "NOT PUBLISHED — Morning Review post (438949664 / 438949698) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
-    },
-    {
-      "id": "20261123-02",
-      "title": "Croco & Pebble 7: Happy and Sad 💛 for Toddlers | Croco's Little World #Shorts",
-      "topic": "feelings sad->happy, gentle hug (Croco & Pebble 7)",
-      "slot": "2026-11-23T17:00 America/Denver",
-      "metricool_id": 438233409,
-      "uuid": "6662754219825709636",
-      "status": "NOT PUBLISHED — Morning Review post (438949664 / 438949698) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
-    },
-    {
-      "id": "20261124-01",
-      "title": "Guess with Croco 9: Who Says Neigh? 🐴 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: pony says neigh (Guess with Croco 9)",
-      "slot": "2026-11-24T12:00 America/Denver",
-      "metricool_id": 439750619,
-      "uuid": "7488437095210830801",
-      "status": "NOT PUBLISHED — Morning Review post 440443123 (11-24 12:00) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
-    },
-    {
-      "id": "20261125-01",
-      "title": "Guess with Croco 10: Who Says Tweet? 🐦 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: little bird says tweet (Guess with Croco 10)",
-      "slot": "2026-11-25T12:00 America/Denver",
-      "metricool_id": 441199204,
-      "uuid": "-5375225256935797799",
-      "status": "NOT PUBLISHED — Morning Review post 441880039 (11-25 12:00) ERROR 'You have reached your Metricool account limit.' (5th in a row). Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
-    },
-    {
-      "id": "20261129-01",
-      "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
-      "topic": "pretend move: flap like a bird (Move with Croco 6)",
-      "slot": "2026-11-29T12:00 America/Denver",
-      "buffer_post_id": "6b0b8bba5e276ead9ff1402f",
-      "status": "PUBLISHED 2026-11-29 (Buffer sent, jO_bwor4Nwo)",
-      "final": "clips/2026-11-29/20261129-01/final-20261129-01.mp4",
-      "sha256": "935e8969d11847c6447f4989922f7104fd49404d02b8c342b0b44f5e2a9b8319"
-    },
-    {
-      "id": "20261129-02",
-      "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
-      "topic": "bedtime routine: good night (Croco & Pebble 8)",
-      "slot": "2026-11-29T17:00 America/Denver",
-      "buffer_post_id": "6b0b8bbd1a50ad4050877009",
-      "status": "PUBLISHED 2026-11-29 17:00 (Buffer sent, Pi-1XJuX3Rs)",
-      "final": "clips/2026-11-29/20261129-02/final-20261129-02.mp4",
-      "sha256": "1086157bcc71bf279c5586cdd3d052ca609c11f7ed25e408066a3ed035f06089"
-    },
-    {
-      "id": "20261130-01",
-      "title": "Move with Croco 7: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
-      "slot": "2026-11-30T12:00 America/Denver",
-      "buffer_post_id": "6b0ce9f2ccd886702855c19d",
-      "status": "PUBLISHED 2026-12-03 via Buffer (La9rr1rA1gk)",
-      "final": "clips/2026-11-30/20261130-01/final-20261130-01.mp4",
-      "sha256": "bf8580fc70b81048c4a11c20b62cb388a561a7b58f740ae3665416ec185edc22"
-    },
-    {
-      "id": "20261130-02",
-      "title": "Guess with Croco 11: Who Says Meow? 🐱 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: kitten says meow (Guess with Croco 11)",
-      "slot": "2026-11-30T17:00 America/Denver",
-      "buffer_post_id": "6b0ce9f3ccd886702855c1d8",
-      "status": "PUBLISHED 2026-12-03 via Buffer (jV9OMOjFlTY)",
-      "final": "clips/2026-11-30/20261130-02/final-20261130-02.mp4",
-      "sha256": "3b66689b387952402d479bbd353a260a37ec15b447b18be0b76b0563a8756df3"
-    },
-    {
-      "id": "20261201-01",
-      "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
-      "slot": "2026-12-01T12:00 America/Denver",
-      "buffer_id": "6b0e3b5548bc0a8b6ed588f1",
-      "status": "PUBLISHED 2026-12-06 via Buffer (ZbtZ52ysEhw)"
-    },
-    {
-      "id": "20261201-02",
-      "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
-      "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
-      "slot": "2026-12-01T17:00 America/Denver",
-      "buffer_id": "6b0e3b56ea667602cb80d90b",
-      "status": "PUBLISHED 2026-12-06 via Buffer (YZq6zXuHIHE)"
-    },
-    {
-      "id": "20261202-01",
-      "title": "Move with Croco 8: Nod Yes, Shake No! 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
-      "slot": "2026-12-02T12:00 America/Denver",
-      "buffer_id": "6b0f8cc84d8d8b8a735b8c27",
-      "status": "PUBLISHED 2026-12-07 12:00 MST (EsA9bUutyjI) via Buffer 6b0f8cc84d8d8b8a735b8c27"
-    },
-    {
-      "id": "20261202-02",
-      "title": "Croco & Pebble 10: Gentle, Gentle! 🌸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
-      "slot": "2026-12-02T17:00 America/Denver",
-      "buffer_id": "6b0f8cc8a547c92df8380430",
-      "status": "PUBLISHED 2026-12-07 17:00 MST (50ZjiHKu5DU) via Buffer 6b0f8cc8a547c92df8380430"
-    },
-    {
-      "id": "20261203-01",
-      "title": "Guess with Croco 13: Where Is the Ball? 📦 for Toddlers | Croco's Little World #Shorts",
-      "topic": "position words in/out: red ball in a box (Guess with Croco 13)",
-      "slot": "2026-12-03T12:00 America/Denver",
-      "buffer_id": "6b10def56393f7b525d594e4",
-      "status": "PUBLISHED 2026-12-03 via Buffer (moXzOo6XNyc)",
-      "final": "clips/2026-12-03/20261203-01/final-20261203-01.mp4",
-      "sha256": "7f18969d885bce8bcbfe92e89efb1326d0d79afc623cb63d2cc8f8d5d5c89607"
-    },
-    {
-      "id": "20261203-02",
-      "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
-      "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
-      "slot": "2026-12-03T17:00 America/Denver",
-      "buffer_id": "6b10def66393f7b525d59518",
-      "status": "PUBLISHED 2026-12-08 (40-IBCyDyRM)",
-      "final": "clips/2026-12-03/20261203-02/final-20261203-02.mp4",
-      "sha256": "c27f460eca71fedd2a6432aeb8b74eaaf2eecd57197ca5007e600a07451a1aa9"
-    },
-    {
-      "id": "20261204-01",
-      "title": "Move with Croco 9: Roll, Roll, Roll! 🔄 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
-      "slot": "2026-12-04T12:00 America/Denver",
-      "buffer_id": "6b122fa087adb08dd0bc6108",
-      "status": "PUBLISHED 2026-12-08 (L0K5BDVjMto)",
-      "final": "clips/2026-12-04/20261204-01/final-20261204-01.mp4",
-      "sha256": "9caa0f969c1b3525608f9cd1f7e6364deecf19d48004ca33b3d6eb4ef44375b3"
-    },
-    {
-      "id": "20261204-02",
-      "title": "Guess with Croco 14: How Many Apples? 🍎 for Toddlers | Croco's Little World #Shorts",
-      "topic": "counting 1-3 with apples (Guess with Croco 14)",
-      "slot": "2026-12-04T17:00 America/Denver",
-      "buffer_id": "6b122fa0bc85def9b1a2087e",
-      "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-09 12:00 MST (6b122fa0bc85def9b1a2087e)",
-      "final": "clips/2026-12-04/20261204-02/final-20261204-02.mp4",
-      "sha256": "c02f6ef176f703789d5e745b3133b5ebfa80b7a2bad70a68612fb9243f541cfa"
-    },
-    {
-      "id": "20261205-01",
-      "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
-      "topic": "one color in nature: blue sky + blue flower (Guess with Croco 15)",
-      "slot": "2026-12-05T12:00 America/Denver",
-      "buffer_id": "6b1382cf7dfe7571aa241602",
-      "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-09 17:00 MST (6b1382cf7dfe7571aa241602)"
-    },
-    {
-      "id": "20261205-02",
-      "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
-      "topic": "joining play politely: 'Can I play too?' (Croco & Pebble 12)",
-      "slot": "2026-12-05T17:00 America/Denver",
-      "buffer_id": "6b1382cf440ea3142957e4c5",
-      "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-10 12:00 MST (6b1382cf440ea3142957e4c5)"
-    },
-    {
-      "id": "20261210-02",
-      "title": "Move with Croco 10: Tiptoe and Stomp! 🤫 for Toddlers | Croco's Little World #Shorts",
-      "topic": "quiet tiptoe vs loud stomp (opposites quiet/loud)",
-      "slot": "2026-12-10T17:00 America/Denver",
-      "buffer_id": "6b1a184440c646cba9897f0c",
-      "status": "Buffer SCHEDULED by Morning Review for 2026-12-16 17:00 MST (dueAt 2026-12-17T00:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)",
-      "final": "clips/2026-12-10/20261210-02/final-20261210-02.mp4",
-      "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec"
-    },
-    {
-      "id": "20261211-01",
-      "title": "Guess with Croco 16: Who Says Hoo? 🦉 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
-      "slot": "2026-12-11T12:00 America/Denver",
-      "buffer_id": "6b1b6a7b9b8eb9c2dd0f283a",
-      "status": "PUBLISHED 2026-12-13 17:00 MST (Buffer sent, https://www.youtube.com/shorts/btT6JLQVuNk)"
-    },
-    {
-      "id": "20261211-02",
-      "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
-      "topic": "playing together: peekaboo (Croco & Pebble 13)",
-      "slot": "2026-12-11T17:00 America/Denver",
-      "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
-      "status": "PUBLISHED 2026-12-14 12:00 MST (Buffer sent, https://www.youtube.com/shorts/RvfJc2pSROI)"
-    },
-    {
-      "id": "20261212-01",
-      "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
-      "slot": "2026-12-12T12:00 America/Denver",
-      "buffer_id": "6b1cbbc0eb81417f37e84db7",
-      "status": "PUBLISHED 2026-12-14 17:00 MST (Buffer sent, https://www.youtube.com/shorts/GeafjmmbkIc)",
-      "final": "clips/2026-12-12/20261212-01/final-20261212-01.mp4",
-      "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
-    },
-    {
-      "id": "20261212-02",
-      "title": "Move with Croco 11: Sway Like the Wind! 🍃 for Toddlers | Croco's Little World #Shorts",
-      "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
-      "slot": "2026-12-12T17:00 America/Denver",
-      "buffer_id": "6b1cbbc1bc9ba00e32437a11",
-      "status": "PUBLISHED 2026-12-15 (Buffer 6b1cbbc1bc9ba00e32437a11 sent, video XygmTRuaGV0)",
-      "final": "clips/2026-12-12/20261212-02/final-20261212-02.mp4",
-      "sha256": "541e24a7e545a573b27fff5fe695474563431e4192d65d0029c64c53e0153114"
-    },
-    {
-      "id": "20261213-01",
-      "title": "Move with Croco 12: Pat, Pat, Tummy! 🥁 for Toddlers | Croco's Little World #Shorts",
-      "topic": "body part tummy: gentle tummy pats (Move with Croco 12)",
-      "slot": "2026-12-13T12:00 America/Denver",
-      "buffer_id": "6b1e0d83bee0e9daaeb7f03c",
-      "status": "PUBLISHED 2026-12-15 (Buffer 6b1e0d83bee0e9daaeb7f03c sent, video 4nMBFXelxQM)",
-      "final": "clips/2026-12-13/20261213-01/final-20261213-01.mp4",
-      "sha256": "1928d296d62f9d0a2cdcb207d774649d0626f9100f92fc00553af06425dfa46d"
-    },
-    {
-      "id": "20261213-02",
-      "title": "Croco & Pebble 14: You First! 🌸 for Toddlers | Croco's Little World #Shorts",
-      "topic": "kindness: letting a friend go first, 'You first!' (Croco & Pebble 14)",
-      "slot": "2026-12-13T17:00 America/Denver",
-      "buffer_id": "6b1e0d84bee0e9daaeb7f03d",
-      "status": "Buffer SCHEDULED by Morning Review for 2026-12-16 12:00 MST (dueAt 2026-12-16T19:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)",
-      "final": "clips/2026-12-13/20261213-02/final-20261213-02.mp4",
-      "sha256": "3c3ae473ea33946fb807a062b7aab04ca31b226bd26a24095166f2b9e2caed50"
-    }
-  ],
-  "hold": [
-    "20261105-01"
-  ],
-  "queue": [
-    {
-      "id": "N15",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Clap and Stomp",
-      "goal": "copy-the-move rhythm: clap, clap, gentle stomp in place (no jumping)"
-    },
-    {
-      "id": "N17",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Stretch Like a Cat",
-      "goal": "copy-the-move: slow stretch up, reach to toes, big yawn-free smile (no wide mouth)"
-    },
-    {
-      "id": "N18",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Round or Pointy? (moon & star)",
-      "goal": "shapes in the sky: round moon vs star, one at a time, soft night garden, no twinkling flashes"
-    },
-    {
-      "id": "N24",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Reach High, Touch Low",
-      "goal": "opposites high/low with slow stretches in place (no jumping)"
-    },
-    {
-      "id": "N25",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Waiting Nicely",
-      "goal": "patience: wait for the swing/slide turn, count 1-2-3 calmly"
-    },
-    {
-      "id": "N30",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Say Hello!",
-      "goal": "greetings: wave and say hello to a new friend, friendly closed-mouth smiles"
-    },
-    {
-      "id": "N31",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: One, Two, Three Leaves",
-      "goal": "counting 1-3 with big autumn leaves (no flashing)"
-    },
-    {
-      "id": "N34",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Round Orange Pumpkin",
-      "goal": "one color in nature: orange pumpkin, orange leaf"
-    },
-    {
-      "id": "N36",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Share the Crayons",
-      "goal": "sharing art supplies: one crayon each, draw together (no text on paper)"
-    },
-    {
-      "id": "N38",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: What Shape Is the Cookie? (round)",
-      "goal": "one shape in food: round cookie, round orange; no eating mess"
-    },
-    {
-      "id": "N40",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Whose Feet? (duckling vs bunny)",
-      "goal": "look-and-guess: big round paw prints vs small feet, one animal at a time"
-    },
-    {
-      "id": "N44",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Hold Hands",
-      "goal": "safety/kindness: hold hands to walk together slowly in the garden path"
-    },
-    {
-      "id": "N46",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Who Says Quack? (duckling)",
-      "goal": "animal sounds: small round yellow duckling on the grass (no pond/water) says quack; bush-peek format"
-    },
-    {
-      "id": "N50",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Wiggle Your Fingers",
-      "goal": "copy-the-move: slow finger wiggles up high and down low (no waving)"
-    },
-    {
-      "id": "N52",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Big Ball, Little Ball",
-      "goal": "size words big/little with two plain balls (avoid overlap with Move 'Big and Small' moves)"
-    },
-    {
-      "id": "N55",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Wash the Apples",
-      "goal": "helping: rinse apples in a small bowl together at a table (no deep water), say 'I can help!'"
-    },
-    {
-      "id": "N56",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Soft or Hard?",
-      "goal": "opposites soft/hard: a fluffy pillow vs a wooden block, touch and guess, one at a time"
-    },
-    {
-      "id": "N57",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Shake Your Hands",
-      "goal": "copy-the-move: slow gentle hand shakes up high then down low, then stop (no waving, no jumping)"
-    },
-    {
-      "id": "N58",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Nod Like a Sleepy Owl",
-      "goal": "copy-the-move: slow head tilts left and right, then a still pause (no flapping, no jumping)"
-    },
-    {
-      "id": "N59",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Who Is Bigger? (elephant toy vs mouse toy)",
-      "goal": "size compare with two plain soft toys, one at a time; no real animals"
-    },
-    {
-      "id": "N60",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Build Together",
-      "goal": "cooperation: stack three soft plain blocks together, say 'Your turn, my turn' (Croco-solo close-ups to limit Pebble scenes)"
-    },
-    {
-      "id": "N62",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Whisper",
-      "goal": "inside voice: whisper softly next to a sleeping teddy (Croco-solo close-ups, one Pebble scene max)"
-    },
-    {
-      "id": "N63",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Freeze Like a Statue",
-      "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
-    },
-    {
-      "id": "N65",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Spin Your Hands",
-      "goal": "copy-the-move: slow hand rolls in front of the tummy, then stop (sitting, no spinning body)"
-    },
-    {
-      "id": "N66",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Hug Goodbye",
-      "goal": "saying goodbye kindly: gentle hug and 'See you tomorrow!' at the garden gate"
-    },
-    {
-      "id": "N67",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Who Says Moo? (cow)",
-      "goal": "animal sounds: small round toy-like calf on a sunny farm meadow says moo; one animal only"
-    },
-    {
-      "id": "N70",
-      "series": "Guess with Croco",
-      "title": "Guess with Croco: Who Says Squeak? (mouse)",
-      "goal": "animal sounds: tiny round gray toy-like mouse beside a cheese-shaped block says squeak; one animal only"
-    },
-    {
-      "id": "N71",
-      "series": "Move with Croco",
-      "title": "Move with Croco: Touch Your Ears",
-      "goal": "body part ears: hands softly on ears, then a gentle head tilt (new body part, no pulling)"
-    },
-    {
-      "id": "N72",
-      "series": "Croco & Pebble",
-      "title": "Croco & Pebble: Let's Tidy the Shoes",
-      "goal": "routine: put two pairs of small shoes side by side at the door together (avoid overlap with Clean Up toys)"
-    }
-  ],
-  "series": {
-    "Guess with Croco": 17,
-    "Move with Croco": 12,
-    "Croco & Pebble": 14
+ "published": [
+  {
+   "id": "strawberry",
+   "title": "Momo Found a Strawberry! 🍓🐊 | Cute Crocodile #Shorts",
+   "topic": "strawberry",
+   "date": "2026-11-01",
+   "video_id": "MBRfb_IOYPI"
   },
-  "notes": [
-    "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
-    "Priority queue v3 P1 (Taking Turns), P2 (Moo), P3 (Pat Touch Wiggle) still pending; series counters unchanged.",
-    "OWNER ORDER 2026-11-16 (V3 pipeline): croco-face-2.png removed from generation references; croco-face.png only. Closed-mouth / no-teeth smile preferred; 0 teeth = PASS; open mouth or several teeth = FAIL. Never relax rules automatically.",
-    "Run croco/preflight.py (branch claude/upbeat-cerf-vfh03h, also copied to inbox reports/tools-2026-11-16/) BEFORE every paid request. Prompt = main croco/brand.py scene_prompt (closed-mouth lock); smile words must be 'closed-mouth smile(s)'.",
-    "Lesson L1-L4 + failure taxonomy: reports/lessons.md",
-    "OWNER RULE 2026-11-16 (later): teeth COUNT does not matter — the criterion is 'Croco looks cute' (round big head, big brown eyes, rosy cheeks, short snout, soft friendly smile). Teeth count is no longer a FAIL reason. Still FAIL: scary look, sharp/pointed fangs, older/long-faced/small-eyed Croco. Keep the verified cute config (croco-face.png only + closed-mouth lock) because it produced the cute episodes (Guess 2/3, Move 2, Taking Turns).",
-    "2026-11-16 20:00 run: P2 Moo shortened to 10s (5+5, 2 scenes) to fit remaining 11-16 budget; 'Hello, cow!' line dropped. Config = croco-face.png only + brand.py closed-mouth lock (owner orders recorded 11-16 supersede the stored prompt's croco-face-2/teeth LOCK). preflight budget check double-counts once a scene is already in the ledger (cosmetic bug).",
-    "2026-11-17 20:00 run: P3 Pat/Touch/Wiggle + N5 Sharing Apples generated (6 scenes, 0 retries, $3.3939), self-QA PASS, drafted 11-18 12:00/17:00. Moo (20261117-01) draft was not released for 11-17 12:00; 11-17 17:00 stayed empty (no same-day recovery run).",
-    "2026-11-18 20:00 run: N14 bunny (Guess 5) + N13 Thank You (C&P 4) generated (6 scenes x4s, 0 retries, $3.0168), self-QA PASS (02 S1 trimmed to 2.45s for Pebble teeth), drafted 11-19 12:00/17:00. 11-18 drafts were released and published.",
-    "2026-11-19 20:00 run: N9 (claps instead of tiptoe) Move 4 + N8 Help Me Please C&P 5 generated (6x4s, 0 retries, $3.0168), self-QA PASS, drafted 11-20 12:00/17:00. TTS FAILED: ElevenLabs key lacks voices_read permission (401) -> no tts_voice_id chosen; chime+sfx only. N4 removed from queue (overlaps published body parts). Bunny (11-19 12:00) draft not released.",
-    "2026-11-20 20:00 run: N10 (green) Guess 6 + N19 Clean Up C&P 6, 7 scenes (1 retry 02/S2 side-profile), $3.5196, QA PASS (01/S1 trimmed to 3.25s), drafted 11-21 12:00/17:00. TTS now works (voices_read OK): voice Jessica cgSgspJ2msm6clMCkdW9 chosen and fixed. 11-20 both published.",
-    "2026-11-21 20:00 run: N12 sheep (Guess 7) + new Be a Tree (Move 5), 6x4s, 0 retries, $3.0168, QA PASS, drafted 11-22 12:00/17:00. 11-21 both published. TTS Jessica, 184 chars. Note: N15/N20/N24 overlap published clap/stomp/up-down — prefer new ideas.",
-    "2026-11-22 20:00 run: N27 Oink (Guess 8) + N11 Happy and Sad (C&P 7), 8 requests (2 retries: 01/S3 side profile, 02/S3 Pebble ~6 shell spots), $4.0224, QA PASS, drafted 11-23 12:00/17:00. 11-22 12:00 Baa published; 11-22 17:00 Be a Tree ERROR 'Metricool account limit' -> owner must check Metricool plan. TTS Jessica, 197 chars.",
-    "2026-11-23 20:00 run: N29 Neigh (Guess 9) PASS -> draft 11-24 12:00 (439750619). N26 Flap Like a Bird (Move 6) BLOCKED (clown nose / pointed fangs / >2 teeth / missing pocket star), 11-24 17:00 left empty. 9 requests $4.5252. 11-22 17:00 + 11-23 12:00/17:00 all ERROR 'Metricool account limit' -> owner must fix plan. Lesson: arm-flap scenes in the garden produced odd faces; add 'no red nose' + 'pocket star on the front pocket' explicitly; 'little wave' in frontal shots tends to open the mouth.",
-    "2026-11-24 20:00 run: N32 Tweet (Guess 10) PASS -> draft 11-25 12:00 (441199204). N22 Good Night Pebble (C&P 8) BLOCKED: Higgsfield API 'credit balance too low' after 4 paid scenes ($2.0112). 11-25 17:00 empty. 11-24 12:00 Neigh also ERROR 'Metricool account limit' (4th in a row). Note: MCP Higgsfield balance (Plus web workspace, 969.5 credits) is NOT the API balance.",
-    "2026-11-25 20:00 run: Higgsfield API still 'credit balance too low' (1 failed request, $0). No generation, no Metricool drafts for 11-26 (both slots empty). 11-25 12:00 Tweet ERROR 'Metricool account limit' (5th in a row). Plans for 11-26 (Move 6 Rock Teddy + Good Night retry) ready in plans/2026-11-26.md. Series counters unchanged.",
-    "2026-11-26 01:44 run (PROMPT v4): Buffer replaces Metricool (GraphQL https://api.buffer.com, proxy auth). Buffer lists 20 sent posts, all in published. No posts in 11-26/11-27 slots. Higgsfield API credit too low (3rd day). Plan plans/2026-11-27.md.",
-    "2026-11-27 20:04 run: BLOCKED (Higgsfield API credit too low, 5th day). D=11-28 not drafted. Plan plans/2026-11-28.md carried over.",
-    "2026-11-28 20:00 run: Higgsfield API credits restored (first success since 11-24). Flap (Move 6) + Good Night (C&P 8) generated, 5 requests (1 retry), $2.514. Drafted Buffer 11-29 12:00/17:00. New voices: croco=Laura, pebble=Sarah. Rock Teddy (20261126-01) still blocked/unnumbered; when made it becomes the next Move number.",
-    "2026-11-30 OWNER: 악어·거북이 목소리 귀엽게 + 서로 겹치지 않게, 나레이션 유지 → voices.post_fx 피치 규칙 추가 (croco +3st, pebble +7st). 샘플 reports/voice-samples-2026-11-30/.",
-    "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
-    "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published.",
-    "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published.",
-    "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29.",
-    "2026-12-04 V2: Pebble 장면 재현성 낮음 (등껍질 진보라·마디 무늬·점 과다 반복). Pebble 씬은 에피소드당 1개로 제한, 예산 여유 확보 권장.",
-    "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00.",
-    "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00.",
-    "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST.",
-    "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released.",
-    "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review.",
-    "2026-12-12 20:03 run: D=12-13 N47 Pat, Pat, Tummy (Move 12) + N69 You First (C&P 14), 8 Kling requests (01/S3 FAIL+retry FAIL: tapered/pointed teeth -> S3 dropped, ep re-cut from S1+S2, 'Round and round' line removed; 02/S2 retry: side profile + open mouth), $4.0224, QA PASS, Buffer drafts 6b1e0d83bee0e9daaeb7f03c (12:00) / 6b1e0d84bee0e9daaeb7f03d (17:00). No new voices. N68 removed (overlaps published Pat-Touch-Wiggle toes). Morning Review has not released 5 drafts (12-10 17:00 .. 12-12 17:00).",
-    "2026-12-13 V2 run: D=12-14 12:00/17:00 both held by Buffer scheduled posts (Peekaboo, Ribbit) → no generation, $0. Morning Review rescheduled backlog: 12-15 Sway/Tummy, 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
-    "2026-12-14 V2 run: D=12-15 12:00/17:00 both held by Buffer scheduled posts (Sway, Tummy) → no generation, $0. New sent: Peekaboo (RvfJc2pSROI), Ribbit (GeafjmmbkIc). Remaining scheduled: 12-16 You First/Tiptoe. Next free D slot = 2026-12-17."
-  ],
-  "blocked": [],
-  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
-  "tts_voice_name": "Jessica - Playful, Bright, Warm (premade)",
-  "voices": {
-    "narrator": {
-      "id": "cgSgspJ2msm6clMCkdW9",
-      "name": "Jessica - Playful, Bright, Warm (premade)",
-      "post_fx": "none (owner 2026-11-30: narration voice is good — never change)"
-    },
-    "croco": {
-      "id": "bIHbv24MWmeRgasZH58o",
-      "name": "Will - Relaxed Optimist (premade) + boy post_fx",
-      "previous": "FGY2WhTYpPnrIDTdsKH5 Laura (owner 2026-11-30: 더 남자아이 목소리로 교체)",
-      "post_fx": "asetrate=44100*1.20,aresample=44100,atempo=1/1.20,rubberband=pitch=1.55:formant=preserved:pitchq=quality:window=long:transients=smooth,highpass=f=120  (little boy, median F0 ~270 Hz)"
-    },
-    "pebble": {
-      "id": "EXAVITQu4vr4xnSDxMaL",
-      "name": "Sarah - Mature, Reassuring, Confident (premade) + soft post_fx",
-      "post_fx": "rubberband=pitch=1.33:formant=preserved:pitchq=quality:window=long:transients=smooth,atempo=0.95  (soft, natural, not robotic; median F0 ~300 Hz; owner 2026-11-30: 기계음 제거 — formant shift/lowpass 금지)"
-    },
-    "rule_2026-11-30": "OWNER ORDER 2026-11-30 (updated): Croco = cute little BOY voice (Will premade + boy post_fx); Pebble = soft, natural, NOT robotic (Sarah + gentle +5 st, formant preserved, high-quality rubberband). Narrator Jessica unchanged. Apply post_fx (ffmpeg -af) to every croco/pebble TTS clip before mixing. Roles must not overlap: croco = male-based boy timbre ~270 Hz, pebble = female-based soft ~300 Hz, narrator ~225 Hz. Never use formant=shifted or pitch > 1.6 on Pebble (robotic). Samples: reports/voice-samples-2026-11-30/v2/. Library voices imitating known characters are forbidden; ElevenLabs voice design is not permitted for this API key.",
-    "animal:cat": {
-      "id": "FGY2WhTYpPnrIDTdsKH5",
-      "name": "Laura - Enthusiast, Quirky Attitude (premade)",
-      "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
-      "chosen": "2026-11-29 V2 run (young, playful, high-energy; not used by narrator/croco/pebble — former croco voice before 11-30 owner change)",
-      "post_fx": "none"
-    },
-    "animal:dog": {
-      "id": "TX3LPaxmHKxFdv7VOQHJ",
-      "name": "Liam - Energetic, Social Media Creator (premade)",
-      "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
-      "chosen": "2026-11-30 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat)",
-      "post_fx": "none"
-    },
-    "animal:owl": {
-      "id": "XrExE9yKIg1WjnnlVkGX",
-      "name": "Matilda - Knowledgable, Professional (premade, 'upbeat')",
-      "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
-      "chosen": "2026-12-10 V2 run (upbeat, bright; not used by narrator/croco/pebble/cat/dog)",
-      "post_fx": "none"
-    },
-    "animal:frog": {
-      "id": "IKne3meq5aSn9XLyUdCD",
-      "name": "Charlie - Deep, Confident, Energetic (premade, 'hyped', young)",
-      "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
-      "chosen": "2026-12-11 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat/dog/owl)",
-      "post_fx": "none"
-    }
+  {
+   "id": "little-fish",
+   "title": "A Little Fish Surprise! 🐟🐊 | Croco the Crocodile #Shorts",
+   "topic": "little fish",
+   "date": "2026-11-02",
+   "video_id": "iHrXcWzRGwg"
+  },
+  {
+   "id": "colors-ryb",
+   "title": "Red, Yellow, Blue! 🔴🟡🔵 Croco Learns Colors | Croco's Little World #Shorts",
+   "topic": "colors red-yellow-blue",
+   "date": "2026-11-02",
+   "video_id": "SdUpYv24wkA"
+  },
+  {
+   "id": "good-morning",
+   "title": "Good Morning, Croco! ☀️🐊 | Croco's Little World #Shorts",
+   "topic": "good morning",
+   "date": "2026-11-09",
+   "video_id": "IHE8WAenMGU"
+  },
+  {
+   "id": "washes-hands",
+   "title": "Croco Washes Hands! 🧼🐊 | Croco's Little World #Shorts",
+   "topic": "washes hands",
+   "date": "2026-11-09",
+   "video_id": "UwrjIfYrZ7Q"
+  },
+  {
+   "id": "20261110-01",
+   "title": "Hop, Waddle, Stomp! 🐊 | Croco's Little World #Shorts",
+   "topic": "Hop-Waddle-Stomp (Move with Croco 1)",
+   "date": "2026-11-11",
+   "video_id": "NdSdat-3g2M"
+  },
+  {
+   "id": "20261110-02",
+   "title": "Up and Down! ⭐🐊 | Croco's Little World #Shorts",
+   "topic": "Up and Down",
+   "date": "2026-11-11",
+   "video_id": "swXGNiRv610"
+  },
+  {
+   "id": "20261108-01",
+   "title": "Oops! Saying Sorry for Toddlers 🐢 Croco & Pebble 1 | Croco's Little World #Shorts",
+   "topic": "Oops! Saying Sorry (Croco & Pebble 1)",
+   "date": "2026-11-12",
+   "video_id": "NqI9TWs25NY"
+  },
+  {
+   "id": "20261114-02",
+   "title": "Guess with Croco 3: How Many Stars? ⭐ for Toddlers | Croco's Little World #Shorts",
+   "topic": "counting 1-5 stars (P4)",
+   "date": "2026-11-14",
+   "video_id": "3Z5DxY8J00A"
+  },
+  {
+   "id": "20261115-01",
+   "title": "Guess with Croco 2: What's in the Box? 🔺 for Toddlers | Croco's Little World #Shorts",
+   "topic": "shapes circle-square-triangle (Guess with Croco 2)",
+   "date": "2026-11-15",
+   "video_id": "rv-oZwjrpus"
+  },
+  {
+   "id": "20261115-02",
+   "title": "Move with Croco 2: Big and Small! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "Big and Small (Move with Croco 2)",
+   "date": "2026-11-15",
+   "video_id": "DD7ZjEwjeHs"
+  },
+  {
+   "id": "20261116-01",
+   "title": "Taking Turns for Toddlers 🐢 Croco & Pebble 2 | Croco's Little World #Shorts",
+   "topic": "taking turns (Croco & Pebble 2)",
+   "date": "2026-11-16",
+   "video_id": "4174uCAeqeo"
+  },
+  {
+   "id": "20261118-01",
+   "title": "Move with Croco 3: Pat, Touch, Wiggle! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body parts head/nose/toes (Move with Croco 3)",
+   "date": "2026-11-18",
+   "video_id": "h5vX-8EXkjc"
+  },
+  {
+   "id": "20261118-02",
+   "title": "Croco & Pebble 3: Sharing Apples 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "sharing apples (Croco & Pebble 3)",
+   "date": "2026-11-18",
+   "video_id": "a6LQn7XhqNg"
+  },
+  {
+   "id": "20261119-02",
+   "title": "Croco & Pebble 4: Saying Thank You 🌼 for Toddlers | Croco's Little World #Shorts",
+   "topic": "saying thank you (Croco & Pebble 4)",
+   "date": "2026-11-19",
+   "video_id": "Jw1XthhWJ5Y"
+  },
+  {
+   "id": "20261120-01",
+   "title": "Move with Croco 4: Fast and Slow! 👏 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites fast/slow clapping (Move with Croco 4)",
+   "date": "2026-11-20",
+   "video_id": "PaPjsqveDh0"
+  },
+  {
+   "id": "20261120-02",
+   "title": "Croco & Pebble 5: Help Me, Please! 💛 for Toddlers | Croco's Little World #Shorts",
+   "topic": "asking for help with please (Croco & Pebble 5)",
+   "date": "2026-11-20",
+   "video_id": "4Wbsu1AB2G4"
+  },
+  {
+   "id": "20261121-01",
+   "title": "Guess with Croco 6: What Color Is It? 🍃 for Toddlers | Croco's Little World #Shorts",
+   "topic": "color green in nature (Guess with Croco 6)",
+   "date": "2026-11-21",
+   "video_id": "fR9QOGF6lmA"
+  },
+  {
+   "id": "20261121-02",
+   "title": "Croco & Pebble 6: Let's Clean Up! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "cleaning up toys (Croco & Pebble 6)",
+   "date": "2026-11-21",
+   "video_id": "s20cb81DQqo"
+  },
+  {
+   "id": "20261122-01",
+   "title": "Guess with Croco 7: Who Says Baa? 🐑 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: sheep says baa (Guess with Croco 7)",
+   "date": "2026-11-22",
+   "video_id": "y-EZ-9A0ShE"
+  },
+  {
+   "id": "20261129-01",
+   "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "pretend move: flap like a bird (Move with Croco 6)",
+   "date": "2026-11-29",
+   "video_id": "jO_bwor4Nwo"
+  },
+  {
+   "id": "20261129-02",
+   "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "bedtime routine: good night (Croco & Pebble 8)",
+   "date": "2026-11-29",
+   "video_id": "Pi-1XJuX3Rs"
+  },
+  {
+   "id": "20261203-01",
+   "title": "Guess with Croco 13: Where Is the Ball? 📦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "position words in/out: red ball in a box (Guess with Croco 13)",
+   "date": "2026-12-03",
+   "video_id": "moXzOo6XNyc"
+  },
+  {
+   "id": "20261130-02",
+   "title": "Guess with Croco 11: Who Says Meow? 🐱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: kitten says meow (Guess with Croco 11)",
+   "date": "2026-12-03",
+   "video_id": "jV9OMOjFlTY"
+  },
+  {
+   "id": "20261130-01",
+   "title": "Move with Croco 7: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
+   "date": "2026-12-03",
+   "video_id": "La9rr1rA1gk"
+  },
+  {
+   "id": "20261201-01",
+   "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
+   "date": "2026-12-06",
+   "video_id": "ZbtZ52ysEhw"
+  },
+  {
+   "id": "20261201-02",
+   "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
+   "date": "2026-12-06",
+   "video_id": "YZq6zXuHIHE"
+  },
+  {
+   "id": "20261202-01",
+   "title": "Move with Croco 8: Nod Yes, Shake No! 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
+   "date": "2026-12-07",
+   "video_id": "EsA9bUutyjI"
+  },
+  {
+   "id": "20261202-02",
+   "title": "Croco & Pebble 10: Gentle, Gentle! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
+   "date": "2026-12-07",
+   "video_id": "50ZjiHKu5DU"
+  },
+  {
+   "id": "20261203-02",
+   "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
+   "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
+   "date": "2026-12-08",
+   "video_id": "40-IBCyDyRM"
+  },
+  {
+   "id": "20261204-01",
+   "title": "Move with Croco 9: Roll, Roll, Roll! 🔄 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
+   "date": "2026-12-08",
+   "video_id": "L0K5BDVjMto"
+  },
+  {
+   "id": "20261204-02",
+   "title": "Guess with Croco 14: How Many Apples? 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "counting apples 1-3",
+   "date": "2026-12-09",
+   "video_id": "rnY0kzitTnE"
+  },
+  {
+   "id": "20261205-01",
+   "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "color blue (sky, flower)",
+   "date": "2026-12-09",
+   "video_id": "-ClrYQXs6AY"
+  },
+  {
+   "id": "20261205-02",
+   "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
+   "topic": "joining play: 'Can I play too?' (Croco & Pebble 12)",
+   "date": "2026-12-10",
+   "video_id": "bsd4cQzSawE"
+  },
+  {
+   "id": "20261211-01",
+   "title": "Guess with Croco 16: Who Says Hoo? 🦉 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
+   "date": "2026-12-13",
+   "video_id": "btT6JLQVuNk"
+  },
+  {
+   "id": "20261211-02",
+   "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
+   "topic": "playing together: peekaboo (Croco & Pebble 13)",
+   "date": "2026-12-14",
+   "video_id": "RvfJc2pSROI"
+  },
+  {
+   "id": "20261212-01",
+   "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
+   "date": "2026-12-14",
+   "video_id": "GeafjmmbkIc"
+  },
+  {
+   "id": "20261212-02",
+   "title": "Move with Croco 11: Sway Like the Wind! 🍃 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
+   "date": "2026-12-15",
+   "video_id": "XygmTRuaGV0"
+  },
+  {
+   "id": "20261213-01",
+   "title": "Move with Croco 12: Pat, Pat, Tummy! 🥁 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part tummy: gentle tummy pats (Move with Croco 12)",
+   "date": "2026-12-15",
+   "video_id": "4nMBFXelxQM"
+  },
+  {
+   "id": "",
+   "title": "Croco & Pebble 14: You First! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "kindness: letting a friend go first (Croco & Pebble 14)",
+   "date": "2026-12-16",
+   "video_id": "I6B2OvmI3H4"
+  },
+  {
+   "id": "",
+   "title": "Move with Croco 10: Tiptoe and Stomp! 🤫 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites quiet tiptoe / gentle stomp (Move with Croco 10)",
+   "date": "2026-12-16",
+   "video_id": "qzZZU2KvuSE"
   }
+ ],
+ "drafted": [
+  {
+   "id": "20261113-01",
+   "title": "Guess with Croco 1: A Duck! 🦆 Animals for Toddlers | Croco's Little World #Shorts",
+   "topic": "duck (animals)",
+   "slot": "2026-11-13T12:00 America/Denver",
+   "metricool_id": 426497419,
+   "uuid": "-3370566682135804642",
+   "status": "draft not released by Morning Review; slot 2026-11-13 12:00 passed (still draft true in Metricool as of 2026-11-13 20:05 MST)"
+  },
+  {
+   "id": "20261115-01",
+   "title": "Guess with Croco 2: What's in the Box? 🔺 for Toddlers | Croco's Little World #Shorts",
+   "topic": "shapes circle/square/triangle (P3)",
+   "slot": "2026-11-15T12:00 America/Denver",
+   "metricool_id": 428551982,
+   "uuid": "6518696249356273698",
+   "status": "PUBLISHED (released by Morning Review)"
+  },
+  {
+   "id": "20261115-02",
+   "title": "Move with Croco 2: Big and Small! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites big/small (N2)",
+   "slot": "2026-11-15T17:00 America/Denver",
+   "metricool_id": 428552016,
+   "uuid": "-5518373086590120749",
+   "status": "PUBLISHED (released by Morning Review)"
+  },
+  {
+   "id": "20261116-01",
+   "title": "Taking Turns for Toddlers 🐢 Croco & Pebble 2 | Croco's Little World #Shorts",
+   "topic": "taking turns (Croco & Pebble 2)",
+   "slot": "2026-11-16T17:00 America/Denver",
+   "metricool_id": 430496444,
+   "uuid": "-8237430608087987912",
+   "status": "PUBLISHED 2026-11-16 17:00 (4174uCAeqeo)"
+  },
+  {
+   "id": "20261117-01",
+   "title": "Guess with Croco 4: Who Says Moo? 🐄 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: cow says moo (Guess with Croco 4)",
+   "slot": "2026-11-17T12:00 America/Denver",
+   "metricool_id": 430948903,
+   "uuid": "6456728099864465223",
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-11-17 12:00 passed, still draft true/PENDING in Metricool as of 2026-11-17 20:05 MST. Not published; topic held (do not re-draft same title within 30 days) until owner decides. Still draft/PENDING as of 2026-11-18 20:05 MST."
+  },
+  {
+   "id": "20261118-01",
+   "title": "Move with Croco 3: Pat, Touch, Wiggle! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body parts head/nose/toes (Move with Croco 3)",
+   "slot": "2026-11-18T12:00 America/Denver",
+   "metricool_id": 432322419,
+   "uuid": "7212221560647730449",
+   "status": "PUBLISHED 2026-11-18 12:00 (h5vX-8EXkjc)"
+  },
+  {
+   "id": "20261118-02",
+   "title": "Croco & Pebble 3: Sharing Apples 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "sharing apples (Croco & Pebble 3)",
+   "slot": "2026-11-18T17:00 America/Denver",
+   "metricool_id": 432322448,
+   "uuid": "9018854597823581324",
+   "status": "PUBLISHED 2026-11-18 17:00 (a6LQn7XhqNg)"
+  },
+  {
+   "id": "20261119-01",
+   "title": "Guess with Croco 5: Who Is Hiding? 🐰 for Toddlers | Croco's Little World #Shorts",
+   "topic": "bunny (animal names, Guess with Croco 5)",
+   "slot": "2026-11-19T12:00 America/Denver",
+   "metricool_id": 433712994,
+   "uuid": "332803236429253872",
+   "status": "DRAFT NOT RELEASED by Morning Review — slot 2026-11-19 12:00 passed, still draft true/PENDING as of 2026-11-19 20:05 MST. Not published; topic held until owner decides."
+  },
+  {
+   "id": "20261119-02",
+   "title": "Croco & Pebble 4: Saying Thank You 🌼 for Toddlers | Croco's Little World #Shorts",
+   "topic": "saying thank you (Croco & Pebble 4)",
+   "slot": "2026-11-19T17:00 America/Denver",
+   "metricool_id": 434359646,
+   "uuid": "-1997714024537896288",
+   "status": "PUBLISHED 2026-11-19 17:00 (Jw1XthhWJ5Y) via new Metricool post id 434359646 (uuid -1997714024537896288) created by Morning Review"
+  },
+  {
+   "id": "20261120-01",
+   "title": "Move with Croco 4: Fast and Slow! 👏 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites fast/slow clapping (Move with Croco 4)",
+   "slot": "2026-11-20T12:00 America/Denver",
+   "metricool_id": 435075525,
+   "uuid": "-2158796150400725494",
+   "status": "PUBLISHED 2026-11-20 12:00 (PaPjsqveDh0) via Morning Review post 435702334"
+  },
+  {
+   "id": "20261120-02",
+   "title": "Croco & Pebble 5: Help Me, Please! 💛 for Toddlers | Croco's Little World #Shorts",
+   "topic": "asking for help with please (Croco & Pebble 5)",
+   "slot": "2026-11-20T17:00 America/Denver",
+   "metricool_id": 435075570,
+   "uuid": "-7863772641711929705",
+   "status": "PUBLISHED 2026-11-20 17:00 (4Wbsu1AB2G4) via Morning Review post 435713302"
+  },
+  {
+   "id": "20261121-01",
+   "title": "Guess with Croco 6: What Color Is It? 🍃 for Toddlers | Croco's Little World #Shorts",
+   "topic": "color green in nature: leaf, apple (Guess with Croco 6)",
+   "slot": "2026-11-21T12:00 America/Denver",
+   "metricool_id": 436338168,
+   "uuid": "-4632079394229368861",
+   "status": "PUBLISHED 2026-11-21 12:00 (fR9QOGF6lmA) via Morning Review post 436757305"
+  },
+  {
+   "id": "20261121-02",
+   "title": "Croco & Pebble 6: Let's Clean Up! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "cleaning up toys routine (Croco & Pebble 6)",
+   "slot": "2026-11-21T17:00 America/Denver",
+   "metricool_id": 436338189,
+   "uuid": "2478464146178196630",
+   "status": "PUBLISHED 2026-11-21 17:00 (s20cb81DQqo) via Morning Review post 436757313"
+  },
+  {
+   "id": "20261122-01",
+   "title": "Guess with Croco 7: Who Says Baa? 🐑 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: sheep says baa (Guess with Croco 7)",
+   "slot": "2026-11-22T12:00 America/Denver",
+   "metricool_id": 437227618,
+   "uuid": "-6295897726213996269",
+   "status": "PUBLISHED 2026-11-22 12:00 (y-EZ-9A0ShE) via Morning Review post 437648981"
+  },
+  {
+   "id": "20261122-02",
+   "title": "Move with Croco 5: Be a Tree! 🌳 for Toddlers | Croco's Little World #Shorts",
+   "topic": "pretend move: arms up like a tree, sway, stop (Move with Croco 5)",
+   "slot": "2026-11-22T17:00 America/Denver",
+   "metricool_id": 437227637,
+   "uuid": "4017386237373727023",
+   "status": "NOT PUBLISHED — Morning Review post 437648989 (11-22 17:00) ERROR 'You have reached your Metricool account limit.' Clips/final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261123-01",
+   "title": "Guess with Croco 8: Who Says Oink? 🐷 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: pig says oink (Guess with Croco 8)",
+   "slot": "2026-11-23T12:00 America/Denver",
+   "metricool_id": 438233356,
+   "uuid": "3708823190038203216",
+   "status": "NOT PUBLISHED — Morning Review post (438949664 / 438949698) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261123-02",
+   "title": "Croco & Pebble 7: Happy and Sad 💛 for Toddlers | Croco's Little World #Shorts",
+   "topic": "feelings sad->happy, gentle hug (Croco & Pebble 7)",
+   "slot": "2026-11-23T17:00 America/Denver",
+   "metricool_id": 438233409,
+   "uuid": "6662754219825709636",
+   "status": "NOT PUBLISHED — Morning Review post (438949664 / 438949698) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261124-01",
+   "title": "Guess with Croco 9: Who Says Neigh? 🐴 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: pony says neigh (Guess with Croco 9)",
+   "slot": "2026-11-24T12:00 America/Denver",
+   "metricool_id": 439750619,
+   "uuid": "7488437095210830801",
+   "status": "NOT PUBLISHED — Morning Review post 440443123 (11-24 12:00) ERROR 'You have reached your Metricool account limit.' Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261125-01",
+   "title": "Guess with Croco 10: Who Says Tweet? 🐦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: little bird says tweet (Guess with Croco 10)",
+   "slot": "2026-11-25T12:00 America/Denver",
+   "metricool_id": 441199204,
+   "uuid": "-5375225256935797799",
+   "status": "NOT PUBLISHED — Morning Review post 441880039 (11-25 12:00) ERROR 'You have reached your Metricool account limit.' (5th in a row). Final MP4 unpublished; topic reusable after owner fixes Metricool limit."
+  },
+  {
+   "id": "20261129-01",
+   "title": "Move with Croco 6: Flap Like a Bird! 🐦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "pretend move: flap like a bird (Move with Croco 6)",
+   "slot": "2026-11-29T12:00 America/Denver",
+   "buffer_post_id": "6b0b8bba5e276ead9ff1402f",
+   "status": "PUBLISHED 2026-11-29 (Buffer sent, jO_bwor4Nwo)",
+   "final": "clips/2026-11-29/20261129-01/final-20261129-01.mp4",
+   "sha256": "935e8969d11847c6447f4989922f7104fd49404d02b8c342b0b44f5e2a9b8319"
+  },
+  {
+   "id": "20261129-02",
+   "title": "Croco & Pebble 8: Good Night, Pebble! 🌙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "bedtime routine: good night (Croco & Pebble 8)",
+   "slot": "2026-11-29T17:00 America/Denver",
+   "buffer_post_id": "6b0b8bbd1a50ad4050877009",
+   "status": "PUBLISHED 2026-11-29 17:00 (Buffer sent, Pi-1XJuX3Rs)",
+   "final": "clips/2026-11-29/20261129-02/final-20261129-02.mp4",
+   "sha256": "1086157bcc71bf279c5586cdd3d052ca609c11f7ed25e408066a3ed035f06089"
+  },
+  {
+   "id": "20261130-01",
+   "title": "Move with Croco 7: Rock, Rock, Teddy! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: rock a teddy gently side to side (Move with Croco 7)",
+   "slot": "2026-11-30T12:00 America/Denver",
+   "buffer_post_id": "6b0ce9f2ccd886702855c19d",
+   "status": "PUBLISHED 2026-12-03 via Buffer (La9rr1rA1gk)",
+   "final": "clips/2026-11-30/20261130-01/final-20261130-01.mp4",
+   "sha256": "bf8580fc70b81048c4a11c20b62cb388a561a7b58f740ae3665416ec185edc22"
+  },
+  {
+   "id": "20261130-02",
+   "title": "Guess with Croco 11: Who Says Meow? 🐱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: kitten says meow (Guess with Croco 11)",
+   "slot": "2026-11-30T17:00 America/Denver",
+   "buffer_post_id": "6b0ce9f3ccd886702855c1d8",
+   "status": "PUBLISHED 2026-12-03 via Buffer (jV9OMOjFlTY)",
+   "final": "clips/2026-11-30/20261130-02/final-20261130-02.mp4",
+   "sha256": "3b66689b387952402d479bbd353a260a37ec15b447b18be0b76b0563a8756df3"
+  },
+  {
+   "id": "20261201-01",
+   "title": "Guess with Croco 12: Who Says Woof? 🐶 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: puppy says woof (Guess with Croco 12)",
+   "slot": "2026-12-01T12:00 America/Denver",
+   "buffer_id": "6b0e3b5548bc0a8b6ed588f1",
+   "status": "PUBLISHED 2026-12-06 via Buffer (ZbtZ52ysEhw)"
+  },
+  {
+   "id": "20261201-02",
+   "title": "Croco & Pebble 9: Are You Okay? 🧱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "empathy: asking 'Are you okay?' and helping (Croco & Pebble 9)",
+   "slot": "2026-12-01T17:00 America/Denver",
+   "buffer_id": "6b0e3b56ea667602cb80d90b",
+   "status": "PUBLISHED 2026-12-06 via Buffer (YZq6zXuHIHE)"
+  },
+  {
+   "id": "20261202-01",
+   "title": "Move with Croco 8: Nod Yes, Shake No! 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "yes/no: nod yes, shake no with an apple (Move with Croco 8)",
+   "slot": "2026-12-02T12:00 America/Denver",
+   "buffer_id": "6b0f8cc84d8d8b8a735b8c27",
+   "status": "PUBLISHED 2026-12-07 12:00 MST (EsA9bUutyjI) via Buffer 6b0f8cc84d8d8b8a735b8c27"
+  },
+  {
+   "id": "20261202-02",
+   "title": "Croco & Pebble 10: Gentle, Gentle! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "gentle hands: touch a flower softly (Croco & Pebble 10)",
+   "slot": "2026-12-02T17:00 America/Denver",
+   "buffer_id": "6b0f8cc8a547c92df8380430",
+   "status": "PUBLISHED 2026-12-07 17:00 MST (50ZjiHKu5DU) via Buffer 6b0f8cc8a547c92df8380430"
+  },
+  {
+   "id": "20261203-01",
+   "title": "Guess with Croco 13: Where Is the Ball? 📦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "position words in/out: red ball in a box (Guess with Croco 13)",
+   "slot": "2026-12-03T12:00 America/Denver",
+   "buffer_id": "6b10def56393f7b525d594e4",
+   "status": "PUBLISHED 2026-12-03 via Buffer (moXzOo6XNyc)",
+   "final": "clips/2026-12-03/20261203-01/final-20261203-01.mp4",
+   "sha256": "7f18969d885bce8bcbfe92e89efb1326d0d79afc623cb63d2cc8f8d5d5c89607"
+  },
+  {
+   "id": "20261203-02",
+   "title": "Croco & Pebble 11: Let's Take a Breath 💜 for Toddlers | Croco's Little World #Shorts",
+   "topic": "calming down: slow breath in and out together (Croco & Pebble 11)",
+   "slot": "2026-12-03T17:00 America/Denver",
+   "buffer_id": "6b10def66393f7b525d59518",
+   "status": "PUBLISHED 2026-12-08 (40-IBCyDyRM)",
+   "final": "clips/2026-12-03/20261203-02/final-20261203-02.mp4",
+   "sha256": "c27f460eca71fedd2a6432aeb8b74eaaf2eecd57197ca5007e600a07451a1aa9"
+  },
+  {
+   "id": "20261204-01",
+   "title": "Move with Croco 9: Roll, Roll, Roll! 🔄 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy the move: slow arm rolls sitting + stop (Move with Croco 9)",
+   "slot": "2026-12-04T12:00 America/Denver",
+   "buffer_id": "6b122fa087adb08dd0bc6108",
+   "status": "PUBLISHED 2026-12-08 (L0K5BDVjMto)",
+   "final": "clips/2026-12-04/20261204-01/final-20261204-01.mp4",
+   "sha256": "9caa0f969c1b3525608f9cd1f7e6364deecf19d48004ca33b3d6eb4ef44375b3"
+  },
+  {
+   "id": "20261204-02",
+   "title": "Guess with Croco 14: How Many Apples? 🍎 for Toddlers | Croco's Little World #Shorts",
+   "topic": "counting 1-3 with apples (Guess with Croco 14)",
+   "slot": "2026-12-04T17:00 America/Denver",
+   "buffer_id": "6b122fa0bc85def9b1a2087e",
+   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-09 12:00 MST (6b122fa0bc85def9b1a2087e)",
+   "final": "clips/2026-12-04/20261204-02/final-20261204-02.mp4",
+   "sha256": "c02f6ef176f703789d5e745b3133b5ebfa80b7a2bad70a68612fb9243f541cfa"
+  },
+  {
+   "id": "20261205-01",
+   "title": "Guess with Croco 15: Is the Sky Blue? 💙 for Toddlers | Croco's Little World #Shorts",
+   "topic": "one color in nature: blue sky + blue flower (Guess with Croco 15)",
+   "slot": "2026-12-05T12:00 America/Denver",
+   "buffer_id": "6b1382cf7dfe7571aa241602",
+   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-09 17:00 MST (6b1382cf7dfe7571aa241602)"
+  },
+  {
+   "id": "20261205-02",
+   "title": "Croco & Pebble 12: Can I Play Too? 🟡 for Toddlers | Croco's Little World #Shorts",
+   "topic": "joining play politely: 'Can I play too?' (Croco & Pebble 12)",
+   "slot": "2026-12-05T17:00 America/Denver",
+   "buffer_id": "6b1382cf440ea3142957e4c5",
+   "status": "Buffer SCHEDULED by Morning Review (as of 2026-12-05 20:05 MST) — dueAt 2026-12-10 12:00 MST (6b1382cf440ea3142957e4c5)"
+  },
+  {
+   "id": "20261210-02",
+   "title": "Move with Croco 10: Tiptoe and Stomp! 🤫 for Toddlers | Croco's Little World #Shorts",
+   "topic": "quiet tiptoe vs loud stomp (opposites quiet/loud)",
+   "slot": "2026-12-10T17:00 America/Denver",
+   "buffer_id": "6b1a184440c646cba9897f0c",
+   "status": "Buffer SCHEDULED by Morning Review for 2026-12-16 17:00 MST (dueAt 2026-12-17T00:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)",
+   "final": "clips/2026-12-10/20261210-02/final-20261210-02.mp4",
+   "sha256": "ac08bfd16f2e79ae82cf6a5150ce9fc1bb03e7f7b16c977d52cab8fff2fb70ec"
+  },
+  {
+   "id": "20261211-01",
+   "title": "Guess with Croco 16: Who Says Hoo? 🦉 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: owl says hoo (Guess with Croco 16)",
+   "slot": "2026-12-11T12:00 America/Denver",
+   "buffer_id": "6b1b6a7b9b8eb9c2dd0f283a",
+   "status": "PUBLISHED 2026-12-13 17:00 MST (Buffer sent, https://www.youtube.com/shorts/btT6JLQVuNk)"
+  },
+  {
+   "id": "20261211-02",
+   "title": "Croco & Pebble 13: Peekaboo! 👀 for Toddlers | Croco's Little World #Shorts",
+   "topic": "playing together: peekaboo (Croco & Pebble 13)",
+   "slot": "2026-12-11T17:00 America/Denver",
+   "buffer_id": "6b1b6a7b9b8eb9c2dd0f2842",
+   "status": "PUBLISHED 2026-12-14 12:00 MST (Buffer sent, https://www.youtube.com/shorts/RvfJc2pSROI)"
+  },
+  {
+   "id": "20261212-01",
+   "title": "Guess with Croco 17: Who Says Ribbit? 🐸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: frog says ribbit (Guess with Croco 17)",
+   "slot": "2026-12-12T12:00 America/Denver",
+   "buffer_id": "6b1cbbc0eb81417f37e84db7",
+   "status": "PUBLISHED 2026-12-14 17:00 MST (Buffer sent, https://www.youtube.com/shorts/GeafjmmbkIc)",
+   "final": "clips/2026-12-12/20261212-01/final-20261212-01.mp4",
+   "sha256": "d513c59dc4d35af26394b5acbaa66aaa3d9ea616b3886447af8b1415164cd710"
+  },
+  {
+   "id": "20261212-02",
+   "title": "Move with Croco 11: Sway Like the Wind! 🍃 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: slow sway side to side, then stop (Move with Croco 11)",
+   "slot": "2026-12-12T17:00 America/Denver",
+   "buffer_id": "6b1cbbc1bc9ba00e32437a11",
+   "status": "PUBLISHED 2026-12-15 (Buffer 6b1cbbc1bc9ba00e32437a11 sent, video XygmTRuaGV0)",
+   "final": "clips/2026-12-12/20261212-02/final-20261212-02.mp4",
+   "sha256": "541e24a7e545a573b27fff5fe695474563431e4192d65d0029c64c53e0153114"
+  },
+  {
+   "id": "20261213-01",
+   "title": "Move with Croco 12: Pat, Pat, Tummy! 🥁 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part tummy: gentle tummy pats (Move with Croco 12)",
+   "slot": "2026-12-13T12:00 America/Denver",
+   "buffer_id": "6b1e0d83bee0e9daaeb7f03c",
+   "status": "PUBLISHED 2026-12-15 (Buffer 6b1e0d83bee0e9daaeb7f03c sent, video 4nMBFXelxQM)",
+   "final": "clips/2026-12-13/20261213-01/final-20261213-01.mp4",
+   "sha256": "1928d296d62f9d0a2cdcb207d774649d0626f9100f92fc00553af06425dfa46d"
+  },
+  {
+   "id": "20261213-02",
+   "title": "Croco & Pebble 14: You First! 🌸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "kindness: letting a friend go first, 'You first!' (Croco & Pebble 14)",
+   "slot": "2026-12-13T17:00 America/Denver",
+   "buffer_id": "6b1e0d84bee0e9daaeb7f03d",
+   "status": "Buffer SCHEDULED by Morning Review for 2026-12-16 12:00 MST (dueAt 2026-12-16T19:00:00.000Z; seen 2026-12-13 20:05 MST V2 run)",
+   "final": "clips/2026-12-13/20261213-02/final-20261213-02.mp4",
+   "sha256": "3c3ae473ea33946fb807a062b7aab04ca31b226bd26a24095166f2b9e2caed50"
+  },
+  {
+   "id": "20261217-01",
+   "title": "Guess with Croco 18: Who Says Squeak? 🐭 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: mouse says squeak (Guess with Croco 18)",
+   "slot": "2026-12-17T12:00 America/Denver",
+   "buffer_id": "6b2354f37f34d5a51fd0d396",
+   "status": "Buffer draft — awaiting Morning Review"
+  },
+  {
+   "id": "20261217-02",
+   "title": "Croco & Pebble 15: See You Tomorrow! 👋 for Toddlers | Croco's Little World #Shorts",
+   "topic": "saying goodbye kindly: wave bye-bye, see you tomorrow (Croco & Pebble 15)",
+   "slot": "2026-12-17T17:00 America/Denver",
+   "buffer_id": "6b2354f39e2b71323a104841",
+   "status": "Buffer draft — awaiting Morning Review"
+  }
+ ],
+ "hold": [
+  "20261105-01"
+ ],
+ "queue": [
+  {
+   "id": "N15",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Clap and Stomp",
+   "goal": "copy-the-move rhythm: clap, clap, gentle stomp in place (no jumping)"
+  },
+  {
+   "id": "N17",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Stretch Like a Cat",
+   "goal": "copy-the-move: slow stretch up, reach to toes, big yawn-free smile (no wide mouth)"
+  },
+  {
+   "id": "N18",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Round or Pointy? (moon & star)",
+   "goal": "shapes in the sky: round moon vs star, one at a time, soft night garden, no twinkling flashes"
+  },
+  {
+   "id": "N24",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Reach High, Touch Low",
+   "goal": "opposites high/low with slow stretches in place (no jumping)"
+  },
+  {
+   "id": "N25",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Waiting Nicely",
+   "goal": "patience: wait for the swing/slide turn, count 1-2-3 calmly"
+  },
+  {
+   "id": "N30",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Say Hello!",
+   "goal": "greetings: wave and say hello to a new friend, friendly closed-mouth smiles"
+  },
+  {
+   "id": "N31",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: One, Two, Three Leaves",
+   "goal": "counting 1-3 with big autumn leaves (no flashing)"
+  },
+  {
+   "id": "N34",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Round Orange Pumpkin",
+   "goal": "one color in nature: orange pumpkin, orange leaf"
+  },
+  {
+   "id": "N36",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Share the Crayons",
+   "goal": "sharing art supplies: one crayon each, draw together (no text on paper)"
+  },
+  {
+   "id": "N38",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: What Shape Is the Cookie? (round)",
+   "goal": "one shape in food: round cookie, round orange; no eating mess"
+  },
+  {
+   "id": "N40",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Whose Feet? (duckling vs bunny)",
+   "goal": "look-and-guess: big round paw prints vs small feet, one animal at a time"
+  },
+  {
+   "id": "N44",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Hold Hands",
+   "goal": "safety/kindness: hold hands to walk together slowly in the garden path"
+  },
+  {
+   "id": "N46",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Quack? (duckling)",
+   "goal": "animal sounds: small round yellow duckling on the grass (no pond/water) says quack; bush-peek format"
+  },
+  {
+   "id": "N50",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Wiggle Your Fingers",
+   "goal": "copy-the-move: slow finger wiggles up high and down low (no waving)"
+  },
+  {
+   "id": "N52",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Big Ball, Little Ball",
+   "goal": "size words big/little with two plain balls (avoid overlap with Move 'Big and Small' moves)"
+  },
+  {
+   "id": "N55",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Wash the Apples",
+   "goal": "helping: rinse apples in a small bowl together at a table (no deep water), say 'I can help!'"
+  },
+  {
+   "id": "N56",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Soft or Hard?",
+   "goal": "opposites soft/hard: a fluffy pillow vs a wooden block, touch and guess, one at a time"
+  },
+  {
+   "id": "N57",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Shake Your Hands",
+   "goal": "copy-the-move: slow gentle hand shakes up high then down low, then stop (no waving, no jumping)"
+  },
+  {
+   "id": "N58",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Nod Like a Sleepy Owl",
+   "goal": "copy-the-move: slow head tilts left and right, then a still pause (no flapping, no jumping)"
+  },
+  {
+   "id": "N59",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Is Bigger? (elephant toy vs mouse toy)",
+   "goal": "size compare with two plain soft toys, one at a time; no real animals"
+  },
+  {
+   "id": "N60",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Build Together",
+   "goal": "cooperation: stack three soft plain blocks together, say 'Your turn, my turn' (Croco-solo close-ups to limit Pebble scenes)"
+  },
+  {
+   "id": "N62",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Whisper",
+   "goal": "inside voice: whisper softly next to a sleeping teddy (Croco-solo close-ups, one Pebble scene max)"
+  },
+  {
+   "id": "N63",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Freeze Like a Statue",
+   "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
+  },
+  {
+   "id": "N65",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Spin Your Hands",
+   "goal": "copy-the-move: slow hand rolls in front of the tummy, then stop (sitting, no spinning body)"
+  },
+  {
+   "id": "N67",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Moo? (cow)",
+   "goal": "animal sounds: small round toy-like calf on a sunny farm meadow says moo; one animal only"
+  },
+  {
+   "id": "N71",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Touch Your Ears",
+   "goal": "body part ears: hands softly on ears, then a gentle head tilt (new body part, no pulling)"
+  },
+  {
+   "id": "N72",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Tidy the Shoes",
+   "goal": "routine: put two pairs of small shoes side by side at the door together (avoid overlap with Clean Up toys)"
+  },
+  {
+   "id": "N73",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Cluck? (chick)",
+   "goal": "animal sounds: tiny round yellow toy-like chick on the grass says cluck/peep; one animal only, no farm machinery"
+  },
+  {
+   "id": "N74",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Say Excuse Me",
+   "goal": "manners: 'Excuse me, please' to pass by gently on the garden path (Croco-solo close-ups, one Pebble scene)"
+  },
+  {
+   "id": "N75",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Blink Your Eyes",
+   "goal": "body part eyes: slow open-close blinks, then look up and down (no winking close-ups held long)"
+  }
+ ],
+ "series": {
+  "Guess with Croco": 18,
+  "Move with Croco": 12,
+  "Croco & Pebble": 15
+ },
+ "notes": [
+  "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
+  "Priority queue v3 P1 (Taking Turns), P2 (Moo), P3 (Pat Touch Wiggle) still pending; series counters unchanged.",
+  "OWNER ORDER 2026-11-16 (V3 pipeline): croco-face-2.png removed from generation references; croco-face.png only. Closed-mouth / no-teeth smile preferred; 0 teeth = PASS; open mouth or several teeth = FAIL. Never relax rules automatically.",
+  "Run croco/preflight.py (branch claude/upbeat-cerf-vfh03h, also copied to inbox reports/tools-2026-11-16/) BEFORE every paid request. Prompt = main croco/brand.py scene_prompt (closed-mouth lock); smile words must be 'closed-mouth smile(s)'.",
+  "Lesson L1-L4 + failure taxonomy: reports/lessons.md",
+  "OWNER RULE 2026-11-16 (later): teeth COUNT does not matter — the criterion is 'Croco looks cute' (round big head, big brown eyes, rosy cheeks, short snout, soft friendly smile). Teeth count is no longer a FAIL reason. Still FAIL: scary look, sharp/pointed fangs, older/long-faced/small-eyed Croco. Keep the verified cute config (croco-face.png only + closed-mouth lock) because it produced the cute episodes (Guess 2/3, Move 2, Taking Turns).",
+  "2026-11-16 20:00 run: P2 Moo shortened to 10s (5+5, 2 scenes) to fit remaining 11-16 budget; 'Hello, cow!' line dropped. Config = croco-face.png only + brand.py closed-mouth lock (owner orders recorded 11-16 supersede the stored prompt's croco-face-2/teeth LOCK). preflight budget check double-counts once a scene is already in the ledger (cosmetic bug).",
+  "2026-11-17 20:00 run: P3 Pat/Touch/Wiggle + N5 Sharing Apples generated (6 scenes, 0 retries, $3.3939), self-QA PASS, drafted 11-18 12:00/17:00. Moo (20261117-01) draft was not released for 11-17 12:00; 11-17 17:00 stayed empty (no same-day recovery run).",
+  "2026-11-18 20:00 run: N14 bunny (Guess 5) + N13 Thank You (C&P 4) generated (6 scenes x4s, 0 retries, $3.0168), self-QA PASS (02 S1 trimmed to 2.45s for Pebble teeth), drafted 11-19 12:00/17:00. 11-18 drafts were released and published.",
+  "2026-11-19 20:00 run: N9 (claps instead of tiptoe) Move 4 + N8 Help Me Please C&P 5 generated (6x4s, 0 retries, $3.0168), self-QA PASS, drafted 11-20 12:00/17:00. TTS FAILED: ElevenLabs key lacks voices_read permission (401) -> no tts_voice_id chosen; chime+sfx only. N4 removed from queue (overlaps published body parts). Bunny (11-19 12:00) draft not released.",
+  "2026-11-20 20:00 run: N10 (green) Guess 6 + N19 Clean Up C&P 6, 7 scenes (1 retry 02/S2 side-profile), $3.5196, QA PASS (01/S1 trimmed to 3.25s), drafted 11-21 12:00/17:00. TTS now works (voices_read OK): voice Jessica cgSgspJ2msm6clMCkdW9 chosen and fixed. 11-20 both published.",
+  "2026-11-21 20:00 run: N12 sheep (Guess 7) + new Be a Tree (Move 5), 6x4s, 0 retries, $3.0168, QA PASS, drafted 11-22 12:00/17:00. 11-21 both published. TTS Jessica, 184 chars. Note: N15/N20/N24 overlap published clap/stomp/up-down — prefer new ideas.",
+  "2026-11-22 20:00 run: N27 Oink (Guess 8) + N11 Happy and Sad (C&P 7), 8 requests (2 retries: 01/S3 side profile, 02/S3 Pebble ~6 shell spots), $4.0224, QA PASS, drafted 11-23 12:00/17:00. 11-22 12:00 Baa published; 11-22 17:00 Be a Tree ERROR 'Metricool account limit' -> owner must check Metricool plan. TTS Jessica, 197 chars.",
+  "2026-11-23 20:00 run: N29 Neigh (Guess 9) PASS -> draft 11-24 12:00 (439750619). N26 Flap Like a Bird (Move 6) BLOCKED (clown nose / pointed fangs / >2 teeth / missing pocket star), 11-24 17:00 left empty. 9 requests $4.5252. 11-22 17:00 + 11-23 12:00/17:00 all ERROR 'Metricool account limit' -> owner must fix plan. Lesson: arm-flap scenes in the garden produced odd faces; add 'no red nose' + 'pocket star on the front pocket' explicitly; 'little wave' in frontal shots tends to open the mouth.",
+  "2026-11-24 20:00 run: N32 Tweet (Guess 10) PASS -> draft 11-25 12:00 (441199204). N22 Good Night Pebble (C&P 8) BLOCKED: Higgsfield API 'credit balance too low' after 4 paid scenes ($2.0112). 11-25 17:00 empty. 11-24 12:00 Neigh also ERROR 'Metricool account limit' (4th in a row). Note: MCP Higgsfield balance (Plus web workspace, 969.5 credits) is NOT the API balance.",
+  "2026-11-25 20:00 run: Higgsfield API still 'credit balance too low' (1 failed request, $0). No generation, no Metricool drafts for 11-26 (both slots empty). 11-25 12:00 Tweet ERROR 'Metricool account limit' (5th in a row). Plans for 11-26 (Move 6 Rock Teddy + Good Night retry) ready in plans/2026-11-26.md. Series counters unchanged.",
+  "2026-11-26 01:44 run (PROMPT v4): Buffer replaces Metricool (GraphQL https://api.buffer.com, proxy auth). Buffer lists 20 sent posts, all in published. No posts in 11-26/11-27 slots. Higgsfield API credit too low (3rd day). Plan plans/2026-11-27.md.",
+  "2026-11-27 20:04 run: BLOCKED (Higgsfield API credit too low, 5th day). D=11-28 not drafted. Plan plans/2026-11-28.md carried over.",
+  "2026-11-28 20:00 run: Higgsfield API credits restored (first success since 11-24). Flap (Move 6) + Good Night (C&P 8) generated, 5 requests (1 retry), $2.514. Drafted Buffer 11-29 12:00/17:00. New voices: croco=Laura, pebble=Sarah. Rock Teddy (20261126-01) still blocked/unnumbered; when made it becomes the next Move number.",
+  "2026-11-30 OWNER: 악어·거북이 목소리 귀엽게 + 서로 겹치지 않게, 나레이션 유지 → voices.post_fx 피치 규칙 추가 (croco +3st, pebble +7st). 샘플 reports/voice-samples-2026-11-30/.",
+  "2026-11-30 OWNER 2차: 크로코 더 남자아이 목소리 → croco 기본 목소리 Laura→Will + boy post_fx; 페블 기계음 → 부드러운 +5반음(포먼트 유지, 고품질)로 완화. 샘플 reports/voice-samples-2026-11-30/v2/.",
+  "2026-11-29 20:00 run: Rock Teddy (Move 7, was blocked 20261126-01) + Who Says Meow (Guess 11) generated, 8 requests (2 retries: 02 S1 head knobs/profile, 02 S3 lower teeth), $4.0224. Drafted Buffer 11-30 12:00/17:00. New voice animal:cat = Laura. 11-29 Flap/Good Night published.",
+  "2026-11-30 20:03 run: Woof (Guess 12) + Are You Okay (C&P 9) generated, 8 requests (2 retries: 01 S1/S2 lower teeth), $4.0224. 02 S1/S2 trimmed (end-of-clip profile/open mouth) and slowed 1.15x. Drafted Buffer 12-01 12:00/17:00. New voice animal:dog = Liam. NOTE: 11-30 drafts (Rock Teddy, Meow) still status draft in Buffer at 20:03 — not released by Morning Review, slots passed; topics not published.",
+  "2026-12-02 20:03 run: Guess 13 Where Is the Ball (in/out) + C&P 11 Let's Take a Breath, 9 requests (3 retries: 01 S3 laughing open mouth, 02 S2 several teeth + Pebble head spots, 02 S3 open grin/extra spots), $4.5252. 02 S3 trimmed 0.4-3.2s. Drafted Buffer 12-03 12:00/17:00. Higgsfield upload: PUT must send upload_headers (Content-Type + x-amz-tagging) — see reports/tools-2026-12-02-run2003/upload_ref.py. NOTE: 6 Buffer drafts (11-30..12-02) still unreleased; no publish since 11-29.",
+  "2026-12-04 V2: Pebble 장면 재현성 낮음 (등껍질 진보라·마디 무늬·점 과다 반복). Pebble 씬은 에피소드당 1개로 제한, 예산 여유 확보 권장.",
+  "2026-12-05 V2 run: D=2026-12-06 12:00 (Woof) and 17:00 (Are You Okay) already scheduled by Morning Review -> both slots skipped, no generation, $0 spend. Backlog scheduled through 2026-12-10 12:00 MST; first open slot 2026-12-10 17:00.",
+  "2026-12-06 V2 run: D=2026-12-07 12:00 (Nod Yes) and 17:00 (Gentle) already scheduled -> both slots skipped, no generation, $0 spend. Woof + Are You Okay sent 12-06 and added to published. First open slot still 2026-12-10 17:00.",
+  "2026-12-07 20:03 run: D=2026-12-08 slots already scheduled in Buffer (12:00 Take a Breath 6b10def66393f7b525d59518, 17:00 Roll 6b122fa087adb08dd0bc6108) -> skipped, no spend. Nod Yes (EsA9bUutyjI) + Gentle (50ZjiHKu5DU) sent 12-07 -> published. First empty slot 12-10 17:00 MST.",
+  "2026-12-10 20:03 run: D=12-11 N61 Who Says Hoo (Guess 16) + N39 Peekaboo (C&P 13), 7 Kling requests (01/S1 retry: 4 teeth), $3.5196, QA PASS (01/S1r, 01/S2, 02/S2 trimmed to closed-mouth parts), Buffer drafts 6b1b6a7b9b8eb9c2dd0f283a (12:00) / 6b1b6a7b9b8eb9c2dd0f2842 (17:00). New voice animal:owl = Matilda. 12-10 17:00 Tiptoe draft not released.",
+  "2026-12-11 20:03 run: D=12-12 N64 Who Says Ribbit (Guess 17) + N41 Sway Like the Wind (Move 11), 7 Kling requests (01/S3 retry: frog morphed into second crocodile), $3.5196, QA PASS, Buffer drafts 6b1cbbc0eb81417f37e84db7 (12:00) / 6b1cbbc1bc9ba00e32437a11 (17:00). New voice animal:frog = Charlie. 12-10 17:00 Tiptoe + 12-11 Hoo/Peekaboo drafts not released by Morning Review.",
+  "2026-12-12 20:03 run: D=12-13 N47 Pat, Pat, Tummy (Move 12) + N69 You First (C&P 14), 8 Kling requests (01/S3 FAIL+retry FAIL: tapered/pointed teeth -> S3 dropped, ep re-cut from S1+S2, 'Round and round' line removed; 02/S2 retry: side profile + open mouth), $4.0224, QA PASS, Buffer drafts 6b1e0d83bee0e9daaeb7f03c (12:00) / 6b1e0d84bee0e9daaeb7f03d (17:00). No new voices. N68 removed (overlaps published Pat-Touch-Wiggle toes). Morning Review has not released 5 drafts (12-10 17:00 .. 12-12 17:00).",
+  "2026-12-13 V2 run: D=12-14 12:00/17:00 both held by Buffer scheduled posts (Peekaboo, Ribbit) → no generation, $0. Morning Review rescheduled backlog: 12-15 Sway/Tummy, 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
+  "2026-12-14 V2 run: D=12-15 12:00/17:00 both held by Buffer scheduled posts (Sway, Tummy) → no generation, $0. New sent: Peekaboo (RvfJc2pSROI), Ribbit (GeafjmmbkIc). Remaining scheduled: 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
+  "2026-12-16 20:07 run: D=12-17 N70 Who Says Squeak (Guess 18) + N66→See You Tomorrow (C&P 15, wave instead of hug). 8 Kling requests (02/S1 FAIL 4 teeth+profile → retry PASS; 02/S2 FAIL profile+open mouth+Pebble >3 spots → retry PASS; 02/S3 cut at 1.8s, bib morphs after 2.2s), \\$4.0224, QA PASS, Buffer drafts 6b2354f37f34d5a51fd0d396 (12:00) / 6b2354f39e2b71323a104841 (17:00). New voice animal:mouse = Bella. New sent: You First, Tiptoe."
+ ],
+ "blocked": [],
+ "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
+ "tts_voice_name": "Jessica - Playful, Bright, Warm (premade)",
+ "voices": {
+  "narrator": {
+   "id": "cgSgspJ2msm6clMCkdW9",
+   "name": "Jessica - Playful, Bright, Warm (premade)",
+   "post_fx": "none (owner 2026-11-30: narration voice is good — never change)"
+  },
+  "croco": {
+   "id": "bIHbv24MWmeRgasZH58o",
+   "name": "Will - Relaxed Optimist (premade) + boy post_fx",
+   "previous": "FGY2WhTYpPnrIDTdsKH5 Laura (owner 2026-11-30: 더 남자아이 목소리로 교체)",
+   "post_fx": "asetrate=44100*1.20,aresample=44100,atempo=1/1.20,rubberband=pitch=1.55:formant=preserved:pitchq=quality:window=long:transients=smooth,highpass=f=120  (little boy, median F0 ~270 Hz)"
+  },
+  "pebble": {
+   "id": "EXAVITQu4vr4xnSDxMaL",
+   "name": "Sarah - Mature, Reassuring, Confident (premade) + soft post_fx",
+   "post_fx": "rubberband=pitch=1.33:formant=preserved:pitchq=quality:window=long:transients=smooth,atempo=0.95  (soft, natural, not robotic; median F0 ~300 Hz; owner 2026-11-30: 기계음 제거 — formant shift/lowpass 금지)"
+  },
+  "rule_2026-11-30": "OWNER ORDER 2026-11-30 (updated): Croco = cute little BOY voice (Will premade + boy post_fx); Pebble = soft, natural, NOT robotic (Sarah + gentle +5 st, formant preserved, high-quality rubberband). Narrator Jessica unchanged. Apply post_fx (ffmpeg -af) to every croco/pebble TTS clip before mixing. Roles must not overlap: croco = male-based boy timbre ~270 Hz, pebble = female-based soft ~300 Hz, narrator ~225 Hz. Never use formant=shifted or pitch > 1.6 on Pebble (robotic). Samples: reports/voice-samples-2026-11-30/v2/. Library voices imitating known characters are forbidden; ElevenLabs voice design is not permitted for this API key.",
+  "animal:cat": {
+   "id": "FGY2WhTYpPnrIDTdsKH5",
+   "name": "Laura - Enthusiast, Quirky Attitude (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-11-29 V2 run (young, playful, high-energy; not used by narrator/croco/pebble — former croco voice before 11-30 owner change)",
+   "post_fx": "none"
+  },
+  "animal:dog": {
+   "id": "TX3LPaxmHKxFdv7VOQHJ",
+   "name": "Liam - Energetic, Social Media Creator (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-11-30 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat)",
+   "post_fx": "none"
+  },
+  "animal:owl": {
+   "id": "XrExE9yKIg1WjnnlVkGX",
+   "name": "Matilda - Knowledgable, Professional (premade, 'upbeat')",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-10 V2 run (upbeat, bright; not used by narrator/croco/pebble/cat/dog)",
+   "post_fx": "none"
+  },
+  "animal:frog": {
+   "id": "IKne3meq5aSn9XLyUdCD",
+   "name": "Charlie - Deep, Confident, Energetic (premade, 'hyped', young)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-11 V2 run (young, high-energy, playful; not used by narrator/croco/pebble/cat/dog/owl)",
+   "post_fx": "none"
+  },
+  "animal:mouse": {
+   "id": "hpp4J3VqNfWAUOO0d1Us",
+   "name": "Bella - Professional, Bright, Warm (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-16 V2 run (bright, warm, playful with animal settings; not used by narrator/croco/pebble/cat/dog/owl/frog)",
+   "post_fx": "none"
+  }
+ }
 }
