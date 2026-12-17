@@ -1,0 +1,73 @@
+{
+ "episode": "20261217-02",
+ "publish_date": "2026-12-17",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "6aad040db075fc6079e95ca63d709a5cb13d2e86f770d72822aa2c135823ea3f",
+   "request_id": "01a281fb-4ad1-734e-824e-55a2c2dd971e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL (4 teeth, side profile 1-3s) - not used"
+  },
+  {
+   "file": "scene-01-retry.mp4",
+   "sha256": "17a62b4097a9b6f19e707fcb5305a5b7d757fd8505f105cf676e658830b18136",
+   "request_id": "01a281ff-6b3c-7ea9-a013-83f54e176d0a",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s PASS (2 rounded teeth, frontal)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "27bad7e47c73071bf037e7c783a13bfe2ca402241346f139460125195d26d28c",
+   "request_id": "01a281fb-4bd5-7017-9815-fcb76a660359",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL (Croco profile + open mouth, Pebble shell >3 spots) - not used"
+  },
+  {
+   "file": "scene-02-retry.mp4",
+   "sha256": "5ef9a48fe8372f8af6de073b525817313e7caf25c96b0f2c32e869b1fa9f4fe9",
+   "request_id": "01a281fd-8ea4-757d-80b8-bf911b121eec",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0s x1.5 PASS (frontal, 2 teeth, open smile not wide jaw)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "3afd2d2da35b9689af9dd57ea2e33314ae24f0607f4545198d45d6ea728ca566",
+   "request_id": "01a281fb-4ccd-7994-af8a-dd5dfaa70a40",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-1.8s x1.333 PASS (after 2.2s overalls bib morphs - cut)"
+  }
+ ],
+ "final": {
+  "file": "final-20261217-02.mp4",
+  "sha256": "9aadd0f1ec6cc34b82c8dcef0c6526bd2ffccb127614c7fcba5c03ac9fd0a3cc",
+  "duration": 12.4,
+  "size": "1080x1920"
+ }
+}
