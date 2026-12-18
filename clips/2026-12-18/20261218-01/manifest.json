@@ -1,0 +1,47 @@
+{
+ "episode": "20261218-01",
+ "publish_date": "2026-12-18",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "dc7b769fc293b49290c8f5791728c3fe3dc5f169aee9468d3f65ec61537a00e6",
+   "request_id": "01a28720-5266-7e6d-ba93-5ff8fb35bcf1",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.3-3.7s x1.0 PASS (2 rounded upper teeth, face matches ref)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "f5562b94c604b7a3457eb5b641a498e13d00a07e23b04d9b320665c7160c0daf",
+   "request_id": "01a28721-d1bc-7805-acc7-9ea1d7a54b07",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.8-2.634s x1.0 + 1.2s freeze-frame PASS (2 blunt rounded upper teeth)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "67064b00875e4dd362c49d5bae4480ca9279784096045319ac73ae0b91218cfb",
+   "request_id": "01a28721-d31f-78da-be30-42d7f1e802c8",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-1.6s x2.0 and 2.0-4.0s x1.7 PASS (statue pose, 2 tiny teeth)"
+  }
+ ],
+ "final": {
+  "file": "final-20261218-01.mp4",
+  "sha256": "a121aa7bf794e3dd65fe2fe3c44fbacbecaa70910ab32dbd0714bd6881fa7ed5"
+ }
+}
