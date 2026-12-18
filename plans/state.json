@@ -286,6 +286,20 @@
    "topic": "opposites quiet tiptoe / gentle stomp (Move with Croco 10)",
    "date": "2026-12-16",
    "video_id": "qzZZU2KvuSE"
+  },
+  {
+   "id": "20261217-01",
+   "title": "Guess with Croco 18: Who Says Squeak? 🐭 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: mouse says squeak",
+   "date": "2026-12-17",
+   "video_id": "nkYkqv9jSG8"
+  },
+  {
+   "id": "20261217-02",
+   "title": "Croco & Pebble 15: See You Tomorrow! 👋 for Toddlers | Croco's Little World #Shorts",
+   "topic": "saying goodbye kindly: bye-bye, see you tomorrow",
+   "date": "2026-12-17",
+   "video_id": "xRglHvT9ZR0"
   }
  ],
  "drafted": [
@@ -660,7 +674,7 @@
    "topic": "animal sounds: mouse says squeak (Guess with Croco 18)",
    "slot": "2026-12-17T12:00 America/Denver",
    "buffer_id": "6b2354f37f34d5a51fd0d396",
-   "status": "Buffer draft — awaiting Morning Review"
+   "status": "PUBLISHED 2026-12-17 12:00 (Buffer 6b2354f37f34d5a51fd0d396 sent, video nkYkqv9jSG8)"
   },
   {
    "id": "20261217-02",
@@ -668,7 +682,27 @@
    "topic": "saying goodbye kindly: wave bye-bye, see you tomorrow (Croco & Pebble 15)",
    "slot": "2026-12-17T17:00 America/Denver",
    "buffer_id": "6b2354f39e2b71323a104841",
-   "status": "Buffer draft — awaiting Morning Review"
+   "status": "PUBLISHED 2026-12-17 17:00 (Buffer 6b2354f39e2b71323a104841 sent, video xRglHvT9ZR0)"
+  },
+  {
+   "id": "20261218-01",
+   "title": "Move with Croco 13: March and Freeze! ✋ for Toddlers | Croco's Little World #Shorts",
+   "topic": "listening/self-control: march in place and freeze (Move with Croco 13)",
+   "slot": "2026-12-18T12:00 America/Denver",
+   "buffer_id": "6b24a6199ad967ec1eeb2cdf",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-18/20261218-01/final-20261218-01.mp4",
+   "sha256": "a121aa7bf794e3dd65fe2fe3c44fbacbecaa70910ab32dbd0714bd6881fa7ed5"
+  },
+  {
+   "id": "20261218-02",
+   "title": "Guess with Croco 19: Who Says Buzz? 🐝 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: bee says buzz (Guess with Croco 19)",
+   "slot": "2026-12-18T17:00 America/Denver",
+   "buffer_id": "6b24a61a4487d8c9691b91d8",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-18/20261218-02/final-20261218-02.mp4",
+   "sha256": "a6006cbad413fdb29da63681b72af56842a9fe3f2a8c2f6500054c53ee645dc5"
   }
  ],
  "hold": [
@@ -808,12 +842,6 @@
    "goal": "inside voice: whisper softly next to a sleeping teddy (Croco-solo close-ups, one Pebble scene max)"
   },
   {
-   "id": "N63",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Freeze Like a Statue",
-   "goal": "listening/self-control: slow march in place, then 'Freeze!' and hold still (no jumping)"
-  },
-  {
    "id": "N65",
    "series": "Move with Croco",
    "title": "Move with Croco: Spin Your Hands",
@@ -854,11 +882,29 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Blink Your Eyes",
    "goal": "body part eyes: slow open-close blinks, then look up and down (no winking close-ups held long)"
+  },
+  {
+   "id": "N76",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: What Is Round? (ball, orange, wheel)",
+   "goal": "shapes in everyday things: three round objects one at a time, 'Round!'"
+  },
+  {
+   "id": "N77",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Rock Like a Boat",
+   "goal": "copy-the-move: sit on the rug and rock slowly side to side (no water, no boat)"
+  },
+  {
+   "id": "N78",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Use Gentle Hands with the Kitty",
+   "goal": "kindness to animals: pet a toy-like kitten softly, 'Gentle hands!' (avoid overlap with 'Gentle, Gentle' — focus on petting animals)"
   }
  ],
  "series": {
-  "Guess with Croco": 18,
-  "Move with Croco": 12,
+  "Guess with Croco": 19,
+  "Move with Croco": 13,
   "Croco & Pebble": 15
  },
  "notes": [
@@ -895,7 +941,8 @@
   "2026-12-12 20:03 run: D=12-13 N47 Pat, Pat, Tummy (Move 12) + N69 You First (C&P 14), 8 Kling requests (01/S3 FAIL+retry FAIL: tapered/pointed teeth -> S3 dropped, ep re-cut from S1+S2, 'Round and round' line removed; 02/S2 retry: side profile + open mouth), $4.0224, QA PASS, Buffer drafts 6b1e0d83bee0e9daaeb7f03c (12:00) / 6b1e0d84bee0e9daaeb7f03d (17:00). No new voices. N68 removed (overlaps published Pat-Touch-Wiggle toes). Morning Review has not released 5 drafts (12-10 17:00 .. 12-12 17:00).",
   "2026-12-13 V2 run: D=12-14 12:00/17:00 both held by Buffer scheduled posts (Peekaboo, Ribbit) → no generation, $0. Morning Review rescheduled backlog: 12-15 Sway/Tummy, 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
   "2026-12-14 V2 run: D=12-15 12:00/17:00 both held by Buffer scheduled posts (Sway, Tummy) → no generation, $0. New sent: Peekaboo (RvfJc2pSROI), Ribbit (GeafjmmbkIc). Remaining scheduled: 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
-  "2026-12-16 20:07 run: D=12-17 N70 Who Says Squeak (Guess 18) + N66→See You Tomorrow (C&P 15, wave instead of hug). 8 Kling requests (02/S1 FAIL 4 teeth+profile → retry PASS; 02/S2 FAIL profile+open mouth+Pebble >3 spots → retry PASS; 02/S3 cut at 1.8s, bib morphs after 2.2s), $4.0224, QA PASS, Buffer drafts 6b2354f37f34d5a51fd0d396 (12:00) / 6b2354f39e2b71323a104841 (17:00). New voice animal:mouse = Bella. New sent: You First, Tiptoe."
+  "2026-12-16 20:07 run: D=12-17 N70 Who Says Squeak (Guess 18) + N66→See You Tomorrow (C&P 15, wave instead of hug). 8 Kling requests (02/S1 FAIL 4 teeth+profile → retry PASS; 02/S2 FAIL profile+open mouth+Pebble >3 spots → retry PASS; 02/S3 cut at 1.8s, bib morphs after 2.2s), $4.0224, QA PASS, Buffer drafts 6b2354f37f34d5a51fd0d396 (12:00) / 6b2354f39e2b71323a104841 (17:00). New voice animal:mouse = Bella. New sent: You First, Tiptoe.",
+  "2026-12-17 20:07 run: D=12-18 N63 March and Freeze (Move 13) + new Who Says Buzz (Guess 19). 7 Kling requests (02/S2 FAIL 3/4 profile+open mouth -> retry PASS), $3.5196, QA PASS, Buffer drafts 6b24a6199ad967ec1eeb2cdf (12:00) / 6b24a61a4487d8c9691b91d8 (17:00). New voice animal:bee = Alice. New sent: Squeak (nkYkqv9jSG8), See You Tomorrow (xRglHvT9ZR0)."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
@@ -951,6 +998,13 @@
    "name": "Bella - Professional, Bright, Warm (premade)",
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-12-16 V2 run (bright, warm, playful with animal settings; not used by narrator/croco/pebble/cat/dog/owl/frog)",
+   "post_fx": "none"
+  },
+  "animal:bee": {
+   "id": "Xb7hH8MSUJpSbSDYk0k2",
+   "name": "Alice - Clear, Engaging Educator (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-17 V2 run (clear, bright; with animal settings lively; not used by narrator/croco/pebble/cat/dog/owl/frog/mouse)",
    "post_fx": "none"
   }
  }
