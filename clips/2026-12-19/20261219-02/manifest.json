@@ -1,0 +1,49 @@
+{
+ "episode": "20261219-02",
+ "publish_date": "2026-12-19",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "d1b00121fee9e49557537e5cc877ece60972c1bfb3c2edeee9c387e8ea818c45",
+   "request_id": "01a28c48-8794-7a1f-a3c3-a51ed4d2dc46",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.85-4.0 PASS (open mouth at 0.4-0.7s trimmed; shh finger, sleeping teddy)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "3abf650c40bf78711d60b060725abfb6fafc864f03b8ff62ac4ab7caff512159",
+   "request_id": "01a28c48-88da-724a-a34f-493a7d360d7e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.8-4.0 x1.2 PASS (open mouth 0.2-0.45s trimmed; Pebble lavender, blue spots, no teeth, no clothing)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "d0ed4c23082a646d30dc2ce8ac864fd07e69e523d2cbd0a51dac34ee401168a7",
+   "request_id": "01a28c48-8a44-7b7b-9dcb-361763b7e299",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 x1.25 PASS (blanket tuck, 2 rounded teeth zoom-checked)"
+  }
+ ],
+ "final": {
+  "file": "final-20261219-02.mp4",
+  "sha256": "5fb305b988ca5af10d2a43ce33b8190cc54039c4975d5aea26919849abab37d9",
+  "resolution": "1080x1920",
+  "qa": "PASS"
+ }
+}
