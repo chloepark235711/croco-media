@@ -314,6 +314,20 @@
    "topic": "animal sounds: bee says buzz",
    "date": "2026-12-18",
    "video_id": "igekyJKUULM"
+  },
+  {
+   "id": "20261219-01",
+   "title": "Guess with Croco 20: Who Says Cluck? 🐔 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: hen says cluck",
+   "date": "2026-12-19",
+   "video_id": "u-i8N2zJCvM"
+  },
+  {
+   "id": "20261219-02",
+   "title": "Croco & Pebble 16: Let's Whisper! 🧸 for Toddlers | Croco's Little World #Shorts",
+   "topic": "inside voice: whisper when someone sleeps",
+   "date": "2026-12-19",
+   "video_id": "WfQY92Jt1lQ"
   }
  ],
  "drafted": [
@@ -737,6 +751,22 @@
    "status": "Buffer draft — awaiting Morning Review",
    "final": "clips/2026-12-19/20261219-02/final-20261219-02.mp4",
    "sha256": "5fb305b988ca5af10d2a43ce33b8190cc54039c4975d5aea26919849abab37d9"
+  },
+  {
+   "id": "20261220-01",
+   "title": "Guess with Croco 21: Who Says Hee-Haw? 🫏 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: donkey says hee-haw",
+   "slot": "2026-12-20T12:00 America/Denver",
+   "buffer_id": "6b2749778853afb10b03d998",
+   "status": "Buffer draft — awaiting Morning Review"
+  },
+  {
+   "id": "20261220-02",
+   "title": "Move with Croco 14: Shake, Shake, Stop! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body control: shake hands up high/down low, then stop",
+   "slot": "2026-12-20T17:00 America/Denver",
+   "buffer_id": "6b274977cdca2b4c2a57be15",
+   "status": "Buffer draft — awaiting Morning Review"
   }
  ],
  "hold": [
@@ -846,12 +876,6 @@
    "goal": "opposites soft/hard: a fluffy pillow vs a wooden block, touch and guess, one at a time"
   },
   {
-   "id": "N57",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Shake Your Hands",
-   "goal": "copy-the-move: slow gentle hand shakes up high then down low, then stop (no waving, no jumping)"
-  },
-  {
    "id": "N58",
    "series": "Move with Croco",
    "title": "Move with Croco: Nod Like a Sleepy Owl",
@@ -924,12 +948,6 @@
    "goal": "kindness to animals: pet a toy-like kitten softly, 'Gentle hands!' (avoid overlap with 'Gentle, Gentle' — focus on petting animals)"
   },
   {
-   "id": "N79",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Hee-Haw? (donkey)",
-   "goal": "animal sounds: small round toy-like baby donkey on a sunny meadow says hee-haw; one animal only (not horse/neigh)"
-  },
-  {
    "id": "N80",
    "series": "Move with Croco",
    "title": "Move with Croco: Turtle Slow, Bunny Quick (arms only)",
@@ -940,11 +958,29 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Count Our Blocks 1-2-3",
    "goal": "counting 1-3 together with three soft plain blocks, take one each, 'One... two... three!'"
+  },
+  {
+   "id": "N82",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Who Says Gobble? (turkey)",
+   "goal": "animal sounds: small round toy-like baby turkey on the grass says gobble; one animal only"
+  },
+  {
+   "id": "N83",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Water the Flower",
+   "goal": "helping/caring: a tiny watering can, one flower pot, 'Drip, drip! Grow, grow!' (no deep water)"
+  },
+  {
+   "id": "N84",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Tap Your Knees",
+   "goal": "body part knees: slow gentle knee taps sitting on the rug, then stop (new body part)"
   }
  ],
  "series": {
-  "Guess with Croco": 20,
-  "Move with Croco": 13,
+  "Guess with Croco": 21,
+  "Move with Croco": 14,
   "Croco & Pebble": 16
  },
  "notes": [
@@ -983,7 +1019,8 @@
   "2026-12-14 V2 run: D=12-15 12:00/17:00 both held by Buffer scheduled posts (Sway, Tummy) → no generation, $0. New sent: Peekaboo (RvfJc2pSROI), Ribbit (GeafjmmbkIc). Remaining scheduled: 12-16 You First/Tiptoe. Next free D slot = 2026-12-17.",
   "2026-12-16 20:07 run: D=12-17 N70 Who Says Squeak (Guess 18) + N66→See You Tomorrow (C&P 15, wave instead of hug). 8 Kling requests (02/S1 FAIL 4 teeth+profile → retry PASS; 02/S2 FAIL profile+open mouth+Pebble >3 spots → retry PASS; 02/S3 cut at 1.8s, bib morphs after 2.2s), $4.0224, QA PASS, Buffer drafts 6b2354f37f34d5a51fd0d396 (12:00) / 6b2354f39e2b71323a104841 (17:00). New voice animal:mouse = Bella. New sent: You First, Tiptoe.",
   "2026-12-17 20:07 run: D=12-18 N63 March and Freeze (Move 13) + new Who Says Buzz (Guess 19). 7 Kling requests (02/S2 FAIL 3/4 profile+open mouth -> retry PASS), $3.5196, QA PASS, Buffer drafts 6b24a6199ad967ec1eeb2cdf (12:00) / 6b24a61a4487d8c9691b91d8 (17:00). New voice animal:bee = Alice. New sent: Squeak (nkYkqv9jSG8), See You Tomorrow (xRglHvT9ZR0).",
-  "2026-12-18 20:00 run: Guess 20 Who Says Cluck? (N73, hen) + C&P 16 Let's Whisper! (N62) generated (6x4s, 0 retries, $3.0168), QA PASS with trims, Buffer drafts 6b25f758d0c4ec9f2a3297db (12-19 12:00) / 6b25f7594d1fecd24a821d22 (12-19 17:00). New voice animal:hen = Lily pFZP5JQG7iQjIQuC4Bku. 12-18 both published."
+  "2026-12-18 20:00 run: Guess 20 Who Says Cluck? (N73, hen) + C&P 16 Let's Whisper! (N62) generated (6x4s, 0 retries, $3.0168), QA PASS with trims, Buffer drafts 6b25f758d0c4ec9f2a3297db (12-19 12:00) / 6b25f7594d1fecd24a821d22 (12-19 17:00). New voice animal:hen = Lily pFZP5JQG7iQjIQuC4Bku. 12-18 both published.",
+  "2026-12-19 20:08 run: D=12-20 N79 Who Says Hee-Haw? (Guess 21) + N57 Shake, Shake, Stop! (Move 14). 7 Kling requests (02/S3 FAIL overalls changed -> retry PASS), $3.5196, QA PASS with trims, Buffer drafts 6b2749778853afb10b03d998 (12-20 12:00) / 6b274977cdca2b4c2a57be15 (12-20 17:00). New voice animal:donkey = Callum N2lVS1w4EtoT3dr4eOWO. 12-19 both published (Cluck u-i8N2zJCvM, Whisper WfQY92Jt1lQ)."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
@@ -1053,6 +1090,13 @@
    "name": "Lily - Velvety Actress (premade)",
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-12-18 V2 run (bright female, not used by narrator/croco/pebble/other animals)",
+   "post_fx": "none"
+  },
+  "animal:donkey": {
+   "id": "N2lVS1w4EtoT3dr4eOWO",
+   "name": "Callum - Husky Trickster (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-19 V2 run (characters_animation, playful; not used by narrator/croco/pebble/other animals)",
    "post_fx": "none"
   }
  }
