@@ -1,0 +1,47 @@
+{
+ "episode": "20261220-01",
+ "publish_date": "2026-12-20",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "4fcd189bac2644a49d13ae5e85116b0e9c02ff0a09e857a64a1b9ebf07924d58",
+   "request_id": "01a2916d-8922-74c9-b582-ce0efb8d63e5",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.0-0.4 + 0.9-2.0 x1.1 PASS (donkey behind bush; 2 rounded teeth zoom-checked; blink 0.5 + mouth opening after 2.0 trimmed)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "d8c07a6a73a40482cc94c1036002f9ccb9773f009ae730245a7dc6a4db950aab",
+   "request_id": "01a2916e-dcd2-7e30-b33b-aa4fda1783a2",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 x1.25 PASS (2 rounded teeth)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "9b659b280a348a18398f55626fe04c69c8a355db3c85b2e4b5d76b5f7e734e03",
+   "request_id": "01a2916e-de0e-702d-bbc0-a3f157da3c2e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0.85-4.0 x1.3 PASS (blink 0.5 trimmed; 2 teeth)"
+  }
+ ],
+ "final": {
+  "file": "final-20261220-01.mp4",
+  "sha256": "8cd6721aab2c8203ba92ab41d44f586fe6126a46896f7a21e0f2eed9e6c7553e"
+ }
+}

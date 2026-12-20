@@ -1,0 +1,59 @@
+{
+ "episode": "20261220-02",
+ "publish_date": "2026-12-20",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "477c70b2aa8c3c72ca6fab3788ed5327be098fbd5dd725aa0ba86c10e152edc1",
+   "request_id": "01a2916e-df67-715a-a778-f997f90d7fae",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 PASS (hands shake beside cheeks; 2 rounded teeth)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "56a3276868fb263a404a6155aac6f6bd9defb3e15ce0427fdf8293763d0747c4",
+   "request_id": "01a2916e-e0a9-7c03-858e-ed0bb83661b3",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 x1.1 PASS (arms high then low; small lip gap, 2 teeth)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "bcb247027a2ca69851c132b1bde5399a65990f87dd0c66a09495c8eea5108942",
+   "request_id": "01a2916e-e201-7495-8c1c-11e22b82e858",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL not used: overalls changed (star moved to bib, belly patch)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "6378f6fe8f138cb0f1b785b6a11cc558835a6d098d4b8671a73e220eaffbe6d6",
+   "request_id": "01a29172-f8d4-7a8a-bc6b-1ffed363996f",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry 0-4.0 x1.3 PASS (overalls correct, star on pocket, 2 teeth)"
+  }
+ ],
+ "final": {
+  "file": "final-20261220-02.mp4",
+  "sha256": "d56ec10d6cba5118a0d5758253ef97e137906f6e8a69447008aefc99948b4603"
+ }
+}
