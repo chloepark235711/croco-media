@@ -1,0 +1,62 @@
+{
+ "episode": "20261221-01",
+ "publish_date": "2026-12-21",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "7ac115d85242029be1272b287d0011ed14aee92b12b4d9896937810f3b4ef253",
+   "request_id": "01a29694-53bd-7945-b536-8adaae747926",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 x1.0 PASS (turkey behind bush; 2 rounded teeth zoom-checked)"
+  },
+  {
+   "file": "scene-02-fail.mp4",
+   "sha256": "3befbece2dcba06d99918ca81ee941dff7723b15c5e3bd60e2813891b8d48a7c",
+   "request_id": "01a29696-4b7a-7b24-a25c-bd6a63d7c640",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL - yellow pocket star missing; not used"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "947d037f2655a3a47381b8a2253ff01f3c77ba7c5412bf975b1dfdb0fd4f2738",
+   "request_id": "01a2969a-e7ba-7de3-9a48-f3e715997464",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry 0-4.0 x1.1 PASS (pocket star visible, 2 teeth; natural blink ~1.8s)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "5d8dd399252a84f9d9b109ba406eac1d90f75e51c99e83f617524cf82357330d",
+   "request_id": "01a29696-4cbc-7f67-b1a8-01340e3bfee9",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 x1.15 PASS (2 teeth, star, turkey calm)"
+  }
+ ],
+ "final": {
+  "file": "final-20261221-01.mp4",
+  "sha256": "b8408c6ce5641d114c2cf369f18ee14001613c9f7c66125372ebb362af263eba",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

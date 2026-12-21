@@ -1098,6 +1098,13 @@
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-12-19 V2 run (characters_animation, playful; not used by narrator/croco/pebble/other animals)",
    "post_fx": "none"
+  },
+  "animal:turkey": {
+   "id": "iP95p4xoKVk53GoZ742B",
+   "name": "Chris - Charming, Down-to-Earth (premade)",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-20 V2 run (charming, playful with animal settings; not used by narrator/croco/pebble/other animals)",
+   "post_fx": "none"
   }
  }
 }

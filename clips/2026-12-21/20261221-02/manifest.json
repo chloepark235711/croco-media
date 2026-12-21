@@ -1,0 +1,62 @@
+{
+ "episode": "20261221-02",
+ "publish_date": "2026-12-21",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "348bee098e356d0cc0fa5fecd266fb5f4b79c8ba9e9d505d41df87b84de1a9bc",
+   "request_id": "01a29696-4e06-781e-809e-5f6db3b7c9f3",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-3.4 x1.05 PASS (tulip close-up, 2 teeth zoom-checked)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "3df7c0e82f884ac6932b78b47a632d29a622e34459803a2c6d316338e0add2ee",
+   "request_id": "01a29696-4f4d-71dd-b646-718d6c40cac5",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-2.3 x1.6 PASS (watering can, Pebble lavender/blue spots/no teeth; open smile + blink after 2.3 trimmed)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "ce0921bb35cd23aae867a0e6776bf4d17030d70fea896d5519d7709f0b1654e3",
+   "request_id": "01a29696-5089-7866-a70d-defbdcac6846",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL - pocket star moved onto watering can, tulip pops into empty pot; not used"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "5bc68abce2b6b818478f67a82cee32398eaa8fa632655f8f8f42a1a3471ce1cb",
+   "request_id": "01a2969a-e913-7a60-b145-4ef989a1307b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry 1.2-4.0 x1.3 PASS (tulip upright, star on pocket, 2 teeth; fallen tulip at 0s + blink 1.0s trimmed)"
+  }
+ ],
+ "final": {
+  "file": "final-20261221-02.mp4",
+  "sha256": "e2a3b67e6cb44ae8c9133ab45cdf4ad5cc8b2ff5894eae73b1c4e53637d65b5a",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
