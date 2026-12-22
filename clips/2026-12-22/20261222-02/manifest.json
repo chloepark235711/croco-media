@@ -1,0 +1,74 @@
+{
+ "episode": "20261222-02",
+ "publish_date": "2026-12-22",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01-fail.mp4",
+   "sha256": "60f214b627b2581e425ee42f484ad4fb9dca7e9544d9a7c6bacdd3b6913ab136",
+   "request_id": "01a29bbb-7b33-7cf3-b17e-0408271e9e84",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL - metal buckle instead of wooden buttons, no carrot in first frame; not used"
+  },
+  {
+   "file": "scene-01.mp4",
+   "sha256": "151d3be4d7b25dcab9652de2a024f93099c47b1ca2f855a25257c8c50d205ed0",
+   "request_id": "01a29bbd-d957-7113-bf2d-40f0f5bf6b10",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry: only 0-0.95 forward+reverse x1.4 used PASS; after ~1.0s a tiny lower tooth appears (cut)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "43aebcbf294e27256f6103fff9f6dd3683abdf2750b5766365ad31a79e63b7db",
+   "request_id": "01a29bbb-7bc5-7f8f-a1ca-ec9f96133e58",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-3.7 x1.33 PASS (carrot offered, 2 teeth, mouth slightly open)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "655df90c732941dfc12c1a49b341d2398003a39c3a788feb0138a62897c9a75a",
+   "request_id": "01a29bbb-7b23-78a0-99a5-f501874862c2",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL - 4 upper teeth ~0.8-2.2s, head bumps; not used"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "0df1dcf6875372dec415fd91a78aeae1d73fc5d401239c9dab2fc3978d80df6e",
+   "request_id": "01a29bbd-d980-7399-98d5-584811656600",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry: 0-3.0 forward+reverse x0.92 PASS (2 rounded front teeth; open smile after 3.0s cut)"
+  }
+ ],
+ "final": {
+  "file": "final-20261222-02.mp4",
+  "sha256": "986d18d32bf41b25391a4df37ee398b9977080d18dded23d2a3d51c9556f854a",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
