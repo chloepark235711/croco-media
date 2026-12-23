@@ -1,10 +1,10 @@
 import json,sys
 sys.path.insert(0,sys.path[0]); from gql import gql
 P="For parents:"
-EPS=[("20261223-01","2026-12-23T12:00:00-07:00","Move with Croco 15: Pat Your Feet! 🦶 for Toddlers | Croco's Little World #Shorts",
- "Where are your feet? Pat, pat, pat with Croco! Now stop — hands still!\n\nFor parents: sit on the floor together, pat your feet slowly and say \"stop!\" — it teaches a body part and listening.\n\n#CrocosLittleWorld #MoveWithCroco #BodyParts #ToddlerLearning"),
-("20261223-02","2026-12-23T17:00:00-07:00","Croco & Pebble 18: Feed the Bunny! 🐰 for Toddlers | Croco's Little World #Shorts",
- "The little bunny is hungry! Croco and Pebble share a carrot — slowly, slowly. Munch, munch, munch!\n\nFor parents: play \"feed the bunny\" with a soft toy. Say \"slowly\" and \"here you go\" to practice gentle hands with animals.\n\n#CrocosLittleWorld #CrocoAndPebble #BeKind #ToddlerLearning")]
+EPS=[("20261223-01","2026-12-23T12:00:00-07:00","Guess with Croco 23: Soft or Hard? ☁️ for Toddlers | Croco's Little World #Shorts",
+ "Is it soft or hard? Touch the pillow and tap the block with Croco!\n\nFor parents: find one soft thing and one hard thing at home, touch them together and ask \"soft or hard?\"\n\n#CrocosLittleWorld #GuessWithCroco #Opposites #ToddlerLearning"),
+("20261223-02","2026-12-23T17:00:00-07:00","Move with Croco 16: Pat Your Cheeks! 😊 for Toddlers | Croco's Little World #Shorts",
+ "Where are your cheeks? Pat, pat, pat with Croco! Now stop — hands down!\n\nFor parents: sit face to face, pat your own cheeks softly and say \"stop!\" — it teaches a body part, gentle touch and listening.\n\n#CrocosLittleWorld #MoveWithCroco #BodyParts #ToddlerLearning")]
 q='''mutation($i:CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id status dueAt text metadata{ ... on YoutubePostMetadata { title type madeForKids privacy } } assets{ __typename type source status } } } ... on InvalidInputError { message } ... on UnexpectedError { message } ... on LimitReachedError { message } ... on UnauthorizedError { message } ... on NotFoundError { message } ... on RestProxyError { message } } }'''
 res={}
 for e,due,title,text in EPS:

@@ -356,6 +356,20 @@
    "topic": "helping/caring: water a thirsty flower together",
    "date": "2026-12-21",
    "video_id": "lD6hZ1vziRA"
+  },
+  {
+   "id": "20261222-01",
+   "title": "Move with Croco 15: Pat Your Feet! 🦶 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part feet: slow gentle hand pats on feet, then stop",
+   "date": "2026-12-22",
+   "video_id": "UBOAJMMdKmM"
+  },
+  {
+   "id": "20261222-02",
+   "title": "Croco & Pebble 18: Feed the Bunny! 🐰 for Toddlers | Croco's Little World #Shorts",
+   "topic": "caring for animals: offer a carrot slowly to a bunny",
+   "date": "2026-12-22",
+   "video_id": "wFRTMMl1RSM"
   }
  ],
  "drafted": [
@@ -806,7 +820,7 @@
    "topic": "body part feet: slow gentle hand pats on feet, then stop",
    "slot": "2026-12-22T12:00 America/Denver",
    "buffer_id": "6b29ec6db3b57be55d151977",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED 2026-12-22 (UBOAJMMdKmM)",
    "final": "clips/2026-12-22/20261222-01/final-20261222-01.mp4",
    "sha256": "62a81e793d6d1f01ca1462e7c5fdf7d5844a46026fbd201cd4e049abe0c745de"
   },
@@ -816,9 +830,29 @@
    "topic": "caring for animals: offer a carrot slowly to a bunny",
    "slot": "2026-12-22T17:00 America/Denver",
    "buffer_id": "6b29ec6eb3fbd43a63ad3edf",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED 2026-12-22 (wFRTMMl1RSM)",
    "final": "clips/2026-12-22/20261222-02/final-20261222-02.mp4",
    "sha256": "986d18d32bf41b25391a4df37ee398b9977080d18dded23d2a3d51c9556f854a"
+  },
+  {
+   "id": "20261223-01",
+   "title": "Guess with Croco 23: Soft or Hard? ☁️ for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites soft/hard: pillow vs wooden block",
+   "slot": "2026-12-23T12:00 America/Denver",
+   "buffer_id": "6b2b3e0026d3a0dbe55fd285",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-23/20261223-01/final-20261223-01.mp4",
+   "sha256": "4f2a9045a3e91b3c06135b2a046892a60107384d4d772e4c752ab392681ef633"
+  },
+  {
+   "id": "20261223-02",
+   "title": "Move with Croco 16: Pat Your Cheeks! 😊 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part cheeks: soft pats on cheeks, then stop",
+   "slot": "2026-12-23T17:00 America/Denver",
+   "buffer_id": "6b2b3e01e4cc67a486e1068b",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-23/20261223-02/final-20261223-02.mp4",
+   "sha256": "c1d787463825c8924f4414b2cfd26ca9dc0c02dcd9efea8fdc4029ce87f84ab2"
   }
  ],
  "hold": [
@@ -920,12 +954,6 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Wash the Apples",
    "goal": "helping: rinse apples in a small bowl together at a table (no deep water), say 'I can help!'"
-  },
-  {
-   "id": "N56",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Soft or Hard?",
-   "goal": "opposites soft/hard: a fluffy pillow vs a wooden block, touch and guess, one at a time"
   },
   {
    "id": "N58",
@@ -1036,15 +1064,27 @@
    "goal": "helping routine: put two cups and two plates on a low table together (soft plain dishes, no knives)"
   },
   {
-   "id": "N90",
+   "id": "N91",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Day or Night?",
+   "goal": "opposites day/night: bright sun window vs calm round moon window, one at a time, no twinkling"
+  },
+  {
+   "id": "N92",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Share an Umbrella",
+   "goal": "kindness: stand together under one plain umbrella in a soft drizzle (no puddles, no thunder)"
+  },
+  {
+   "id": "N93",
    "series": "Move with Croco",
-   "title": "Move with Croco: Pat Your Shoulders",
-   "goal": "body part shoulders: slow gentle pats standing in place, then stop (replaces the dropped knees idea — Croco's short legs make hands land on feet)"
+   "title": "Move with Croco: Give Yourself a Hug",
+   "goal": "copy-the-move/feelings: both arms softly on the tummy for a slow self-hug, then a calm smile"
   }
  ],
  "series": {
-  "Guess with Croco": 22,
-  "Move with Croco": 15,
+  "Guess with Croco": 23,
+  "Move with Croco": 16,
   "Croco & Pebble": 18
  },
  "notes": [
@@ -1085,7 +1125,8 @@
   "2026-12-17 20:07 run: D=12-18 N63 March and Freeze (Move 13) + new Who Says Buzz (Guess 19). 7 Kling requests (02/S2 FAIL 3/4 profile+open mouth -> retry PASS), $3.5196, QA PASS, Buffer drafts 6b24a6199ad967ec1eeb2cdf (12:00) / 6b24a61a4487d8c9691b91d8 (17:00). New voice animal:bee = Alice. New sent: Squeak (nkYkqv9jSG8), See You Tomorrow (xRglHvT9ZR0).",
   "2026-12-18 20:00 run: Guess 20 Who Says Cluck? (N73, hen) + C&P 16 Let's Whisper! (N62) generated (6x4s, 0 retries, $3.0168), QA PASS with trims, Buffer drafts 6b25f758d0c4ec9f2a3297db (12-19 12:00) / 6b25f7594d1fecd24a821d22 (12-19 17:00). New voice animal:hen = Lily pFZP5JQG7iQjIQuC4Bku. 12-18 both published.",
   "2026-12-19 20:08 run: D=12-20 N79 Who Says Hee-Haw? (Guess 21) + N57 Shake, Shake, Stop! (Move 14). 7 Kling requests (02/S3 FAIL overalls changed -> retry PASS), $3.5196, QA PASS with trims, Buffer drafts 6b2749778853afb10b03d998 (12-20 12:00) / 6b274977cdca2b4c2a57be15 (12-20 17:00). New voice animal:donkey = Callum N2lVS1w4EtoT3dr4eOWO. 12-19 both published (Cluck u-i8N2zJCvM, Whisper WfQY92Jt1lQ).",
-  "2026-12-21 20:08 run: D=12-22 N84 changed knees→Pat Your Feet! (Move 15; hands land on feet when Croco sits) + N86 Feed the Bunny (C&P 18). 8 Kling requests (02/S1 FAIL metal buckle → retry, only 0-0.95s used because of a tiny lower tooth later; 02/S3 FAIL 4 teeth → retry PASS), $4.0224, QA PASS with trims, captions moved to top so feet/bunny stay visible, Buffer drafts 6b29ec6db3b57be55d151977 (12:00) / 6b29ec6eb3fbd43a63ad3edf (17:00). No new voices. 12-21 both published. Avoid N87 toes (published topic)."
+  "2026-12-21 20:08 run: D=12-22 N84 changed knees→Pat Your Feet! (Move 15; hands land on feet when Croco sits) + N86 Feed the Bunny (C&P 18). 8 Kling requests (02/S1 FAIL metal buckle → retry, only 0-0.95s used because of a tiny lower tooth later; 02/S3 FAIL 4 teeth → retry PASS), $4.0224, QA PASS with trims, captions moved to top so feet/bunny stay visible, Buffer drafts 6b29ec6db3b57be55d151977 (12:00) / 6b29ec6eb3fbd43a63ad3edf (17:00). No new voices. 12-21 both published. Avoid N87 toes (published topic).",
+  "2026-12-22 20:08 run: D=12-23 N56 Soft or Hard (Guess 23) + new Pat Your Cheeks (Move 16, replaces N90 shoulders: arms too short). 8 Kling generations billed $4.0224, but 2 (retries of 01/S1 and 01/S2) were LOST: shell timeout killed the script before request_ids were saved. 01 re-cut from first takes (S1 0-1.12s, crops of S2/S3 without the mouth). Fix: gen.py in tools-2026-12-22-run2008 writes submitted.txt at submit time; use it, allow >=300s, and add an Idempotency-Key. Buffer drafts 6b2b3e0026d3a0dbe55fd285 (12:00) / 6b2b3e01e4cc67a486e1068b (17:00). No new voices. 12-22 both published."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
