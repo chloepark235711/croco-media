@@ -1,0 +1,51 @@
+{
+ "episode": "20261223-01",
+ "publish_date": "2026-12-23",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "7bdece34c527e4c58d8f6f34c37cbbc1c9ab2484c228cb2b6fb7fd71e14f4846",
+   "request_id": "01a2a0df-f2fa-7645-8e9c-504cc82e187c",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PARTIAL: 0-1.12s forward+reverse x1.27 PASS; after 1.2s FAIL (saturated red cheek blob)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "80abb9b4caa29ebeee6e8db39f86059c166b80763cdd0fdd5b42eea54f981688",
+   "request_id": "01a2a0e2-34aa-7507-8551-5eddeb593182",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL as full frame (2 tiny lower teeth); used only as 360x640 crop of hand+block, 0.95-1.72s fwd/rev x2, mouth not in frame"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "b25a0b6f83c47b13e52a127930a94238ff581cce423331d08246cfed7447d162",
+   "request_id": "01a2a0e2-35c8-793b-8eaa-309e60dc9813",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "0-4.0 PASS; also 0-2.0s crop of hand on pillow"
+  }
+ ],
+ "lost_requests": "scene 1 and 2 retries: submitted, billed (models/usage quantity 8), but local script timed out before request_ids were saved; outputs not retrieved",
+ "final": {
+  "file": "final-20261223-01.mp4",
+  "sha256": "4f2a9045a3e91b3c06135b2a046892a60107384d4d772e4c752ab392681ef633",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
