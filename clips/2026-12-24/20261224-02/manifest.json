@@ -1,0 +1,62 @@
+{
+ "episode": "20261224-02",
+ "publish_date": "2026-12-24",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "d7d770328b5a684817ba842f893b9ae04d3392e252e5c2329a82c6d737a90c9b",
+   "request_id": "01a2a607-e185-744f-881f-7a6ab605da92",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-4.0 x0.95"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "e2406b9aa0eeb47b6344b2784d2423ab0524bad54343399cc391be11151d957c",
+   "request_id": "01a2a607-e346-7f79-9670-588026a15d9d",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0.42-2.22 forward+reverse (later: Pebble open mouth, cut)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "493f0072bc23f4d6f11dce3de3814fe332e2e31d173f4fe7388d407b57ec45a1",
+   "request_id": "01a2a607-e574-7a4d-9fd3-3f1a5992878b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL: wide-open mouth - unused"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "0596d2dcc10857a7e0f5aae21c0826aa3d0a5ea1cb949cdd55931eb52c0c1064",
+   "request_id": "01a2a609-d7e9-76e8-b19d-740730552c7f",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-4.0 x1.4"
+  }
+ ],
+ "final": {
+  "file": "final-20261224-02.mp4",
+  "sha256": "b37b809c6fd5e8009a0a06bf9d2aee0a299b16af8b2beff11490bfca1c049b11",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

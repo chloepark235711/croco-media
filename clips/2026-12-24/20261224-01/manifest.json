@@ -1,0 +1,50 @@
+{
+ "episode": "20261224-01",
+ "publish_date": "2026-12-24",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "a7d1a1d09ad3ca5154c08f2a7064eb7b6db4e417fa8d0bbc9e08d15940a5277c",
+   "request_id": "01a2a606-5710-7e58-923d-a38421f6878b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS (0-4.0 x1.35; also replay + split screen)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "72c074e9503d7bbeb4ded494d1a48dd3487166460c8e7866ec6ca63bf37193b4",
+   "request_id": "01a2a607-de4c-7f45-949e-fc2116dd8211",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS (0-4.0 x0.9; also replay + split screen)"
+  },
+  {
+   "file": "scene-03-fail.mp4",
+   "sha256": "a57675474b294b75ff3ce1dc6b2d3f03b7301068f3e6c97ee06dbf8fab8642b3",
+   "request_id": "01a2a607-dfeb-7cb7-9bfe-5e563c563a22",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL: sun/moon cushions wrong (toy with face, off frame) - unused; replaced by free re-cut of S1+S2"
+  }
+ ],
+ "final": {
+  "file": "final-20261224-01.mp4",
+  "sha256": "1a66c1b3cfe7939b5d75c728c1d3c8853e275192cfdaa2133e1423fa2fdb3f12",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
