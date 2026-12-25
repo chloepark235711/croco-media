@@ -1,10 +1,10 @@
 import json,sys
 sys.path.insert(0,sys.path[0]); from gql import gql
 P="For parents:"
-EPS=[("20261225-01","2026-12-25T12:00:00-07:00","Guess with Croco 24: Day or Night? ☀️ for Toddlers | Croco's Little World #Shorts",
- "Is it day or night? Look for the sun and the moon with Croco!\n\nFor parents: look out the window together in the morning and at bedtime and ask \"is it day or night?\"\n\n#CrocosLittleWorld #GuessWithCroco #DayAndNight #ToddlerLearning"),
-("20261225-02","2026-12-25T17:00:00-07:00","Croco & Pebble 19: Build Together! 🧱 for Toddlers | Croco's Little World #Shorts",
- "One block, two blocks, three! Croco and Pebble build a tower together!\n\nFor parents: stack soft blocks one at a time and say \"my turn, your turn\" — it teaches teamwork and waiting.\n\n#CrocosLittleWorld #CrocoAndPebble #Teamwork #ToddlerLearning")]
+EPS=[("20261225-01","2026-12-25T12:00:00-07:00","Guess with Croco 25: Who Says Moo? 🐮 for Toddlers | Croco's Little World #Shorts",
+ "Listen! Who says moo, moo? It's a little baby cow in the garden! Say moo with Croco!\n\nFor parents: say \"moo, moo\" together, then ask \"Who says moo?\" and let your child answer.\n\n#CrocosLittleWorld #GuessWithCroco #AnimalSounds #ToddlerLearning"),
+("20261225-02","2026-12-25T17:00:00-07:00","Move with Croco 17: Blink Your Eyes! 👀 for Toddlers | Croco's Little World #Shorts",
+ "Where are your eyes? Close, open, and blink, blink, blink with Croco!\n\nFor parents: face your child, close and open your eyes slowly, and name them together: \"These are my eyes!\"\n\n#CrocosLittleWorld #MoveWithCroco #BodyParts #ToddlerLearning")]
 q='''mutation($i:CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id status dueAt text metadata{ ... on YoutubePostMetadata { title type madeForKids privacy } } assets{ __typename type source status } } } ... on InvalidInputError { message } ... on UnexpectedError { message } ... on LimitReachedError { message } ... on UnauthorizedError { message } ... on NotFoundError { message } ... on RestProxyError { message } } }'''
 res={}
 for e,due,title,text in EPS:

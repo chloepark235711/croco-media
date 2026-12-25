@@ -384,6 +384,20 @@
    "topic": "body part cheeks: soft pats on cheeks, then stop",
    "date": "2026-12-23",
    "video_id": "5il9yaG-oHw"
+  },
+  {
+   "id": "20261224-01",
+   "title": "Guess with Croco 24: Day or Night? ☀️ for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites day/night: sun and moon in the window",
+   "date": "2026-12-24",
+   "video_id": "RsTgu875rko"
+  },
+  {
+   "id": "20261224-02",
+   "title": "Croco & Pebble 19: Build Together! 🧱 for Toddlers | Croco's Little World #Shorts",
+   "topic": "cooperation: build a three-block tower together, my turn / your turn",
+   "date": "2026-12-24",
+   "video_id": "TKDhwNRfKIw"
   }
  ],
  "drafted": [
@@ -874,7 +888,7 @@
    "topic": "opposites day/night: sun and moon in the window",
    "slot": "2026-12-24T12:00 America/Denver",
    "buffer_id": "6b2c8eb12880381f192ee6bd",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED 2026-12-24",
    "final": "clips/2026-12-24/20261224-01/final-20261224-01.mp4",
    "sha256": "1a66c1b3cfe7939b5d75c728c1d3c8853e275192cfdaa2133e1423fa2fdb3f12"
   },
@@ -884,9 +898,29 @@
    "topic": "cooperation: build a three-block tower together, my turn / your turn",
    "slot": "2026-12-24T17:00 America/Denver",
    "buffer_id": "6b2c8eb1f4651c6202cf9f0e",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED 2026-12-24",
    "final": "clips/2026-12-24/20261224-02/final-20261224-02.mp4",
    "sha256": "b37b809c6fd5e8009a0a06bf9d2aee0a299b16af8b2beff11490bfca1c049b11"
+  },
+  {
+   "id": "20261225-01",
+   "title": "Guess with Croco 25: Who Says Moo? 🐮 for Toddlers | Croco's Little World #Shorts",
+   "topic": "animal sounds: baby cow says moo",
+   "slot": "2026-12-25T12:00 America/Denver",
+   "buffer_id": "6b2de0091444d0e1aa216a99",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-25/20261225-01/final-20261225-01.mp4",
+   "sha256": "d6b9a404e4f31d388c5b8a1e129494eba209b51d6b630df3ced9237a324e5411"
+  },
+  {
+   "id": "20261225-02",
+   "title": "Move with Croco 17: Blink Your Eyes! 👀 for Toddlers | Croco's Little World #Shorts",
+   "topic": "body part eyes: close, open, blink slowly",
+   "slot": "2026-12-25T17:00 America/Denver",
+   "buffer_id": "6b2de0096a8dfd2bf79c62f4",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-25/20261225-02/final-20261225-02.mp4",
+   "sha256": "ae83d6096feb6c859e6d7fe7f2b287e357b9e9a71c060409909df9d27f5cd29c"
   }
  ],
  "hold": [
@@ -1008,12 +1042,6 @@
    "goal": "copy-the-move: slow hand rolls in front of the tummy, then stop (sitting, no spinning body)"
   },
   {
-   "id": "N67",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Who Says Moo? (cow)",
-   "goal": "animal sounds: small round toy-like calf on a sunny farm meadow says moo; one animal only"
-  },
-  {
    "id": "N71",
    "series": "Move with Croco",
    "title": "Move with Croco: Touch Your Ears",
@@ -1030,12 +1058,6 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Say Excuse Me",
    "goal": "manners: 'Excuse me, please' to pass by gently on the garden path (Croco-solo close-ups, one Pebble scene)"
-  },
-  {
-   "id": "N75",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Blink Your Eyes",
-   "goal": "body part eyes: slow open-close blinks, then look up and down (no winking close-ups held long)"
   },
   {
    "id": "N76",
@@ -1120,11 +1142,29 @@
    "series": "Move with Croco",
    "title": "Move with Croco: Hands Up, Hands Down",
    "goal": "copy-the-move while sitting: slow hands up, slow hands to the lap (check overlap with Up and Down first)"
+  },
+  {
+   "id": "N97",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Full or Empty?",
+   "goal": "opposites full/empty: one basket with three plain balls vs one empty basket, one at a time"
+  },
+  {
+   "id": "N98",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Look at a Book",
+   "goal": "sharing attention: sit side by side with one plain picture book (no text), take turns pointing"
+  },
+  {
+   "id": "N99",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Tilt, Tilt, Stop",
+   "goal": "copy-the-move: slow head tilts left and right, then still (merge with N58 owl idea if used)"
   }
  ],
  "series": {
-  "Guess with Croco": 24,
-  "Move with Croco": 16,
+  "Guess with Croco": 25,
+  "Move with Croco": 17,
   "Croco & Pebble": 19
  },
  "notes": [
@@ -1167,7 +1207,8 @@
   "2026-12-19 20:08 run: D=12-20 N79 Who Says Hee-Haw? (Guess 21) + N57 Shake, Shake, Stop! (Move 14). 7 Kling requests (02/S3 FAIL overalls changed -> retry PASS), $3.5196, QA PASS with trims, Buffer drafts 6b2749778853afb10b03d998 (12-20 12:00) / 6b274977cdca2b4c2a57be15 (12-20 17:00). New voice animal:donkey = Callum N2lVS1w4EtoT3dr4eOWO. 12-19 both published (Cluck u-i8N2zJCvM, Whisper WfQY92Jt1lQ).",
   "2026-12-21 20:08 run: D=12-22 N84 changed knees→Pat Your Feet! (Move 15; hands land on feet when Croco sits) + N86 Feed the Bunny (C&P 18). 8 Kling requests (02/S1 FAIL metal buckle → retry, only 0-0.95s used because of a tiny lower tooth later; 02/S3 FAIL 4 teeth → retry PASS), $4.0224, QA PASS with trims, captions moved to top so feet/bunny stay visible, Buffer drafts 6b29ec6db3b57be55d151977 (12:00) / 6b29ec6eb3fbd43a63ad3edf (17:00). No new voices. 12-21 both published. Avoid N87 toes (published topic).",
   "2026-12-22 20:08 run: D=12-23 N56 Soft or Hard (Guess 23) + new Pat Your Cheeks (Move 16, replaces N90 shoulders: arms too short). 8 Kling generations billed $4.0224, but 2 (retries of 01/S1 and 01/S2) were LOST: shell timeout killed the script before request_ids were saved. 01 re-cut from first takes (S1 0-1.12s, crops of S2/S3 without the mouth). Fix: gen.py in tools-2026-12-22-run2008 writes submitted.txt at submit time; use it, allow >=300s, and add an Idempotency-Key. Buffer drafts 6b2b3e0026d3a0dbe55fd285 (12:00) / 6b2b3e01e4cc67a486e1068b (17:00). No new voices. 12-22 both published.",
-  "2026-12-23 20:08 run: D=12-24 N91 Day or Night (Guess 24) + N60 Build Together (C&P 19). 7 Kling generations, $3.5196 by ledger (usage API had not yet shown them at 20:20). 01/S3 FAIL (sun cushion became a yellow toy with a face) -> free re-cut: replay + day/night split screen. 02/S3 FAIL (open mouth) -> retry PASS after wording 'like two happy little statues, lips softly together' and removing 'proud/sway'. Lesson: avoid shaped cushions; use window objects. No new voices. gen.py submitted.txt saving worked in real use. 12-23 both published."
+  "2026-12-23 20:08 run: D=12-24 N91 Day or Night (Guess 24) + N60 Build Together (C&P 19). 7 Kling generations, $3.5196 by ledger (usage API had not yet shown them at 20:20). 01/S3 FAIL (sun cushion became a yellow toy with a face) -> free re-cut: replay + day/night split screen. 02/S3 FAIL (open mouth) -> retry PASS after wording 'like two happy little statues, lips softly together' and removing 'proud/sway'. Lesson: avoid shaped cushions; use window objects. No new voices. gen.py submitted.txt saving worked in real use. 12-23 both published.",
+  "2026-12-24 20:08 run: D=12-25 N67 Who Says Moo (Guess 25) + N75 Blink Your Eyes (Move 17). 6 Kling generations, 0 retries, $3.0168, QA PASS with trims, Buffer drafts 6b2de0091444d0e1aa216a99 (12:00) / 6b2de0096a8dfd2bf79c62f4 (17:00). New voice animal:cow = River + calf post_fx. 12-24 both published. Blink scenes: drop the 'eyes stay wide open' text from CM (CB in ep.py)."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
