@@ -1252,6 +1252,13 @@
    "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
    "chosen": "2026-12-20 V2 run (charming, playful with animal settings; not used by narrator/croco/pebble/other animals)",
    "post_fx": "none"
+  },
+  "animal:cow": {
+   "id": "SAz9YHcvj6GT2YYXdXww",
+   "name": "River - Relaxed, Neutral, Informative (premade) + calf post_fx",
+   "settings": "animal: stability 0.2, similarity 0.75, style 0.8, speaker_boost",
+   "chosen": "2026-12-24 V2 run (neutral timbre raised for a small calf; not used by any other role)",
+   "post_fx": "rubberband=pitch=1.22:formant=preserved:pitchq=quality:window=long:transients=smooth, then rubberband=tempo=0.78:pitchq=quality"
   }
  }
 }

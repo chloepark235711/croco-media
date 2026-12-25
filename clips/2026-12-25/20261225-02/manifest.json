@@ -1,0 +1,50 @@
+{
+ "episode": "20261225-02",
+ "publish_date": "2026-12-25",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "d2ae9b27b795b89b525c065ecffedea58abf93ab8e76a09861ee9c2950654fed",
+   "request_id": "01a2ab2e-af9d-7a75-a685-8c36d671661a",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-1.34 + 0.62-1.34 reverse/forward (later: mouth opens, cut)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "763e3ad3c9b889384bc6faf2c0cf4df34fb37f815e8d15a494fcf79931162339",
+   "request_id": "01a2ab2e-b0a1-7be4-9e15-64387ba45406",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0.6-4.0"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "8a6fd0a9e4c898c480e97c344572873b86e69364b1547d5c0964f60ab90c0b9c",
+   "request_id": "01a2ab2e-b1a2-7f32-b33a-292dbe0ff44b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0.6-1.15 fwd/rev/fwd, then 1.15-4.0"
+  }
+ ],
+ "final": {
+  "file": "final-20261225-02.mp4",
+  "sha256": "ae83d6096feb6c859e6d7fe7f2b287e357b9e9a71c060409909df9d27f5cd29c",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
