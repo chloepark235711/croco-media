@@ -1,10 +1,10 @@
 import json,sys
 sys.path.insert(0,sys.path[0]); from gql import gql
 P="For parents:"
-EPS=[("20261226-01","2026-12-26T12:00:00-07:00","Guess with Croco 25: Who Says Moo? 🐮 for Toddlers | Croco's Little World #Shorts",
- "Listen! Who says moo, moo? It's a little baby cow in the garden! Say moo with Croco!\n\nFor parents: say \"moo, moo\" together, then ask \"Who says moo?\" and let your child answer.\n\n#CrocosLittleWorld #GuessWithCroco #AnimalSounds #ToddlerLearning"),
-("20261226-02","2026-12-26T17:00:00-07:00","Move with Croco 17: Blink Your Eyes! 👀 for Toddlers | Croco's Little World #Shorts",
- "Where are your eyes? Close, open, and blink, blink, blink with Croco!\n\nFor parents: face your child, close and open your eyes slowly, and name them together: \"These are my eyes!\"\n\n#CrocosLittleWorld #MoveWithCroco #BodyParts #ToddlerLearning")]
+EPS=[("20261226-01","2026-12-26T12:00:00-07:00","Guess with Croco 26: Full or Empty? 🧺 for Toddlers | Croco's Little World #Shorts",
+ "Look in the basket! Is it full or empty? Guess with Croco!\n\nFor parents: fill a small basket with soft toys, then take them out together and say \"full\" and \"empty.\"\n\n#CrocosLittleWorld #GuessWithCroco #Opposites #ToddlerLearning"),
+("20261226-02","2026-12-26T17:00:00-07:00","Croco & Pebble 20: Share the Umbrella! ☔ for Toddlers | Croco's Little World #Shorts",
+ "Drip, drop! It's raining! Croco makes room for Pebble under the umbrella.\n\nFor parents: on a rainy day, invite your child under your umbrella and practice saying \"Come under! We can share!\"\n\n#CrocosLittleWorld #CrocoAndPebble #Kindness #ToddlerLearning")]
 q='''mutation($i:CreatePostInput!){ createPost(input:$i){ __typename ... on PostActionSuccess { post { id status dueAt text metadata{ ... on YoutubePostMetadata { title type madeForKids privacy } } assets{ __typename type source status } } } ... on InvalidInputError { message } ... on UnexpectedError { message } ... on LimitReachedError { message } ... on UnauthorizedError { message } ... on NotFoundError { message } ... on RestProxyError { message } } }'''
 res={}
 for e,due,title,text in EPS:
