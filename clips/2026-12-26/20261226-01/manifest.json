@@ -1,0 +1,57 @@
+{
+ "episode": "20261226-01",
+ "publish_date": "2026-12-26",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "b023c5b4989a7c6f0dc2eac4dc6489ceff2b4a920bdee5a5d8073631f89c5749",
+   "request_id": "01a2b052-e4b7-7792-82a9-54d495b09439",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0.42-3.9 x1.437"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "bbd8a6f279bb73d17d52206e73b130965d4f361ffd9fdc2a626a8a94cb59ae27",
+   "request_id": "01a2b054-b70c-70f3-8928-3394f6c1c2db",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-2.6 x1.46 (later: open mouth, extra teeth, cut)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "f3cf12fb851b8012ec9d7865a9cafbb64d4a7c0aa4db63baae25cdf3c44e8a14",
+   "request_id": "01a2b056-e06a-717e-ba11-dfe14d27dedd",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0.45-3.95 x1.2 (retry; first take FAIL: tapered teeth, flying balls)"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 3,
+   "request_id": "01a2b054-b82e-741d-840d-6aecc7ce2191",
+   "price": 0.5028
+  }
+ ],
+ "final": {
+  "file": "final-20261226-01.mp4",
+  "sha256": "f3ce38552860f568a30ba23832bfd5764aef5627413fa4a6cc728f595b1fbef4",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
