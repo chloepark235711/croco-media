@@ -412,6 +412,20 @@
    "topic": "body part eyes: close, open, blink slowly",
    "date": "2026-12-25",
    "video_id": "r4Ed2or93bg"
+  },
+  {
+   "id": "20261226-01",
+   "title": "Guess with Croco 26: Full or Empty? 🧺 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites full/empty: basket of balls vs empty basket",
+   "date": "2026-12-26",
+   "video_id": "2b0b6aCoK8k"
+  },
+  {
+   "id": "20261226-02",
+   "title": "Croco & Pebble 20: Share the Umbrella! ☔ for Toddlers | Croco's Little World #Shorts",
+   "topic": "kindness: make room for a friend under one umbrella",
+   "date": "2026-12-26",
+   "video_id": "NMH1ZX4l1Es"
   }
  ],
  "drafted": [
@@ -942,7 +956,7 @@
    "topic": "opposites full/empty: basket of balls vs empty basket",
    "slot": "2026-12-26T12:00 America/Denver",
    "buffer_id": "6b2f319073b72b98a4f0e524",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (2b0b6aCoK8k)",
    "final": "clips/2026-12-26/20261226-01/final-20261226-01.mp4",
    "sha256": "f3ce38552860f568a30ba23832bfd5764aef5627413fa4a6cc728f595b1fbef4"
   },
@@ -952,9 +966,29 @@
    "topic": "kindness: make room for a friend under one umbrella",
    "slot": "2026-12-26T17:00 America/Denver",
    "buffer_id": "6b2f319120526577bb9c8df6",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (NMH1ZX4l1Es)",
    "final": "clips/2026-12-26/20261226-02/final-20261226-02.mp4",
    "sha256": "f6699052cd202cdaecc4f0078bf7b8ed20c02e1324559e3f243366f972a7e880"
+  },
+  {
+   "id": "20261227-01",
+   "title": "Guess with Croco 27: Open or Closed? 🎁 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites open/closed: closed gift box vs open box with flowers",
+   "slot": "2026-12-27T12:00 America/Denver",
+   "buffer_id": "6b30831ae8ca6160c7149f20",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-27/20261227-01/final-20261227-01.mp4",
+   "sha256": "6255269887da1817a1af4f84a6a291c3341c44e11e8a8ccad590160fcb7c5b5b"
+  },
+  {
+   "id": "20261227-02",
+   "title": "Move with Croco 18: Hug Yourself! 🤗 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: open arms, then a slow gentle self-hug",
+   "slot": "2026-12-27T17:00 America/Denver",
+   "buffer_id": "6b30831b3b7750b7ea479615",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-27/20261227-02/final-20261227-02.mp4",
+   "sha256": "2a4748e3fa3221a3a9084182350435588a5e5da5a35d6feb5caa6e6ba352f433"
   }
  ],
  "hold": [
@@ -1148,12 +1182,6 @@
    "goal": "helping routine: put two cups and two plates on a low table together (soft plain dishes, no knives)"
   },
   {
-   "id": "N93",
-   "series": "Move with Croco",
-   "title": "Move with Croco: Give Yourself a Hug",
-   "goal": "copy-the-move/feelings: both arms softly on the tummy for a slow self-hug, then a calm smile"
-  },
-  {
    "id": "N94",
    "series": "Guess with Croco",
    "title": "Guess with Croco: Hot or Cold?",
@@ -1184,12 +1212,6 @@
    "goal": "copy-the-move: slow head tilts left and right, then still (merge with N58 owl idea if used)"
   },
   {
-   "id": "N100",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Open or Closed? (gift box)",
-   "goal": "opposites open/closed: one plain box closed, then open and empty of surprises with faces"
-  },
-  {
    "id": "N101",
    "series": "Move with Croco",
    "title": "Move with Croco: Hands on Your Head",
@@ -1200,11 +1222,29 @@
    "series": "Croco & Pebble",
    "title": "Croco & Pebble: Let's Pick Up the Leaves",
    "goal": "helping outdoors: put three big leaves in one basket together (one Pebble scene)"
+  },
+  {
+   "id": "N103",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Fold the Blanket",
+   "goal": "helping routine: fold one small plain blanket together (one Pebble scene)"
+  },
+  {
+   "id": "N104",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Heavy or Light? (feather & pumpkin)",
+   "goal": "opposites heavy/light: one feather, one pumpkin on the rug, no lifting or dropping"
+  },
+  {
+   "id": "N105",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Knock, Knock, Stop",
+   "goal": "copy-the-move: soft slow knocks on a plain wooden block, then stop"
   }
  ],
  "series": {
-  "Guess with Croco": 26,
-  "Move with Croco": 17,
+  "Guess with Croco": 27,
+  "Move with Croco": 18,
   "Croco & Pebble": 20
  },
  "notes": [
@@ -1249,7 +1289,8 @@
   "2026-12-22 20:08 run: D=12-23 N56 Soft or Hard (Guess 23) + new Pat Your Cheeks (Move 16, replaces N90 shoulders: arms too short). 8 Kling generations billed $4.0224, but 2 (retries of 01/S1 and 01/S2) were LOST: shell timeout killed the script before request_ids were saved. 01 re-cut from first takes (S1 0-1.12s, crops of S2/S3 without the mouth). Fix: gen.py in tools-2026-12-22-run2008 writes submitted.txt at submit time; use it, allow >=300s, and add an Idempotency-Key. Buffer drafts 6b2b3e0026d3a0dbe55fd285 (12:00) / 6b2b3e01e4cc67a486e1068b (17:00). No new voices. 12-22 both published.",
   "2026-12-23 20:08 run: D=12-24 N91 Day or Night (Guess 24) + N60 Build Together (C&P 19). 7 Kling generations, $3.5196 by ledger (usage API had not yet shown them at 20:20). 01/S3 FAIL (sun cushion became a yellow toy with a face) -> free re-cut: replay + day/night split screen. 02/S3 FAIL (open mouth) -> retry PASS after wording 'like two happy little statues, lips softly together' and removing 'proud/sway'. Lesson: avoid shaped cushions; use window objects. No new voices. gen.py submitted.txt saving worked in real use. 12-23 both published.",
   "2026-12-24 20:08 run: D=12-25 N67 Who Says Moo (Guess 25) + N75 Blink Your Eyes (Move 17). 6 Kling generations, 0 retries, $3.0168, QA PASS with trims, Buffer drafts 6b2de0091444d0e1aa216a99 (12:00) / 6b2de0096a8dfd2bf79c62f4 (17:00). New voice animal:cow = River + calf post_fx. 12-24 both published. Blink scenes: drop the 'eyes stay wide open' text from CM (CB in ep.py).",
-  "2026-12-25 20:08 run: D=12-26 N97 Full or Empty (Guess 26) + N92 Share the Umbrella (C&P 20). 8 Kling generations, 2 retries (01/S3 tapered teeth + flying balls when Croco swayed; 02/S3 Croco face cropped), both retries PASS, $4.0224, Buffer drafts 6b2f319073b72b98a4f0e524 (12:00) / 6b2f319120526577bb9c8df6 (17:00). No new voices. Lessons: 'calm happy little statue' instead of swaying near loose objects; for two characters use 'wide shot, whole heads and bodies fully inside the frame' (Pebble came out with 3 spots). 12-25 both published."
+  "2026-12-25 20:08 run: D=12-26 N97 Full or Empty (Guess 26) + N92 Share the Umbrella (C&P 20). 8 Kling generations, 2 retries (01/S3 tapered teeth + flying balls when Croco swayed; 02/S3 Croco face cropped), both retries PASS, $4.0224, Buffer drafts 6b2f319073b72b98a4f0e524 (12:00) / 6b2f319120526577bb9c8df6 (17:00). No new voices. Lessons: 'calm happy little statue' instead of swaying near loose objects; for two characters use 'wide shot, whole heads and bodies fully inside the frame' (Pebble came out with 3 spots). 12-25 both published.",
+  "2026-12-26 20:08 run: D=12-27 N100 Open or Closed (Guess 27) + N93 Hug Yourself (Move 18). 9 Kling generations, 3 retries (01/S1, 02/S1, 02/S2: tapered teeth; 02/S1 also open mouth), $4.5252, Buffer drafts 6b30831ae8ca6160c7149f20 (12:00) / 6b30831b3b7750b7ea479615 (17:00). No new voices. Lesson: start scenes with the pose already held + 'calm happy little statue, lips softly together' instead of 'slowly opens arms' (opening motion also opened the mouth). 12-26 both published."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
