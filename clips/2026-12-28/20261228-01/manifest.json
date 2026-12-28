@@ -1,0 +1,64 @@
+{
+ "episode": "20261228-01",
+ "publish_date": "2026-12-28",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "74c393d50d9ca4885628cdec0965a82bfb3f8e69e332d36809d6173894945a09",
+   "request_id": "01a2ba9f-a336-773d-9d62-6e60a772699b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-3.6"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "569060aeac2310fc082c665e427b69a7a8fbea2a252ee7e5d2a4e3a2cdb6108a",
+   "request_id": "01a2baa1-8ebe-744d-a109-42dce10e3fde",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-2.9 x1.31 (first take; retry teeth not better; mouth opens after 3 s, cut)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "f9b88a17829ecedabf0641f307adfe86e0ae01891bdc552ee36ef957c5072603",
+   "request_id": "01a2baa3-d995-7e01-9418-7fc0339e9eac",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 2.4-4.0 forward+reverse x1.75 (retry)"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 3,
+   "request_id": "01a2baa1-8ece-7353-9449-0f8756994de0",
+   "price": 0.5028,
+   "reason": "zoom cut, cropped pumpkin, tapered teeth"
+  },
+  {
+   "scene": 2,
+   "request_id": "01a2baa4-383a-7e67-85a1-b7a43702f4ed",
+   "price": 0.5028,
+   "reason": "not used: teeth not rounder than first take"
+  }
+ ],
+ "final": {
+  "file": "final-20261228-01.mp4",
+  "sha256": "1a1ec561fc2fad2e12ac27d475eed9e0144bb6b57e110de3d0b4c93393449b1f",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

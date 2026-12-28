@@ -1,0 +1,58 @@
+{
+ "episode": "20261228-02",
+ "publish_date": "2026-12-28",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "f845abd27b50a7e5a7ad6dc441d6e59478e50928e5b68ccad626441ffb27424f",
+   "request_id": "01a2baa1-8ed9-72d3-a70a-cc0ff90b1fc9",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-3.04 x1.25 (mouth opens at the end, cut)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "7ab632939bf90596177adb643b127498dd4ecdfda8675da1db78b9f58a2441db",
+   "request_id": "01a2baa1-8f21-7d7c-b1ef-64db8d34438f",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS after re-cut only: 1.6-2.6, right 8% cropped so 3 shell spots are visible (uncropped take FAIL: 4 spots)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "95dade93151b7552dba5bf6b45299b66ceb15063545a62fd1f3249af84a2f542",
+   "request_id": "01a2baa1-8ddd-7892-abad-e9f3d148686b",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-3.8"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "request_id": "01a2baa4-3746-724a-a244-f5158e9f2bf0",
+   "price": 0.5028,
+   "reason": "spots on Pebble's belly, Croco mouth opens wide, red book"
+  }
+ ],
+ "final": {
+  "file": "final-20261228-02.mp4",
+  "sha256": "307029add0a3802245924a6168f77dcb05811e0c707a59bd0c74bf08c039b40f",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
