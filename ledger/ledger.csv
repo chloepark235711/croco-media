@@ -266,3 +266,12 @@ date,episode_id,scene,model,seconds,resolution,request_id,status,price_usd
 2026-12-27,20261228-02,2,kling-video/v4.0/reference-to-video,4,720p,01a2baa1-8f21-7d7c-b1ef-64db8d34438f,completed,0.5028
 2026-12-27,20261228-02,2-retry,kling-video/v4.0/reference-to-video,4,720p,01a2baa4-3746-724a-a244-f5158e9f2bf0,completed,0.5028
 2026-12-27,20261228-02,3,kling-video/v4.0/reference-to-video,4,720p,01a2baa1-8ddd-7892-abad-e9f3d148686b,completed,0.5028
+2026-12-28,20261229-01,1,kling-video/v4.0/reference-to-video,4,720p,01a2bfc6-6b84-7657-982a-b5cfb19e89bb,completed,0.5028
+2026-12-28,20261229-01,2,kling-video/v4.0/reference-to-video,4,720p,01a2bfc8-0153-784d-bb9d-cf1b6a173ff4,completed,0.5028
+2026-12-28,20261229-01,2-retry,kling-video/v4.0/reference-to-video,4,720p,01a2bfca-5fc8-74b3-8df4-ed8bb40a0c2a,completed,0.5028
+2026-12-28,20261229-01,3,kling-video/v4.0/reference-to-video,4,720p,01a2bfc8-0139-79c0-aa06-57795167b1bd,completed,0.5028
+2026-12-28,20261229-01,3-retry,kling-video/v4.0/reference-to-video,4,720p,01a2bfca-5feb-7430-9d45-3845ab94d595,completed,0.5028
+2026-12-28,20261229-02,1,kling-video/v4.0/reference-to-video,4,720p,01a2bfc8-0247-7e27-90ec-3582b3d3d9b7,completed,0.5028
+2026-12-28,20261229-02,2,kling-video/v4.0/reference-to-video,4,720p,01a2bfc8-0102-7878-887b-eda5bcb02654,completed,0.5028
+2026-12-28,20261229-02,2-retry,kling-video/v4.0/reference-to-video,4,720p,01a2bfca-6002-7d88-a453-9e643a1edec9,completed,0.5028
+2026-12-28,20261229-02,3,kling-video/v4.0/reference-to-video,4,720p,01a2bfc7-ffe9-7f05-8f19-606e474c8ad1,completed,0.5028

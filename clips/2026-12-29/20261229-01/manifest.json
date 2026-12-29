@@ -1,0 +1,61 @@
+{
+ "episode": "20261229-01",
+ "publish_date": "2026-12-29",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "0a25c948ef4a61e4ddb344fe38ddb99f2bae328fb1a3114f656f28a87d0f93cf",
+   "request_id": "01a2bfc6-6b84-7657-982a-b5cfb19e89bb",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-3.6 (short blink at 1.5 s)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "13250baaf62fb5fd7c5dda9eeac57370974a1532e593fee1c448dae24cd19c22",
+   "request_id": "01a2bfca-5feb-7430-9d45-3845ab94d595",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 1.0-4.0, crops 0.62 / 0.90 / full, forward+reverse at the end (retry)"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "take": "first",
+   "request_id": "01a2bfc8-0153-784d-bb9d-cf1b6a173ff4",
+   "price": 0.5028,
+   "reason": "pink scarf tied like a bow, not short"
+  },
+  {
+   "scene": 2,
+   "take": "retry",
+   "request_id": "01a2bfca-5fc8-74b3-8df4-ed8bb40a0c2a",
+   "price": 0.5028,
+   "reason": "not used: pink scarf looks long, mouth opens at 3 s"
+  },
+  {
+   "scene": 3,
+   "take": "first",
+   "request_id": "01a2bfc8-0139-79c0-aa06-57795167b1bd",
+   "price": 0.5028,
+   "reason": "horn on head, pink scarf looks as long as the blue one"
+  }
+ ],
+ "final": {
+  "file": "final-20261229-01.mp4",
+  "sha256": "b881eef0a1f8f4de3bc968f27151f903befe0c41a3e8b28357a6b6ca9c7b41c0",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

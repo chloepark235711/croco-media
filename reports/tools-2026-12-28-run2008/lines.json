@@ -1,0 +1,76 @@
+{
+ "20261229-01": [
+  [
+   0,
+   "narrator",
+   "Long or short?"
+  ],
+  [
+   0,
+   "croco",
+   "Look! So long!"
+  ],
+  [
+   0,
+   "narrator",
+   "What's this one?"
+  ],
+  [
+   0,
+   "croco",
+   "Aww! So short!"
+  ],
+  [
+   0,
+   "narrator",
+   "Long blue scarf!"
+  ],
+  [
+   0,
+   "croco",
+   "Short pink scarf!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Which is long?"
+  ]
+ ],
+ "20261229-02": [
+  [
+   0,
+   "narrator",
+   "Where are Croco's hands?"
+  ],
+  [
+   0,
+   "croco",
+   "Hands together!"
+  ],
+  [
+   0,
+   "croco",
+   "Hands apart!"
+  ],
+  [
+   0,
+   "narrator",
+   "Together... apart!"
+  ],
+  [
+   0,
+   "narrator",
+   "Nice and slow!"
+  ],
+  [
+   0,
+   "croco",
+   "Together again!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Hands together!"
+  ]
+ ]
+}
