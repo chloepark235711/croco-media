@@ -1,0 +1,56 @@
+{
+ "20261230-01": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b3477d8929979eff793c4f7",
+     "status": "draft",
+     "dueAt": "2026-12-30T19:00:00.000Z",
+     "text": "One ball is near and one ball is far! Can you tell which is which? Guess with Croco!\n\nFor parents: put one toy close and one across the room, then ask, \"Which one is near? Which one is far?\"\n\n#CrocosLittleWorld #GuessWithCroco #Opposites #ToddlerLearning",
+     "metadata": {
+      "title": "Guess with Croco 30: Near or Far? 🟡 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2026-12-30/20261230-01/final-20261230-01.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "20261230-02": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b3477d883506ddadd0fc217",
+     "status": "draft",
+     "dueAt": "2026-12-31T00:00:00.000Z",
+     "text": "The basket is so big! Croco and Pebble push it together. Teamwork is fun!\n\nFor parents: fill a light basket with soft toys and push it together, saying, \"Push, push, together!\"\n\n#CrocosLittleWorld #CrocoAndPebble #Teamwork #ToddlerLearning",
+     "metadata": {
+      "title": "Croco & Pebble 22: Push Together! 🧺 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2026-12-30/20261230-02/final-20261230-02.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

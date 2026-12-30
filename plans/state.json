@@ -454,6 +454,20 @@
    "topic": "sharing attention: look at one picture book together",
    "date": "2026-12-28",
    "video_id": "LCqaNITj6F8"
+  },
+  {
+   "id": "20261229-01",
+   "title": "Guess with Croco 29: Long or Short? 🧣 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites long/short: long blue scarf vs short pink scarf",
+   "date": "2026-12-29",
+   "video_id": "_myDKQhoq54"
+  },
+  {
+   "id": "20261229-02",
+   "title": "Move with Croco 19: Hands Together! 👐 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: palms together, then apart, slowly",
+   "date": "2026-12-29",
+   "video_id": "SIeRaUMXVFA"
   }
  ],
  "drafted": [
@@ -1044,7 +1058,7 @@
    "topic": "opposites long/short: long blue scarf vs short pink scarf",
    "slot": "2026-12-29T12:00 America/Denver",
    "buffer_id": "6b3326af28d8733306dca44e",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (_myDKQhoq54)",
    "final": "clips/2026-12-29/20261229-01/final-20261229-01.mp4",
    "sha256": "b881eef0a1f8f4de3bc968f27151f903befe0c41a3e8b28357a6b6ca9c7b41c0"
   },
@@ -1054,9 +1068,29 @@
    "topic": "copy-the-move: palms together, then apart, slowly",
    "slot": "2026-12-29T17:00 America/Denver",
    "buffer_id": "6b3326af87798c4a5e75e363",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (SIeRaUMXVFA)",
    "final": "clips/2026-12-29/20261229-02/final-20261229-02.mp4",
    "sha256": "37f5a61bffda8e89cc1c5875384e325ee40b6d93401e4fd5b32dab1d1c15f1c4"
+  },
+  {
+   "id": "20261230-01",
+   "title": "Guess with Croco 30: Near or Far? 🟡 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites near/far: near yellow ball vs far blue ball",
+   "slot": "2026-12-30T12:00 America/Denver",
+   "buffer_id": "6b3477d8929979eff793c4f7",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-30/20261230-01/final-20261230-01.mp4",
+   "sha256": "4d14284f510f586e323e0eae15111c44e66a4092c4256350e0eb5e17d7b9c542"
+  },
+  {
+   "id": "20261230-02",
+   "title": "Croco & Pebble 22: Push Together! 🧺 for Toddlers | Croco's Little World #Shorts",
+   "topic": "cooperation: push one big basket together",
+   "slot": "2026-12-30T17:00 America/Denver",
+   "buffer_id": "6b3477d883506ddadd0fc217",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2026-12-30/20261230-02/final-20261230-02.mp4",
+   "sha256": "4a3b44720353bab4014fb9cfea2979cbc566f2b09d4ba273b9054e50886f06ab"
   }
  ],
  "hold": [
@@ -1304,28 +1338,34 @@
    "goal": "matching: two same yellow blocks, then one yellow and one blue block, no letters"
   },
   {
-   "id": "N109",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Near or Far? (one ball)",
-   "goal": "opposites near/far: one plain yellow ball close to Croco, then the same ball at the back of the room"
-  },
-  {
-   "id": "N110",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Let's Carry It Together",
-   "goal": "cooperation: hold one light plain basket together (one Pebble scene, Pebble on all fours or 3/4 angle)"
-  },
-  {
    "id": "N111",
    "series": "Move with Croco",
    "title": "Move with Croco: Hands on Your Knees",
    "goal": "body part knees: both hands softly on the knees, then in the lap, sitting"
+  },
+  {
+   "id": "N112",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Tall or Short? (block towers)",
+   "goal": "opposites tall/short: one tall and one short tower of plain blocks in the same shot, no letters"
+  },
+  {
+   "id": "N113",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Wait for You",
+   "goal": "kindness: wait for a slower friend, 'I'll wait for you!' (one Pebble scene, Pebble on all fours at 3/4 angle)"
+  },
+  {
+   "id": "N114",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Hands Behind Your Back",
+   "goal": "copy-the-move: hide both hands behind the back, then show them, slowly, sitting (no peekaboo on the face)"
   }
  ],
  "series": {
-  "Guess with Croco": 29,
+  "Guess with Croco": 30,
   "Move with Croco": 19,
-  "Croco & Pebble": 21
+  "Croco & Pebble": 22
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -1372,7 +1412,8 @@
   "2026-12-25 20:08 run: D=12-26 N97 Full or Empty (Guess 26) + N92 Share the Umbrella (C&P 20). 8 Kling generations, 2 retries (01/S3 tapered teeth + flying balls when Croco swayed; 02/S3 Croco face cropped), both retries PASS, $4.0224, Buffer drafts 6b2f319073b72b98a4f0e524 (12:00) / 6b2f319120526577bb9c8df6 (17:00). No new voices. Lessons: 'calm happy little statue' instead of swaying near loose objects; for two characters use 'wide shot, whole heads and bodies fully inside the frame' (Pebble came out with 3 spots). 12-25 both published.",
   "2026-12-26 20:08 run: D=12-27 N100 Open or Closed (Guess 27) + N93 Hug Yourself (Move 18). 9 Kling generations, 3 retries (01/S1, 02/S1, 02/S2: tapered teeth; 02/S1 also open mouth), $4.5252, Buffer drafts 6b30831ae8ca6160c7149f20 (12:00) / 6b30831b3b7750b7ea479615 (17:00). No new voices. Lesson: start scenes with the pose already held + 'calm happy little statue, lips softly together' instead of 'slowly opens arms' (opening motion also opened the mouth). 12-26 both published.",
   "2026-12-27 20:08 run: D=12-28 N104 Heavy or Light (Guess 28) + N98 Read Together (C&P 21). 9 Kling generations, 3 retries (01/S3 zoom cut + cropped pumpkin -> retry PASS; 01/S2 tapered teeth -> retry no rounder, first take kept; 02/S2 4 shell spots -> retry FAIL spots on belly/open mouth, first take re-cut with right crop = 3 spots), $4.5252, Buffer drafts 6b31d527463a1e3678afefed (12:00) / 6b31d52831208f43e1d282ea (17:00). No new voices. Lessons: say 'one continuous locked camera shot, no zoom, no cut'; do not ask Pebble to sit upright facing the camera (spots move to the belly) - keep Pebble on all fours at a 3/4 angle. 12-27 both published.",
-  "2026-12-28 20:08 run: D=12-29 N106 Long or Short (Guess 29) + N107 Hands Together (Move 19). 9 Kling generations, 3 retries (01/S2 bow-shaped scarf -> retry still long + open mouth, not used; 01/S3 horn + pink too long -> retry PASS, also cropped to replace S2; 02/S2 open mouth -> retry PASS 0-1.8 s), $4.5252, Buffer drafts 6b3326af28d8733306dca44e (12:00) / 6b3326af87798c4a5e75e363 (17:00). No new voices. Lessons: for size contrast put both objects in one shot ('wide empty rug on both sides'); 'exactly one short scarf' alone comes out long; slow hand motion with 'only the arms move' worked and can be reversed. 12-28 both published."
+  "2026-12-28 20:08 run: D=12-29 N106 Long or Short (Guess 29) + N107 Hands Together (Move 19). 9 Kling generations, 3 retries (01/S2 bow-shaped scarf -> retry still long + open mouth, not used; 01/S3 horn + pink too long -> retry PASS, also cropped to replace S2; 02/S2 open mouth -> retry PASS 0-1.8 s), $4.5252, Buffer drafts 6b3326af28d8733306dca44e (12:00) / 6b3326af87798c4a5e75e363 (17:00). No new voices. Lessons: for size contrast put both objects in one shot ('wide empty rug on both sides'); 'exactly one short scarf' alone comes out long; slow hand motion with 'only the arms move' worked and can be reversed. 12-28 both published.",
+  "2026-12-29 20:08 run: D=12-30 N109 Near or Far (Guess 30) + N110 changed to Push Together (C&P 22). 8 Kling generations, 2 retries (01/S2 horn + tapered teeth; 01/S3 bump + open mouth), both retries used after trimming, $4.0224, Buffer drafts 6b3477d8929979eff793c4f7 (12:00) / 6b3477d883506ddadd0fc217 (17:00). No new voices. Lessons: medium shots grow a head bump more than close-ups; describing the head positively ('plain smooth rounded green dome like the reference') did better than 'no horn', but not fully; check trims at 4 fps (an open mouth at 6.4 s was missed at 2 fps). 12-29 both published."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
