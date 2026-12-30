@@ -1,0 +1,76 @@
+{
+ "20261230-01": [
+  [
+   0,
+   "narrator",
+   "Near or far?"
+  ],
+  [
+   0,
+   "croco",
+   "The ball is near!"
+  ],
+  [
+   0,
+   "narrator",
+   "Where's this ball?"
+  ],
+  [
+   0,
+   "croco",
+   "Wow! So far!"
+  ],
+  [
+   0,
+   "narrator",
+   "Yellow ball is near!"
+  ],
+  [
+   0,
+   "croco",
+   "Blue ball is far!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Which is near?"
+  ]
+ ],
+ "20261230-02": [
+  [
+   0,
+   "narrator",
+   "Uh-oh! Too big?"
+  ],
+  [
+   0,
+   "croco",
+   "It's so big!"
+  ],
+  [
+   0,
+   "croco",
+   "Pebble, push with me?"
+  ],
+  [
+   0,
+   "pebble",
+   "Yes! Together!"
+  ],
+  [
+   0,
+   "narrator",
+   "Push, push, together!"
+  ],
+  [
+   0,
+   "croco",
+   "We did it!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Push together!"
+  ]
+ ]
+}

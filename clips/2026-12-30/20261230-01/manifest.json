@@ -1,0 +1,66 @@
+{
+ "episode": "20261230-01",
+ "publish_date": "2026-12-30",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "a68023a207e57d84db8b62a5c9cef8c188245a802104c44328d7e680a7222453",
+   "request_id": "01a2c4ec-5c49-762c-b86f-2518341df891",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-3.6 and 1.9-3.7"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "c4aa907c3dc62a4a82f252b3400c5851948ddc8a4a0d0152b79b80558a5a6423",
+   "request_id": "01a2c4f0-1109-7618-bb79-90824409beff",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 1.58-2.15 only, forward+reverse; blue-ball crop 1.4-3.2 (retry; horn before 1.4 s, open mouth after 2.3 s)"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "08afbc2182b43141eff7ff12b3e3b075cf524e7bf6c89372d9100224a7ee600a",
+   "request_id": "01a2c4f0-11f4-7518-a8aa-5c7be917456d",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 2.6-4.1, forward+reverse (retry)"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "take": "first",
+   "request_id": "01a2c4ed-af26-72a5-aae1-617c6b428100",
+   "price": 0.5028,
+   "reason": "horn on head, tapered teeth"
+  },
+  {
+   "scene": 3,
+   "take": "first",
+   "request_id": "01a2c4ed-affc-7895-9a01-129fe987a530",
+   "price": 0.5028,
+   "reason": "bump on head, open mouth"
+  }
+ ],
+ "final": {
+  "file": "final-20261230-01.mp4",
+  "sha256": "4d14284f510f586e323e0eae15111c44e66a4092c4256350e0eb5e17d7b9c542",
+  "duration": 13.0,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
