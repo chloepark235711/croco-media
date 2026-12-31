@@ -1,0 +1,56 @@
+{
+ "20261231-01": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b35c9dc6fcef7f14c5137ae",
+     "status": "draft",
+     "dueAt": "2026-12-31T19:00:00.000Z",
+     "text": "One tower is tall and one tower is short! Can you tell which is which? Guess with Croco!\n\nFor parents: build one tall tower and one short tower with blocks, then ask, \"Which one is tall? Which one is short?\"\n\n#CrocosLittleWorld #GuessWithCroco #Opposites #ToddlerLearning",
+     "metadata": {
+      "title": "Guess with Croco 31: Tall or Short? 🟦 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2026-12-31/20261231-01/final-20261231-01.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "20261231-02": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b35c9dd1ce30ac4b7422efb",
+     "status": "draft",
+     "dueAt": "2027-01-01T00:00:00.000Z",
+     "text": "Where did Croco's hands go? Hide your hands, then show your hands! Move with Croco!\n\nFor parents: sit face to face, hide your hands behind your back, count to three, and show them together.\n\n#CrocosLittleWorld #MoveWithCroco #CopyTheMove #ToddlerLearning",
+     "metadata": {
+      "title": "Move with Croco 20: Hide Your Hands! 🙌 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2026-12-31/20261231-02/final-20261231-02.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ }
+}
