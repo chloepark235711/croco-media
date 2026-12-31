@@ -1,0 +1,59 @@
+{
+ "episode": "20261231-02",
+ "publish_date": "2026-12-31",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "8325b0c7cb4d5f34a0a8730fdfd62aa1774ffd4cc35b9e19b48838818af7489f",
+   "request_id": "01a2ca14-933e-78a2-b7d3-ed882c061c32",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "FAIL pointed teeth - not used in final"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "655d456495c050c94022ec0421a5e05c9e549e7a335070a39bb9d90a2d4c4747",
+   "request_id": "01a2ca16-b105-767c-9be0-85129eb8a472",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry; FAIL tapered teeth in close-up - not used in final"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "d3cee4cbe4f9a0a76e5043b8ccc180b06b74c365d1bfec8f73ef171bdd577129",
+   "request_id": "01a2ca14-9502-7c9f-8fdc-851cba1943c4",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS all; the whole final is cut from this scene (crops, reverse, forward+reverse)"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "take": "first",
+   "request_id": "01a2ca14-9419-7245-8425-4c225b79129a",
+   "price": 0.5028,
+   "reason": "tapered teeth, half-closed eyes"
+  }
+ ],
+ "final": {
+  "file": "final-20261231-02.mp4",
+  "sha256": "8ecec4e3bed5ebe9c6101f89d6b9e00cfcc235067876716b17e2c7ab2a3dda14",
+  "duration": 13.5,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

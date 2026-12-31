@@ -1,0 +1,66 @@
+{
+ "episode": "20261231-01",
+ "publish_date": "2026-12-31",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "4117ba1483246c47fa67c923188f1a3d67e32c8f012ef52db5bbd9b6e93ecb90",
+   "request_id": "01a2ca12-7ec0-761d-ba84-6c3b4d46fbfa",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-2.2 (slightly open mouth after 2.25 s)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "5340330341d2047f0d77d5de4faed2e624bdb166fbaf025568671d3362a95dba",
+   "request_id": "01a2ca14-9163-76a0-81c0-29aa071aa0be",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-1.9; tiny green head bump removed in edit (tools/fix.py); reads as one block + small top"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "d251077bac191e117daec878670648f7ced2c2c6bba3f71706b67642c2bc471a",
+   "request_id": "01a2ca16-af40-7e89-935c-e769d9e64184",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry; PASS 3.12-4.05 forward+reverse, generated yellow head horn removed in edit (tools/fix.py); 0.3-2.1 only as a crop of the yellow blocks"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "take": "retry",
+   "request_id": "01a2ca16-ae4e-7040-9617-0b68ad8dbca3",
+   "price": 0.5028,
+   "reason": "stack cropped at the frame edge, open mouth - not used"
+  },
+  {
+   "scene": 3,
+   "take": "first",
+   "request_id": "01a2ca14-924b-729f-bf16-836e6301dca4",
+   "price": 0.5028,
+   "reason": "yellow tower came out 3 blocks high, not short"
+  }
+ ],
+ "final": {
+  "file": "final-20261231-01.mp4",
+  "sha256": "c2269d0b24dc59e87775c0cf01d4370b048f73fbaf929c79db6129bb68a210d9",
+  "duration": 13.5,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

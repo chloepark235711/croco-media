@@ -1,0 +1,76 @@
+{
+ "20261231-01": [
+  [
+   0,
+   "narrator",
+   "Tall or short?"
+  ],
+  [
+   0,
+   "croco",
+   "Wow! So tall!"
+  ],
+  [
+   0,
+   "narrator",
+   "Is this one tall?"
+  ],
+  [
+   0,
+   "croco",
+   "No! It's short!"
+  ],
+  [
+   0,
+   "narrator",
+   "Blue tower is tall!"
+  ],
+  [
+   0,
+   "croco",
+   "Yellow tower is short!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Which is tall?"
+  ]
+ ],
+ "20261231-02": [
+  [
+   0,
+   "narrator",
+   "Where are Croco's hands?"
+  ],
+  [
+   0,
+   "croco",
+   "My hands are hiding!"
+  ],
+  [
+   0,
+   "narrator",
+   "One, two, three!"
+  ],
+  [
+   0,
+   "croco",
+   "Here they are!"
+  ],
+  [
+   0,
+   "narrator",
+   "Hide your hands!"
+  ],
+  [
+   0,
+   "croco",
+   "Hide, hide, hide!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Show your hands!"
+  ]
+ ]
+}
