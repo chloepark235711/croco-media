@@ -1,0 +1,59 @@
+{
+ "episode": "20270101-02",
+ "publish_date": "2027-01-01",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "8856e32092bd233d6e4055d3f037eee0bf2582e111bcff31810448245b4174f7",
+   "request_id": "01a2cf3a-e00e-7fe5-bbb8-a83f1439795c",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-2.1 forward+reverse (open mouth 2.4-3.4 s left out)"
+  },
+  {
+   "file": "scene-02.mp4",
+   "sha256": "907de0c62cc6b74a6bc68d5a2b09cac7ce1edc3231061ca78ab3814d07d16c48",
+   "request_id": "01a2cf3d-409f-7079-b134-e307fe5b7652",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "retry; PASS 0-0.92 and 2.7-4.04 forward+reverse (open mouth in between left out); Pebble shell cut a little at the right edge"
+  },
+  {
+   "file": "scene-03.mp4",
+   "sha256": "3c6a89f8a74b5d791caf5d76047f491237630a78d0074f675dd8a4b97a4f23c3",
+   "request_id": "01a2cf3a-e1c3-79a1-bdcc-d6ae3c248b3e",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS 0-2.8 forward+reverse; small generated head crest removed in edit (tools/fix2.py); blink at 3.0 s left out"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 2,
+   "take": "first",
+   "request_id": "01a2cf3a-e0e4-7869-997a-935365ff2287",
+   "price": 0.5028,
+   "reason": "Pebble shell showed 4 spots, not used"
+  }
+ ],
+ "final": {
+  "file": "final-20270101-02.mp4",
+  "sha256": "e648b69903a493cae671069f14a153bc0b0c6ab7daf33869aca76900d515066b",
+  "duration": 13.5,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}

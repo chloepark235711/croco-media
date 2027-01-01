@@ -1,0 +1,76 @@
+{
+ "20270101-01": [
+  [
+   0,
+   "narrator",
+   "Same or different?"
+  ],
+  [
+   0,
+   "croco",
+   "Yellow! And yellow!"
+  ],
+  [
+   0,
+   "narrator",
+   "They are the same!"
+  ],
+  [
+   0,
+   "croco",
+   "Oh! Yellow and blue!"
+  ],
+  [
+   0,
+   "narrator",
+   "They are different!"
+  ],
+  [
+   0,
+   "croco",
+   "Blue! And blue!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Same or different?"
+  ]
+ ],
+ "20270101-02": [
+  [
+   0,
+   "narrator",
+   "Red or blue?"
+  ],
+  [
+   0,
+   "croco",
+   "Pebble, you choose!"
+  ],
+  [
+   0,
+   "narrator",
+   "Which ball, Pebble?"
+  ],
+  [
+   0,
+   "pebble",
+   "Blue one, please!"
+  ],
+  [
+   0,
+   "croco",
+   "Blue for you!"
+  ],
+  [
+   0,
+   "pebble",
+   "Thank you, Croco!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Which one?"
+  ]
+ ]
+}
