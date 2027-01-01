@@ -1,0 +1,56 @@
+{
+ "20270101-01": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b371ad57dc5efb273036112",
+     "status": "draft",
+     "dueAt": "2027-01-01T19:00:00.000Z",
+     "text": "Two blocks! Are they the same, or are they different? Look and guess with Croco!\n\nFor parents: put two socks or two blocks side by side and ask, \"Are they the same or different?\"\n\n#CrocosLittleWorld #GuessWithCroco #SameOrDifferent #ToddlerLearning",
+     "metadata": {
+      "title": "Guess with Croco 32: Same or Different? 🟨 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2027-01-01/20270101-01/final-20270101-01.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "20270101-02": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b371ad685d68a419cfe5504",
+     "status": "draft",
+     "dueAt": "2027-01-02T00:00:00.000Z",
+     "text": "A red ball and a blue ball! Croco lets Pebble choose first. What a kind friend!\n\nFor parents: hold out two toys and say, \"You choose!\" Giving a choice helps little ones practice kind sharing.\n\n#CrocosLittleWorld #CrocoAndPebble #Kindness #ToddlerLearning",
+     "metadata": {
+      "title": "Croco & Pebble 23: You Choose! 🔵 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2027-01-01/20270101-02/final-20270101-02.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -482,6 +482,20 @@
    "topic": "cooperation: push one big basket together",
    "date": "2026-12-30",
    "video_id": "CLjRSsU8iLg"
+  },
+  {
+   "id": "20261231-01",
+   "title": "Guess with Croco 31: Tall or Short? 🟦 for Toddlers | Croco's Little World #Shorts",
+   "topic": "opposites tall/short: tall blue tower vs short yellow tower",
+   "date": "2026-12-31",
+   "video_id": "TH3908998DI"
+  },
+  {
+   "id": "20261231-02",
+   "title": "Move with Croco 20: Hide Your Hands! 🙌 for Toddlers | Croco's Little World #Shorts",
+   "topic": "copy-the-move: hide hands behind the back, then show them",
+   "date": "2026-12-31",
+   "video_id": "pblnbF8gQhc"
   }
  ],
  "drafted": [
@@ -1112,7 +1126,7 @@
    "topic": "opposites tall/short: tall blue tower vs short yellow tower",
    "slot": "2026-12-31T12:00 America/Denver",
    "buffer_id": "6b35c9dc6fcef7f14c5137ae",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (TH3908998DI)",
    "final": "clips/2026-12-31/20261231-01/final-20261231-01.mp4",
    "sha256": "c2269d0b24dc59e87775c0cf01d4370b048f73fbaf929c79db6129bb68a210d9"
   },
@@ -1122,9 +1136,29 @@
    "topic": "copy-the-move: hide hands behind the back, then show them",
    "slot": "2026-12-31T17:00 America/Denver",
    "buffer_id": "6b35c9dd1ce30ac4b7422efb",
-   "status": "Buffer draft — awaiting Morning Review",
+   "status": "PUBLISHED (pblnbF8gQhc)",
    "final": "clips/2026-12-31/20261231-02/final-20261231-02.mp4",
    "sha256": "8ecec4e3bed5ebe9c6101f89d6b9e00cfcc235067876716b17e2c7ab2a3dda14"
+  },
+  {
+   "id": "20270101-01",
+   "title": "Guess with Croco 32: Same or Different? 🟨 for Toddlers | Croco's Little World #Shorts",
+   "topic": "same/different: two yellow blocks vs yellow and blue",
+   "slot": "2027-01-01T12:00 America/Denver",
+   "buffer_id": "6b371ad57dc5efb273036112",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2027-01-01/20270101-01/final-20270101-01.mp4",
+   "sha256": "6d82c893031c9cb8bc11db5e789c7e8ebd741f4af6707a0a4c236306cc6a2e58"
+  },
+  {
+   "id": "20270101-02",
+   "title": "Croco & Pebble 23: You Choose! 🔵 for Toddlers | Croco's Little World #Shorts",
+   "topic": "kindness: let a friend choose between a red and a blue ball",
+   "slot": "2027-01-01T17:00 America/Denver",
+   "buffer_id": "6b371ad685d68a419cfe5504",
+   "status": "Buffer draft — awaiting Morning Review",
+   "final": "clips/2027-01-01/20270101-02/final-20270101-02.mp4",
+   "sha256": "e648b69903a493cae671069f14a153bc0b0c6ab7daf33869aca76900d515066b"
   }
  ],
  "hold": [
@@ -1366,12 +1400,6 @@
    "goal": "copy-the-move: soft slow knocks on a plain wooden block, then stop"
   },
   {
-   "id": "N108",
-   "series": "Guess with Croco",
-   "title": "Guess with Croco: Same or Different? (blocks)",
-   "goal": "matching: two same yellow blocks, then one yellow and one blue block, no letters"
-  },
-  {
    "id": "N111",
    "series": "Move with Croco",
    "title": "Move with Croco: Hands on Your Knees",
@@ -1390,22 +1418,34 @@
    "goal": "opposites wide/narrow: one wide and one narrow flat ribbon in the same shot, no letters"
   },
   {
-   "id": "N116",
-   "series": "Croco & Pebble",
-   "title": "Croco & Pebble: Which One Do You Like?",
-   "goal": "making choices kindly: ask a friend to choose between two soft balls, 'You choose!' (one Pebble scene, Pebble on all fours at 3/4 angle)"
-  },
-  {
    "id": "N117",
    "series": "Move with Croco",
    "title": "Move with Croco: Open Hands, Close Hands",
    "goal": "copy-the-move: slowly open and close both hands, sitting (one good motion scene can be reversed)"
+  },
+  {
+   "id": "N118",
+   "series": "Guess with Croco",
+   "title": "Guess with Croco: Which One Is Missing?",
+   "goal": "memory/looking: three plain blocks, then two blocks; name the missing color, calm cut (no magic flash)"
+  },
+  {
+   "id": "N119",
+   "series": "Croco & Pebble",
+   "title": "Croco & Pebble: Let's Trade!",
+   "goal": "fair swapping: trade one plain ball for one plain block, 'Want to trade?' (one or two Pebble scenes, all fours 3/4 angle)"
+  },
+  {
+   "id": "N120",
+   "series": "Move with Croco",
+   "title": "Move with Croco: Hands Out, Hands In",
+   "goal": "copy-the-move: slowly reach both hands forward, then back to the tummy, sitting; one reversible motion scene"
   }
  ],
  "series": {
-  "Guess with Croco": 31,
+  "Guess with Croco": 32,
   "Move with Croco": 20,
-  "Croco & Pebble": 22
+  "Croco & Pebble": 23
  },
  "notes": [
   "Guess with Croco numbering: 1 Duck (draft never released), 2 Shapes (drafted 11-15), 3 Stars (published 11-14). Next Guess = 4.",
@@ -1454,7 +1494,8 @@
   "2026-12-27 20:08 run: D=12-28 N104 Heavy or Light (Guess 28) + N98 Read Together (C&P 21). 9 Kling generations, 3 retries (01/S3 zoom cut + cropped pumpkin -> retry PASS; 01/S2 tapered teeth -> retry no rounder, first take kept; 02/S2 4 shell spots -> retry FAIL spots on belly/open mouth, first take re-cut with right crop = 3 spots), $4.5252, Buffer drafts 6b31d527463a1e3678afefed (12:00) / 6b31d52831208f43e1d282ea (17:00). No new voices. Lessons: say 'one continuous locked camera shot, no zoom, no cut'; do not ask Pebble to sit upright facing the camera (spots move to the belly) - keep Pebble on all fours at a 3/4 angle. 12-27 both published.",
   "2026-12-28 20:08 run: D=12-29 N106 Long or Short (Guess 29) + N107 Hands Together (Move 19). 9 Kling generations, 3 retries (01/S2 bow-shaped scarf -> retry still long + open mouth, not used; 01/S3 horn + pink too long -> retry PASS, also cropped to replace S2; 02/S2 open mouth -> retry PASS 0-1.8 s), $4.5252, Buffer drafts 6b3326af28d8733306dca44e (12:00) / 6b3326af87798c4a5e75e363 (17:00). No new voices. Lessons: for size contrast put both objects in one shot ('wide empty rug on both sides'); 'exactly one short scarf' alone comes out long; slow hand motion with 'only the arms move' worked and can be reversed. 12-28 both published.",
   "2026-12-29 20:08 run: D=12-30 N109 Near or Far (Guess 30) + N110 changed to Push Together (C&P 22). 8 Kling generations, 2 retries (01/S2 horn + tapered teeth; 01/S3 bump + open mouth), both retries used after trimming, $4.0224, Buffer drafts 6b3477d8929979eff793c4f7 (12:00) / 6b3477d883506ddadd0fc217 (17:00). No new voices. Lessons: medium shots grow a head bump more than close-ups; describing the head positively ('plain smooth rounded green dome like the reference') did better than 'no horn', but not fully; check trims at 4 fps (an open mouth at 6.4 s was missed at 2 fps). 12-29 both published.",
-  "2026-12-30 20:08 run: D=12-31 N112 Tall or Short (Guess 31) + N114 Hide Your Hands (Move 20). 9 Kling generations, 3 retries (01/S2, 01/S3, 02/S2), $4.5252, Buffer drafts 6b35c9dc6fcef7f14c5137ae (12:00) / 6b35c9dd1ce30ac4b7422efb (17:00). No new voices. Lessons: 'only the arms move, face stays calm' (02/S3) gave the roundest teeth and one reversible motion clip was enough for the whole episode, so generate the motion scene FIRST for Move episodes; small head horns/bumps on a plain blurred background can be removed with tools/fix.py; say 'barely as high as his knee' for short objects. 12-30 both published."
+  "2026-12-30 20:08 run: D=12-31 N112 Tall or Short (Guess 31) + N114 Hide Your Hands (Move 20). 9 Kling generations, 3 retries (01/S2, 01/S3, 02/S2), $4.5252, Buffer drafts 6b35c9dc6fcef7f14c5137ae (12:00) / 6b35c9dd1ce30ac4b7422efb (17:00). No new voices. Lessons: 'only the arms move, face stays calm' (02/S3) gave the roundest teeth and one reversible motion clip was enough for the whole episode, so generate the motion scene FIRST for Move episodes; small head horns/bumps on a plain blurred background can be removed with tools/fix.py; say 'barely as high as his knee' for short objects. 12-30 both published.",
+  "2026-12-31 20:08 run: D=01-01 N108 Same or Different (Guess 32) + N116 You Choose (C&P 23). 7 Kling generations, 1 retry (02/S2: 4 shell spots -> retry 3 spots, usable 0-0.92 and 2.7-4.04 s), $3.5196, Buffer drafts 6b371ad57dc5efb273036112 (12:00) / 6b371ad685d68a419cfe5504 (17:00). No new voices. Lessons: 'sits like a calm statue, hands low on his knees, two cubes low in front' gave clean close shots with no head bump in every one-character scene; 'plain smooth shell shows only three spots in total, one on top and two on the side' gave 3 spots; head crest on a vertical curtain background removed with tools/fix2.py. 12-31 both published."
  ],
  "blocked": [],
  "tts_voice_id": "cgSgspJ2msm6clMCkdW9",
