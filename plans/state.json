@@ -1,4 +1,7 @@
 {
+ "owner_orders": [
+  "OWNER ORDER 2027-01-01 (live chat, after the 20:08 run): from now on 1 Short per day, not 2. Plan, generate and upload ONE episode per publish day. Overrides '2 Shorts per day, slots 12:00 and 17:00' in the routine prompt. Slot not specified by the owner: use 12:00 Denver until told otherwise; leave 17:00 empty. Alternate the series from day to day. If D already holds any Buffer post, skip D."
+ ],
  "published": [
   {
    "id": "strawberry",
