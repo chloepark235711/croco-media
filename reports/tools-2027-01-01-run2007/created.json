@@ -1,0 +1,56 @@
+{
+ "20270102-01": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b386bfd392b2fb2d30d5b6d",
+     "status": "draft",
+     "dueAt": "2027-01-02T19:00:00.000Z",
+     "text": "Three blocks! Uh-oh, one is missing. Look and guess with Croco!\n\nFor parents: put out three toys, hide one, and ask, \"Which one is missing?\" (At the end, the blue block is missing.)\n\n#CrocosLittleWorld #GuessWithCroco #MemoryGame #ToddlerLearning",
+     "metadata": {
+      "title": "Guess with Croco 33: What Is Missing? 🟡 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2027-01-02/20270102-01/final-20270102-01.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "20270102-02": {
+  "data": {
+   "createPost": {
+    "__typename": "PostActionSuccess",
+    "post": {
+     "id": "6b386bfe5491fab3507e6109",
+     "status": "draft",
+     "dueAt": "2027-01-03T00:00:00.000Z",
+     "text": "Slide your hands from your tummy to your toes! Move slowly with Croco!\n\nFor parents: sit together and slide your hands down and back up, nice and slow.\n\n#CrocosLittleWorld #MoveWithCroco #CopyTheMove #ToddlerLearning",
+     "metadata": {
+      "title": "Move with Croco 21: Slide Your Hands! 🙌 for Toddlers | Croco's Little World #Shorts",
+      "type": "short",
+      "madeForKids": true,
+      "privacy": "public"
+     },
+     "assets": [
+      {
+       "__typename": "VideoAsset",
+       "type": "video",
+       "source": "https://raw.githubusercontent.com/chloepark235711/croco-media/inbox/clips/2027-01-02/20270102-02/final-20270102-02.mp4",
+       "status": "ready"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

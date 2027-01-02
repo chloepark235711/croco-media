@@ -1,7 +1,7 @@
 import json,sys
 sys.path.insert(0,sys.path[0]); from gql import gql
 P="For parents:"
-EPS=[("20270102-01","2027-01-02T12:00:00-07:00","Guess with Croco 33: Which One Is Missing? 🟡 for Toddlers | Croco's Little World #Shorts",
+EPS=[("20270102-01","2027-01-02T12:00:00-07:00","Guess with Croco 33: What Is Missing? 🟡 for Toddlers | Croco's Little World #Shorts",
  "Three blocks! Uh-oh, one is missing. Look and guess with Croco!\n\nFor parents: put out three toys, hide one, and ask, \"Which one is missing?\" (At the end, the blue block is missing.)\n\n#CrocosLittleWorld #GuessWithCroco #MemoryGame #ToddlerLearning"),
 ("20270102-02","2027-01-02T17:00:00-07:00","Move with Croco 21: Slide Your Hands! 🙌 for Toddlers | Croco's Little World #Shorts",
  "Slide your hands from your tummy to your toes! Move slowly with Croco!\n\nFor parents: sit together and slide your hands down and back up, nice and slow.\n\n#CrocosLittleWorld #MoveWithCroco #CopyTheMove #ToddlerLearning")]
