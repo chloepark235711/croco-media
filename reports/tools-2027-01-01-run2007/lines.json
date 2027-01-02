@@ -1,0 +1,76 @@
+{
+ "20270102-01": [
+  [
+   0,
+   "narrator",
+   "Look! Three blocks!"
+  ],
+  [
+   0,
+   "croco",
+   "Red, yellow, blue!"
+  ],
+  [
+   0,
+   "narrator",
+   "Which one is missing?"
+  ],
+  [
+   0,
+   "croco",
+   "Hmm... look again!"
+  ],
+  [
+   0,
+   "croco",
+   "Yellow is missing!"
+  ],
+  [
+   0,
+   "narrator",
+   "Yellow is back!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! What is missing?"
+  ]
+ ],
+ "20270102-02": [
+  [
+   0,
+   "narrator",
+   "Can you slide?"
+  ],
+  [
+   0,
+   "croco",
+   "Hands on my tummy!"
+  ],
+  [
+   0,
+   "narrator",
+   "Slide, slide, slide!"
+  ],
+  [
+   0,
+   "croco",
+   "Down to my toes!"
+  ],
+  [
+   0,
+   "narrator",
+   "Slide back up!"
+  ],
+  [
+   0,
+   "croco",
+   "I did it!"
+  ],
+  [
+   0,
+   "narrator",
+   "Your turn! Slide, slide!"
+  ]
+ ]
+}

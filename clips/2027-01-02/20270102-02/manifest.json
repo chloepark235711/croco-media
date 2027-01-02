@@ -1,0 +1,42 @@
+{
+ "episode": "20270102-02",
+ "publish_date": "2027-01-02",
+ "reference": "reference/croco-face.png sha256 fc7d52460e1c992f0083a8477c82287732f4c34b359ea3f5590ae2587b290141",
+ "scenes": [
+  {
+   "file": "scene-01.mp4",
+   "sha256": "ae1f7876978ea10a1de8f285bd9f6445cb3218b2515dbc68dd025af396776422",
+   "request_id": "01a2d460-ec5a-7bb5-8ba6-c44e15a720a2",
+   "model": "kling-video/v4.0/reference-to-video",
+   "seconds": 4,
+   "resolution": "720p",
+   "aspect_ratio": "9:16",
+   "price": 0.5028,
+   "test": false,
+   "qa": "PASS all, forward+reverse; only scene used in the final"
+  }
+ ],
+ "failed_requests": [
+  {
+   "scene": 1,
+   "take": "first",
+   "request_id": "01a2d460-ed6a-7d9d-8539-a15011f636ab",
+   "price": 0.5028,
+   "reason": "not used: hands rest on the toes, not the knees; green crest on the head"
+  },
+  {
+   "scene": 3,
+   "take": "first",
+   "request_id": "01a2d460-edb7-7523-ac1e-4ec26349b684",
+   "price": 0.5028,
+   "reason": "not used: hands on the toes, not on the tummy"
+  }
+ ],
+ "final": {
+  "file": "final-20270102-02.mp4",
+  "sha256": "995ffa6579535ddeae9d8a5ab930c397f50be4250e9ed3fc44b062328aaed9d3",
+  "duration": 13.5,
+  "size": "1080x1920",
+  "audio": "chime+sfx+ElevenLabs voices per character"
+ }
+}
